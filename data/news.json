@@ -1,642 +1,779 @@
 {
-  "updated_at": "2026-12-03T06:54:49.840198+00:00",
+  "updated_at": "2026-12-04T07:43:22.340772+00:00",
   "count": 50,
   "items": [
     {
-      "title": "Musk is running from what he did to the world's poorest kids",
-      "summary": "Musk is running from what he did to the world's poorest kids",
+      "title": "Future of Software Is Open Source",
+      "summary": "Future of Software Is Open Source",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.editorialboard.com/musk-is-running-from-what-he-did-to-the-worlds-poorest-kids/",
-      "published_at": "2026-12-03T06:03:48+00:00",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "published_at": "2026-12-04T06:34:56+00:00",
       "tags": [
         "ai"
       ],
-      "score": "19",
-      "item_id": "hn:50741375",
+      "score": "8",
+      "item_id": "hn:50757204",
       "summary_type": "extractive",
-      "title_zh": "Musk is running from what he did to the world's poorest kids",
-      "summary_zh": "Musk is running from what he did to the world's poorest kids"
+      "title_zh": "Future of Software Is Open Source",
+      "summary_zh": "Future of Software Is Open Source"
     },
     {
-      "title": "Jeff Dean's startup raises $1.2B",
-      "summary": "Jeff Dean's startup raises $1.2B",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "summary": "Keeping HTTPS Connections Safe in Chrome",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-      "published_at": "2026-12-03T04:29:02+00:00",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "published_at": "2026-12-04T05:16:56+00:00",
       "tags": [
         "ai"
       ],
-      "score": "49",
-      "item_id": "hn:50740755",
+      "score": "117",
+      "item_id": "hn:50756729",
       "summary_type": "extractive",
-      "title_zh": "Jeff Dean's startup raises $1.2B",
-      "summary_zh": "Jeff Dean's startup raises $1.2B"
+      "title_zh": "Keeping HTTPS Connections Safe in Chrome",
+      "summary_zh": "Keeping HTTPS Connections Safe in Chrome"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Joint statement on transition to post-quantum cryptography",
+      "title": "Plain Text Accounting",
+      "summary": "Plain Text Accounting",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "published_at": "2026-12-03T03:58:00+00:00",
+      "url": "https://plaintextaccounting.org/",
+      "published_at": "2026-12-04T04:29:23+00:00",
       "tags": [
         "ai"
       ],
-      "score": "224",
-      "item_id": "hn:50740554",
+      "score": "5",
+      "item_id": "hn:50756452",
       "summary_type": "extractive",
-      "title_zh": "Joint statement on transition to post-quantum cryptography",
-      "summary_zh": "Joint statement on transition to post-quantum cryptography"
+      "title_zh": "Plain Text Accounting",
+      "summary_zh": "Plain Text Accounting"
     },
     {
-      "title": "Why the NSA Wants You to Hurry",
-      "summary": "Why the NSA Wants You to Hurry",
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "summary": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-      "published_at": "2026-12-03T01:07:42+00:00",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "published_at": "2026-12-04T04:17:06+00:00",
       "tags": [
         "ai"
       ],
-      "score": "19",
-      "item_id": "hn:50739205",
+      "score": "69",
+      "item_id": "hn:50756380",
       "summary_type": "extractive",
-      "title_zh": "Why the NSA Wants You to Hurry",
-      "summary_zh": "Why the NSA Wants You to Hurry"
+      "title_zh": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "summary_zh": "Memtest86 v9.10 adds NUMA support for multi-socket servers"
     },
     {
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "summary": "After a year of tinkering, my factory is finally running smoothly",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "published_at": "2026-12-02T21:52:43+00:00",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "published_at": "2026-12-04T04:14:12+00:00",
       "tags": [
-        "ai"
-      ],
-      "score": "169",
-      "item_id": "hn:50736864",
-      "summary_type": "extractive",
-      "title_zh": "After a year of tinkering, my factory is finally running smoothly",
-      "summary_zh": "After a year of tinkering, my factory is finally running smoothly"
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "published_at": "2026-12-02T21:26:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "661",
-      "item_id": "hn:50736464",
-      "summary_type": "extractive",
-      "title_zh": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary_zh": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
-    },
-    {
-      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "summary": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://guitarist.tools",
-      "published_at": "2026-12-02T20:40:38+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "116",
-      "item_id": "hn:50735795",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "summary_zh": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs"
-    },
-    {
-      "title": "OpenSSH Post-Quantum Cryptography",
-      "summary": "OpenSSH Post-Quantum Cryptography",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.openssh.org/pq.html",
-      "published_at": "2026-12-02T19:42:32+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "230",
-      "item_id": "hn:50734745",
-      "summary_type": "extractive",
-      "title_zh": "OpenSSH Post-Quantum Cryptography",
-      "summary_zh": "OpenSSH Post-Quantum Cryptography"
-    },
-    {
-      "title": "What to Make of the NSA Advisory",
-      "summary": "What to Make of the NSA Advisory",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "published_at": "2026-12-02T19:24:41+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "773",
-      "item_id": "hn:50734452",
-      "summary_type": "extractive",
-      "title_zh": "What to Make of the NSA Advisory",
-      "summary_zh": "What to Make of the NSA Advisory"
-    },
-    {
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04357v1",
-      "published_at": "2026-12-02T18:59:45Z",
-      "tags": [
-        "paper",
-        "agent",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04357v1",
-      "summary_type": "extractive",
-      "title_zh": "Grounded Policy Learning for Computer Use Agents",
-      "summary_zh": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect."
-    },
-    {
-      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04353v1",
-      "published_at": "2026-12-02T18:59:21Z",
-      "tags": [
-        "paper",
+        "llm",
         "tool"
       ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04353v1",
+      "score": "138",
+      "item_id": "hn:50756365",
       "summary_type": "extractive",
-      "title_zh": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "summary_zh": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks."
+      "title_zh": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "summary_zh": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\""
     },
     {
-      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions",
+      "title": "Qwen4-35B-A3B",
+      "summary": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b",
+      "full_text": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b",
+      "source": "hacker news",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published_at": "2026-12-04T02:12:12+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "563",
+      "item_id": "hn:50755448",
+      "summary_type": "extractive",
+      "title_zh": "Qwen4-35B-A3B",
+      "summary_zh": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b"
+    },
+    {
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "summary": "Am I a developer or just a good Googler? (2013)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "published_at": "2026-12-04T01:49:01+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "48",
+      "item_id": "hn:50755297",
+      "summary_type": "extractive",
+      "title_zh": "Am I a developer or just a good Googler? (2013)",
+      "summary_zh": "Am I a developer or just a good Googler? (2013)"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "summary": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obso",
+      "full_text": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obso",
+      "source": "hacker news",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "published_at": "2026-12-04T00:55:48+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "467",
+      "item_id": "hn:50754860",
+      "summary_type": "extractive",
+      "title_zh": "I quit big tech to build with AI",
+      "summary_zh": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obso"
+    },
+    {
+      "title": "The post-quantum right answers for December 2026",
+      "summary": "The post-quantum right answers for December 2026",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "published_at": "2026-12-04T00:33:40+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "31",
+      "item_id": "hn:50754649",
+      "summary_type": "extractive",
+      "title_zh": "The post-quantum right answers for December 2026",
+      "summary_zh": "The post-quantum right answers for December 2026"
+    },
+    {
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "summary": "https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;china&#x2F;us-senators-grill-nvidia...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;03&#x2F;business&#x2F;jensen-huang-sec..., https:&#x2F;&#x2F;archive.ph&#x2F;6Yopp",
+      "full_text": "https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;china&#x2F;us-senators-grill-nvidia...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;03&#x2F;business&#x2F;jensen-huang-sec..., https:&#x2F;&#x2F;archive.ph&#x2F;6Yopp",
+      "source": "hacker news",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "published_at": "2026-12-03T23:09:47+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "196",
+      "item_id": "hn:50753804",
+      "summary_type": "extractive",
+      "title_zh": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "summary_zh": "https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;china&#x2F;us-senators-grill-nvidia...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;03&#x2F;business&#x2F;jensen-huang-sec..., https:&#x2F;&#x2F;archive.ph&#x2F;6Yopp"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "summary": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "published_at": "2026-12-03T21:41:18+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "281",
+      "item_id": "hn:50752861",
+      "summary_type": "extractive",
+      "title_zh": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "summary_zh": "macOS 27.3: New \"Accessibility\" Permission Warning"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "published_at": "2026-12-03T20:30:54+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "301",
+      "item_id": "hn:50751970",
+      "summary_type": "extractive",
+      "title_zh": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "summary_zh": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+    },
+    {
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "summary": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "published_at": "2026-12-03T20:15:19+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "155",
+      "item_id": "hn:50751763",
+      "summary_type": "extractive",
+      "title_zh": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "summary_zh": "How to hard-fork to save most funds in a quantum emergency (2024)"
+    },
+    {
+      "title": "NixOS 26.11",
+      "summary": "NixOS 26.11",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "published_at": "2026-12-03T19:24:34+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "451",
+      "item_id": "hn:50751083",
+      "summary_type": "extractive",
+      "title_zh": "NixOS 26.11",
+      "summary_zh": "NixOS 26.11"
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio",
       "full_text": "",
       "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04348v1",
-      "published_at": "2026-12-02T18:59:02Z",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "published_at": "2026-12-03T18:59:57Z",
       "tags": [
+        "vision",
+        "tool",
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06322v1",
+      "summary_type": "extractive",
+      "title_zh": "Agentic Geometric Perception",
+      "summary_zh": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio"
+    },
+    {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "published_at": "2026-12-03T18:59:52Z",
+      "tags": [
+        "llm",
+        "paper",
+        "vision"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06318v1",
+      "summary_type": "extractive",
+      "title_zh": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary_zh": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead."
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "published_at": "2026-12-03T18:59:23Z",
+      "tags": [
+        "llm",
+        "tool",
+        "paper",
+        "vision"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06312v1",
+      "summary_type": "extractive",
+      "title_zh": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary_zh": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft."
+    },
+    {
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06308v1",
+      "published_at": "2026-12-03T18:59:09Z",
+      "tags": [
+        "vision",
         "paper"
       ],
       "score": "📄",
-      "item_id": "arxiv:2612.04348v1",
+      "item_id": "arxiv:2612.06308v1",
       "summary_type": "extractive",
-      "title_zh": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "summary_zh": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions"
+      "title_zh": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "summary_zh": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure."
     },
     {
-      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does.",
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders.",
       "full_text": "",
       "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04338v1",
-      "published_at": "2026-12-02T18:55:16Z",
+      "url": "http://arxiv.org/abs/2612.06304v1",
+      "published_at": "2026-12-03T18:59:00Z",
       "tags": [
+        "llm",
+        "tool",
         "paper",
-        "vision",
-        "agent",
-        "llm"
+        "vision"
       ],
       "score": "📄",
-      "item_id": "arxiv:2612.04338v1",
+      "item_id": "arxiv:2612.06304v1",
       "summary_type": "extractive",
-      "title_zh": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-      "summary_zh": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does."
+      "title_zh": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "summary_zh": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders."
     },
     {
-      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-      "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful.",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution.",
       "full_text": "",
       "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04336v1",
-      "published_at": "2026-12-02T18:54:53Z",
+      "url": "http://arxiv.org/abs/2612.06302v1",
+      "published_at": "2026-12-03T18:58:47Z",
+      "tags": [
+        "llm",
+        "paper",
+        "vision"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06302v1",
+      "summary_type": "extractive",
+      "title_zh": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "summary_zh": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution."
+    },
+    {
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natu",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06297v1",
+      "published_at": "2026-12-03T18:57:03Z",
+      "tags": [
+        "vision",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06297v1",
+      "summary_type": "extractive",
+      "title_zh": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "summary_zh": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natu"
+    },
+    {
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it need to see?",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06293v1",
+      "published_at": "2026-12-03T18:56:49Z",
+      "tags": [
+        "llm",
+        "paper",
+        "vision"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06293v1",
+      "summary_type": "extractive",
+      "title_zh": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "summary_zh": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it need to see?"
+    },
+    {
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available ag",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06285v1",
+      "published_at": "2026-12-03T18:54:57Z",
+      "tags": [
+        "vision",
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06285v1",
+      "summary_type": "extractive",
+      "title_zh": "FireAnt: Efficient on-device agentic phone control",
+      "summary_zh": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available ag"
+    },
+    {
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06259v1",
+      "published_at": "2026-12-03T18:46:26Z",
+      "tags": [
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06259v1",
+      "summary_type": "extractive",
+      "title_zh": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "summary_zh": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts."
+    },
+    {
+      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+      "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores ar",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06243v1",
+      "published_at": "2026-12-03T18:39:41Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06243v1",
+      "summary_type": "extractive",
+      "title_zh": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+      "summary_zh": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores ar"
+    },
+    {
+      "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+      "summary": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing. GLANCE combines recurrent temporal encoding and spatial attention with complementary global and local matching pathways.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06225v1",
+      "published_at": "2026-12-03T18:30:10Z",
+      "tags": [
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06225v1",
+      "summary_type": "extractive",
+      "title_zh": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+      "summary_zh": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing. GLANCE combines recurrent temporal encoding and spatial attention with complementary global and local matching pathways."
+    },
+    {
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video d",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06223v1",
+      "published_at": "2026-12-03T18:29:31Z",
+      "tags": [
+        "llm",
+        "tool",
+        "paper",
+        "vision"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06223v1",
+      "summary_type": "extractive",
+      "title_zh": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "summary_zh": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video d"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "summary": "Post-quantum key exchange in Tailscale v1.106",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "published_at": "2026-12-03T18:29:02+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "402",
+      "item_id": "hn:50750276",
+      "summary_type": "extractive",
+      "title_zh": "Post-quantum key exchange in Tailscale v1.106",
+      "summary_zh": "Post-quantum key exchange in Tailscale v1.106"
+    },
+    {
+      "title": "On the use and limitations of large language models in historical scholarship",
+      "summary": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06215v1",
+      "published_at": "2026-12-03T18:24:04Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06215v1",
+      "summary_type": "extractive",
+      "title_zh": "On the use and limitations of large language models in historical scholarship",
+      "summary_zh": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs."
+    },
+    {
+      "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+      "summary": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06192v1",
+      "published_at": "2026-12-03T18:12:36Z",
+      "tags": [
+        "llm",
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06192v1",
+      "summary_type": "extractive",
+      "title_zh": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+      "summary_zh": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions."
+    },
+    {
+      "title": "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems",
+      "summary": "Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (MI-SOCP) framework that maps the continuous search space to a discrete lattice grid, producing initial approximate solutions with grid-restricted translations. A final Fine-Tuning Optimization (FTO) stage then refines these discrete translations into continuous coordinates.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06175v1",
+      "published_at": "2026-12-03T18:03:52Z",
+      "tags": [
+        "llm",
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06175v1",
+      "summary_type": "extractive",
+      "title_zh": "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems",
+      "summary_zh": "Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (MI-SOCP) framework that maps the continuous search space to a discrete lattice grid, producing initial approximate solutions with grid-restricted translations. A final Fine-Tuning Optimization (FTO) stage then refines these discrete translations into continuous coordinates."
+    },
+    {
+      "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+      "summary": "AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that reveals which agent wrote a PR. However, many of these emoji come from templates: footers, title prefixes and other text that the tool or its configuration adds to many PRs, rather than text the agent writes for that PR.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06172v1",
+      "published_at": "2026-12-03T18:00:42Z",
+      "tags": [
+        "tool",
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06172v1",
+      "summary_type": "extractive",
+      "title_zh": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+      "summary_zh": "AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that reveals which agent wrote a PR. However, many of these emoji come from templates: footers, title prefixes and other text that the tool or its configuration adds to many PRs, rather than text the agent writes for that PR."
+    },
+    {
+      "title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+      "summary": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A single verifier (gpt-6.1-sol) reviewed each report alone.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06170v1",
+      "published_at": "2026-12-03T17:58:15Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.06170v1",
+      "summary_type": "extractive",
+      "title_zh": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+      "summary_zh": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A single verifier (gpt-6.1-sol) reviewed each report alone."
+    },
+    {
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attempting to detect RSI by looking for accelerating benchmark performance can be misleading - benchmark improvements do not necessarily isolate changes in a system's ability to produce further improvements",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.06167v1",
+      "published_at": "2026-12-03T17:55:15Z",
       "tags": [
         "paper",
         "agent"
       ],
       "score": "📄",
-      "item_id": "arxiv:2612.04336v1",
+      "item_id": "arxiv:2612.06167v1",
       "summary_type": "extractive",
-      "title_zh": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-      "summary_zh": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful."
+      "title_zh": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "summary_zh": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attempting to detect RSI by looking for accelerating benchmark performance can be misleading - benchmark improvements do not necessarily isolate changes in a system's ability to produce further improvements"
     },
     {
-      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising.",
+      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "summary": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their inte",
       "full_text": "",
       "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04328v1",
-      "published_at": "2026-12-02T18:50:23Z",
+      "url": "http://arxiv.org/abs/2612.06157v1",
+      "published_at": "2026-12-03T17:44:48Z",
       "tags": [
-        "paper",
-        "vision",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04328v1",
-      "summary_type": "extractive",
-      "title_zh": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-      "summary_zh": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising."
-    },
-    {
-      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
-      "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and the certificate for satisfying the formula must be learned from data.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04327v1",
-      "published_at": "2026-12-02T18:49:55Z",
-      "tags": [
+        "llm",
+        "tool",
         "paper"
       ],
       "score": "📄",
-      "item_id": "arxiv:2612.04327v1",
+      "item_id": "arxiv:2612.06157v1",
       "summary_type": "extractive",
-      "title_zh": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
-      "summary_zh": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and the certificate for satisfying the formula must be learned from data."
+      "title_zh": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "summary_zh": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their inte"
     },
     {
-      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
-      "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurable.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04324v1",
-      "published_at": "2026-12-02T18:48:04Z",
-      "tags": [
-        "paper",
-        "vision",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04324v1",
-      "summary_type": "extractive",
-      "title_zh": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
-      "summary_zh": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurable."
-    },
-    {
-      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-      "summary": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with constructed wrong answers. Five LLM judges score answer support and question determinacy.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04322v1",
-      "published_at": "2026-12-02T18:47:52Z",
-      "tags": [
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04322v1",
-      "summary_type": "extractive",
-      "title_zh": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-      "summary_zh": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with constructed wrong answers. Five LLM judges score answer support and question determinacy."
-    },
-    {
-      "title": "NPM crossed 1T monthly downloads in September",
-      "summary": "NPM crossed 1T monthly downloads in September",
+      "title": "Prelude 9B open European model",
+      "summary": "Prelude 9B open European model",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://jonchurch.com/npm-global-trend/",
-      "published_at": "2026-12-02T18:45:29+00:00",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "published_at": "2026-12-03T17:32:51+00:00",
       "tags": [
         "ai"
       ],
-      "score": "76",
-      "item_id": "hn:50733695",
+      "score": "866",
+      "item_id": "hn:50749376",
       "summary_type": "extractive",
-      "title_zh": "NPM crossed 1T monthly downloads in September",
-      "summary_zh": "NPM crossed 1T monthly downloads in September"
+      "title_zh": "Prelude 9B open European model",
+      "summary_zh": "Prelude 9B open European model"
     },
     {
-      "title": "Zig gets improved float parser/formatter",
-      "summary": "Zig gets improved float parser/formatter",
+      "title": "Rex is now available to everyone",
+      "summary": "Rex is now available to everyone",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "published_at": "2026-12-02T18:42:21+00:00",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "published_at": "2026-12-03T17:20:53+00:00",
       "tags": [
         "ai"
       ],
-      "score": "213",
-      "item_id": "hn:50733624",
+      "score": "819",
+      "item_id": "hn:50749139",
       "summary_type": "extractive",
-      "title_zh": "Zig gets improved float parser/formatter",
-      "summary_zh": "Zig gets improved float parser/formatter"
+      "title_zh": "Rex is now available to everyone",
+      "summary_zh": "Rex is now available to everyone"
     },
     {
-      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
-      "summary": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robinson et al.'s counterfeit service encounter into creative work as Counterfeit Agency: a generative-AI system quietly steers conceptual production while creators' confidence in the outcome rises above what independent experts grant it. In an illustrative experiment (\"Move 78\"; 23 entrants, 14 complete",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04312v1",
-      "published_at": "2026-12-02T18:41:52Z",
-      "tags": [
-        "paper",
-        "ai"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04312v1",
-      "summary_type": "extractive",
-      "title_zh": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
-      "summary_zh": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robinson et al.'s counterfeit service encounter into creative work as Counterfeit Agency: a generative-AI system quietly steers conceptual production while creators' confidence in the outcome rises above what independent experts grant it. In an illustrative experiment (\"Move 78\"; 23 entrants, 14 complete"
-    },
-    {
-      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-      "summary": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack surface.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04309v1",
-      "published_at": "2026-12-02T18:40:59Z",
-      "tags": [
-        "paper",
-        "agent",
-        "llm",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04309v1",
-      "summary_type": "extractive",
-      "title_zh": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-      "summary_zh": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack surface."
-    },
-    {
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "summary": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "title": "Laravel for COBOL",
+      "summary": "Laravel for COBOL",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "published_at": "2026-12-02T18:38:35+00:00",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "published_at": "2026-12-03T16:37:44+00:00",
       "tags": [
         "ai"
       ],
-      "score": "215",
-      "item_id": "hn:50733552",
+      "score": "422",
+      "item_id": "hn:50748433",
       "summary_type": "extractive",
-      "title_zh": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "summary_zh": "Amber Eye: a Slay the Spire engine approaching top-level play"
+      "title_zh": "Laravel for COBOL",
+      "summary_zh": "Laravel for COBOL"
     },
     {
-      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
-      "summary": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04304v1",
-      "published_at": "2026-12-02T18:38:22Z",
-      "tags": [
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04304v1",
-      "summary_type": "extractive",
-      "title_zh": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
-      "summary_zh": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions."
-    },
-    {
-      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
-      "summary": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04294v1",
-      "published_at": "2026-12-02T18:31:39Z",
-      "tags": [
-        "paper",
-        "llm",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04294v1",
-      "summary_type": "extractive",
-      "title_zh": "Cadence: Regulating the Speculation Externality in LLM Serving",
-      "summary_zh": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token"
-    },
-    {
-      "title": "Kagi Us-East4 Outage",
-      "summary": "Kagi Us-East4 Outage",
+      "title": "How far behind are open-weight models?",
+      "summary": "How far behind are open-weight models?",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
-      "published_at": "2026-12-02T18:17:12+00:00",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "published_at": "2026-12-03T16:22:57+00:00",
       "tags": [
         "ai"
       ],
-      "score": "103",
-      "item_id": "hn:50733106",
+      "score": "632",
+      "item_id": "hn:50748168",
       "summary_type": "extractive",
-      "title_zh": "Kagi Us-East4 Outage",
-      "summary_zh": "Kagi Us-East4 Outage"
+      "title_zh": "How far behind are open-weight models?",
+      "summary_zh": "How far behind are open-weight models?"
     },
     {
-      "title": "Laravel Go",
-      "summary": "Laravel Go",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "summary": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://github.com/laravel/go",
-      "published_at": "2026-12-02T18:16:11+00:00",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "published_at": "2026-12-03T15:52:34+00:00",
       "tags": [
         "ai"
       ],
-      "score": "206",
-      "item_id": "hn:50733083",
+      "score": "479",
+      "item_id": "hn:50747624",
       "summary_type": "extractive",
-      "title_zh": "Laravel Go",
-      "summary_zh": "Laravel Go"
+      "title_zh": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "summary_zh": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
     },
     {
-      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-      "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04274v1",
-      "published_at": "2026-12-02T18:13:56Z",
-      "tags": [
-        "paper",
-        "agent",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04274v1",
-      "summary_type": "extractive",
-      "title_zh": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-      "summary_zh": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong."
-    },
-    {
-      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
-      "summary": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. The aggregated outage counts are zero-inflated and bursty, and on this task recurrent baselines and autoregressive baselines with weather inputs are often outperformed by a trivial predictor that returns zero on every time step. We propose PRiCE (",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04273v1",
-      "published_at": "2026-12-02T18:13:48Z",
-      "tags": [
-        "paper",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04273v1",
-      "summary_type": "extractive",
-      "title_zh": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
-      "summary_zh": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. The aggregated outage counts are zero-inflated and bursty, and on this task recurrent baselines and autoregressive baselines with weather inputs are often outperformed by a trivial predictor that returns zero on every time step. We propose PRiCE ("
-    },
-    {
-      "title": "Meta Announces IRL App",
-      "summary": "Meta Announces IRL App",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "summary": "Fingerprinting Chess Players by Their Move Timings",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://irl.meta.com/",
-      "published_at": "2026-12-02T18:07:08+00:00",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "published_at": "2026-12-03T15:40:53+00:00",
       "tags": [
         "ai"
       ],
-      "score": "140",
-      "item_id": "hn:50732953",
+      "score": "121",
+      "item_id": "hn:50747426",
       "summary_type": "extractive",
-      "title_zh": "Meta Announces IRL App",
-      "summary_zh": "Meta Announces IRL App"
+      "title_zh": "Fingerprinting Chess Players by Their Move Timings",
+      "summary_zh": "Fingerprinting Chess Players by Their Move Timings"
     },
     {
-      "title": "The end of freelance web development",
-      "summary": "The end of freelance web development",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "summary": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "published_at": "2026-12-02T18:00:41+00:00",
+      "url": "https://github.com/giovantenne/nixorium",
+      "published_at": "2026-12-03T14:15:12+00:00",
       "tags": [
         "ai"
       ],
-      "score": "455",
-      "item_id": "hn:50732864",
+      "score": "137",
+      "item_id": "hn:50746009",
       "summary_type": "extractive",
-      "title_zh": "The end of freelance web development",
-      "summary_zh": "The end of freelance web development"
+      "title_zh": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "summary_zh": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs"
     },
     {
-      "title": "Subminute CI",
-      "summary": "Subminute CI",
+      "title": "All software sucks (2007)",
+      "summary": "All software sucks (2007)",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
-      "published_at": "2026-12-02T17:54:06+00:00",
+      "url": "https://harmful.cat-v.org/software/",
+      "published_at": "2026-12-03T13:16:56+00:00",
       "tags": [
         "ai"
       ],
-      "score": "151",
-      "item_id": "hn:50732761",
+      "score": "197",
+      "item_id": "hn:50745164",
       "summary_type": "extractive",
-      "title_zh": "Subminute CI",
-      "summary_zh": "Subminute CI"
+      "title_zh": "All software sucks (2007)",
+      "summary_zh": "All software sucks (2007)"
     },
     {
-      "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
-      "summary": "AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in a deployed software system by tracing agent written code to subsequent human directed corrections through a blame linkage procedure. We identify 95 defects across 57 agent commits and compare them with Tambon et al.'s taxonomy of function level error.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04234v1",
-      "published_at": "2026-12-02T17:48:11Z",
-      "tags": [
-        "paper",
-        "agent",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04234v1",
-      "summary_type": "extractive",
-      "title_zh": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
-      "summary_zh": "AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in a deployed software system by tracing agent written code to subsequent human directed corrections through a blame linkage procedure. We identify 95 defects across 57 agent commits and compare them with Tambon et al.'s taxonomy of function level error."
-    },
-    {
-      "title": "Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation",
-      "summary": "A robot revisiting a scene must decide whether a previously observed object remains at its remembered location or was simply missed by perception. Consecutive RGB-D misses can share viewpoint, occlusion, and frontend failure modes, so treating them as independent may overstate evidence for departure. We study how repeated misses should update remembered-object belief.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04232v1",
-      "published_at": "2026-12-02T17:47:20Z",
-      "tags": [
-        "paper",
-        "ai"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04232v1",
-      "summary_type": "extractive",
-      "title_zh": "Object persistence under correlated RGB-D misses: a matched-count study of evidence accumulation",
-      "summary_zh": "A robot revisiting a scene must decide whether a previously observed object remains at its remembered location or was simply missed by perception. Consecutive RGB-D misses can share viewpoint, occlusion, and frontend failure modes, so treating them as independent may overstate evidence for departure. We study how repeated misses should update remembered-object belief."
-    },
-    {
-      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-      "summary": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04228v1",
-      "published_at": "2026-12-02T17:46:05Z",
-      "tags": [
-        "paper",
-        "vision"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04228v1",
-      "summary_type": "extractive",
-      "title_zh": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-      "summary_zh": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations."
-    },
-    {
-      "title": "Additive write-time verification corrects early-committed visual errors",
-      "summary": "An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so editing finished text leaves dependent spans corrupted. Here we test how commitment timing shapes error cascades and introduce write-time state verification for diffusion and autoregressive models.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04227v1",
-      "published_at": "2026-12-02T17:46:05Z",
-      "tags": [
-        "paper",
-        "vision"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04227v1",
-      "summary_type": "extractive",
-      "title_zh": "Additive write-time verification corrects early-committed visual errors",
-      "summary_zh": "An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so editing finished text leaves dependent spans corrupted. Here we test how commitment timing shapes error cascades and introduce write-time state verification for diffusion and autoregressive models."
-    },
-    {
-      "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
-      "summary": "Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model backbones across three harnesses on 134 NTSB cases, requiring agents to produce occurrence-code and phase-of-flight-code pairs from raw evidence without a fixed preprocessing pipeline. The strongest system reaches 40.54% tuple micro-F1.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.04222v1",
-      "published_at": "2026-12-02T17:41:05Z",
-      "tags": [
-        "paper",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.04222v1",
-      "summary_type": "extractive",
-      "title_zh": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
-      "summary_zh": "Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model backbones across three harnesses on 134 NTSB cases, requiring agents to produce occurrence-code and phase-of-flight-code pairs from raw evidence without a fixed preprocessing pipeline. The strongest system reaches 40.54% tuple micro-F1."
-    },
-    {
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "summary": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "summary": "Cloudflare will be fully post-quantum in 2027",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "published_at": "2026-12-02T16:35:22+00:00",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "published_at": "2026-12-03T12:26:38+00:00",
       "tags": [
         "ai"
       ],
-      "score": "180",
-      "item_id": "hn:50731512",
+      "score": "823",
+      "item_id": "hn:50744609",
       "summary_type": "extractive",
-      "title_zh": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "summary_zh": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP"
+      "title_zh": "Cloudflare will be fully post-quantum in 2027",
+      "summary_zh": "Cloudflare will be fully post-quantum in 2027"
+    },
+    {
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "summary": "hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im bad at ui and react design lol), all of the rest is written by hand from me.",
+      "full_text": "hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im bad at ui and react design lol), all of the rest is written by hand from me. Im hoping to get some support with it and i would love suggestions on what i should add next. the domain is boltos.dev, and ",
+      "source": "hacker news",
+      "url": "https://github.com/adriantips/boltossource",
+      "published_at": "2026-12-03T06:51:12+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "20",
+      "item_id": "hn:50741720",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "summary_zh": "hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im bad at ui and react design lol), all of the rest is written by hand from me."
+    },
+    {
+      "title": "Launching S3 Wormhole",
+      "summary": "Launching S3 Wormhole",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "published_at": "2026-12-02T21:15:08+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "199",
+      "item_id": "hn:50736311",
+      "summary_type": "extractive",
+      "title_zh": "Launching S3 Wormhole",
+      "summary_zh": "Launching S3 Wormhole"
     },
     {
       "title": "NSA advises immediate transition to post-quantum cryptography",
@@ -648,187 +785,59 @@
       "tags": [
         "ai"
       ],
-      "score": "🔥 1.9k",
+      "score": "🔥 2.7k",
       "item_id": "hn:50730738",
       "summary_type": "extractive",
       "title_zh": "NSA advises immediate transition to post-quantum cryptography",
       "summary_zh": "NSA advises immediate transition to post-quantum cryptography"
     },
     {
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "summary": "Nvidia partners with SpaceX to launch datacenters into space",
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "summary": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "published_at": "2026-12-02T15:41:51+00:00",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "published_at": "2026-12-01T10:17:41+00:00",
       "tags": [
         "ai"
       ],
-      "score": "412",
-      "item_id": "hn:50730556",
+      "score": "175",
+      "item_id": "hn:50713045",
       "summary_type": "extractive",
-      "title_zh": "Nvidia partners with SpaceX to launch datacenters into space",
-      "summary_zh": "Nvidia partners with SpaceX to launch datacenters into space"
+      "title_zh": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "summary_zh": "Steller's sea cow: First historical extinction of a marine mammal at human hands"
     },
     {
-      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-      "summary": "In September of 2021, my father told me he was struggling to open PDFs.\nAs part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software,\nand we could not find any PDF viewer that would render them at more than a few frames per second.I thought that if we simply converted those paths into triangles the GPU could just blast through them.\nToday, after more than 5 years and 3 iterations in 3 different languages,\nI would like to share with you the 3rd it",
-      "full_text": "In September of 2021, my father told me he was struggling to open PDFs.\nAs part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software,\nand we could not find any PDF viewer that would render them at more than a few frames per second.I thought that if we simply converted those paths into triangles the GPU could just blast through them.\nToday, after more than 5 years and 3 iterations in 3 different languages,\nI would like to share with you the 3rd it",
-      "source": "hacker news",
-      "url": "https://pryzmera.com/",
-      "published_at": "2026-12-02T15:27:15+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "144",
-      "item_id": "hn:50730306",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-      "summary_zh": "In September of 2021, my father told me he was struggling to open PDFs.\nAs part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software,\nand we could not find any PDF viewer that would render them at more than a few frames per second.I thought that if we simply converted those paths into triangles the GPU could just blast through them.\nToday, after more than 5 years and 3 iterations in 3 different languages,\nI would like to share with you the 3rd it"
-    },
-    {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "summary": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "published_at": "2026-12-02T14:48:05+00:00",
+      "url": "https://playground.archlang.uk/",
+      "published_at": "2026-11-30T21:08:14+00:00",
       "tags": [
         "ai"
       ],
-      "score": "223",
-      "item_id": "hn:50729675",
+      "score": "216",
+      "item_id": "hn:50706368",
       "summary_type": "extractive",
-      "title_zh": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "summary_zh": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
+      "title_zh": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "summary_zh": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF"
     },
     {
-      "title": "Navigating Stanisław Lem",
-      "summary": "Navigating Stanisław Lem",
+      "title": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "summary": "This Lady Is Hitting Every Shop in NYC (2024)",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
-      "published_at": "2026-12-02T08:49:30+00:00",
+      "url": "https://annekadet.substack.com/p/locavore",
+      "published_at": "2026-11-30T17:24:14+00:00",
       "tags": [
         "ai"
       ],
-      "score": "48",
-      "item_id": "hn:50726740",
+      "score": "129",
+      "item_id": "hn:50702816",
       "summary_type": "extractive",
-      "title_zh": "Navigating Stanisław Lem",
-      "summary_zh": "Navigating Stanisław Lem"
-    },
-    {
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "summary": "Please state the location and include REMOTE for remote work, REMOTE (US)\nor similar if the country is restricted, and ONSITE when remote work is not an option.Please only post if you personally are part of the hiring company—no\nrecruiting firms or job boards. One post per company. If it isn&#x27;t a household name,\nexplain what your company does.Please only post if you are actively filling a position and are committed\nto replying to applicants.Commenters: please don&#x27;t reply to job posts to",
-      "full_text": "Please state the location and include REMOTE for remote work, REMOTE (US)\nor similar if the country is restricted, and ONSITE when remote work is not an option.Please only post if you personally are part of the hiring company—no\nrecruiting firms or job boards. One post per company. If it isn&#x27;t a household name,\nexplain what your company does.Please only post if you are actively filling a position and are committed\nto replying to applicants.Commenters: please don&#x27;t reply to job posts to",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=50716606",
-      "published_at": "2026-12-01T16:01:40+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "189",
-      "item_id": "hn:50716606",
-      "summary_type": "extractive",
-      "title_zh": "Ask HN: Who is hiring? (December 2026)",
-      "summary_zh": "Please state the location and include REMOTE for remote work, REMOTE (US)\nor similar if the country is restricted, and ONSITE when remote work is not an option.Please only post if you personally are part of the hiring company—no\nrecruiting firms or job boards. One post per company. If it isn&#x27;t a household name,\nexplain what your company does.Please only post if you are actively filling a position and are committed\nto replying to applicants.Commenters: please don&#x27;t reply to job posts to"
-    },
-    {
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "summary": "Share your information if you are looking for work. Please use this format:  Location:\n  Remote:\n  Willing to relocate:\n  Technologies:\n  Résumé&#x2F;CV:\n  Email:\n\nPlease only post if you are personally looking for work. Agencies, recruiters, job boards,\nand so on, are off topic here.Readers: please only email these addresses to discuss work opportunities.Searchers: try https:&#x2F;&#x2F;www.wantstobehired.com.",
-      "full_text": "Share your information if you are looking for work. Please use this format:  Location:\n  Remote:\n  Willing to relocate:\n  Technologies:\n  Résumé&#x2F;CV:\n  Email:\n\nPlease only post if you are personally looking for work. Agencies, recruiters, job boards,\nand so on, are off topic here.Readers: please only email these addresses to discuss work opportunities.Searchers: try https:&#x2F;&#x2F;www.wantstobehired.com.",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=50716605",
-      "published_at": "2026-12-01T16:01:40+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "101",
-      "item_id": "hn:50716605",
-      "summary_type": "extractive",
-      "title_zh": "Ask HN: Who wants to be hired? (December 2026)",
-      "summary_zh": "Share your information if you are looking for work. Please use this format:  Location:\n  Remote:\n  Willing to relocate:\n  Technologies:\n  Résumé&#x2F;CV:\n  Email:\n\nPlease only post if you are personally looking for work. Agencies, recruiters, job boards,\nand so on, are off topic here.Readers: please only email these addresses to discuss work opportunities.Searchers: try https:&#x2F;&#x2F;www.wantstobehired.com."
-    },
-    {
-      "title": "Dfdu: Fast disk usage browser for the terminal and desktop",
-      "summary": "Dfdu: Fast disk usage browser for the terminal and desktop",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/jordond/dfdu",
-      "published_at": "2026-12-01T15:08:08+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "31",
-      "item_id": "hn:50715922",
-      "summary_type": "extractive",
-      "title_zh": "Dfdu: Fast disk usage browser for the terminal and desktop",
-      "summary_zh": "Dfdu: Fast disk usage browser for the terminal and desktop"
-    },
-    {
-      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
-      "summary": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://jcoffey.dev/articles/open-source-theater/",
-      "published_at": "2026-12-01T08:09:27+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "27",
-      "item_id": "hn:50712085",
-      "summary_type": "extractive",
-      "title_zh": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
-      "summary_zh": "Open Source Theater: How to Fake a Multinational on a Hobby Budget"
-    },
-    {
-      "title": "HTML esoterica – en-GB vs. en_GB",
-      "summary": "HTML esoterica – en-GB vs. en_GB",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-      "published_at": "2026-12-01T07:17:42+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "20",
-      "item_id": "hn:50711763",
-      "summary_type": "extractive",
-      "title_zh": "HTML esoterica – en-GB vs. en_GB",
-      "summary_zh": "HTML esoterica – en-GB vs. en_GB"
-    },
-    {
-      "title": "The E-ink Computing Challenge",
-      "summary": "The E-ink Computing Challenge",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://riddle.press/the-e-ink-computing-challenge/",
-      "published_at": "2026-11-30T20:30:18+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "112",
-      "item_id": "hn:50705804",
-      "summary_type": "extractive",
-      "title_zh": "The E-ink Computing Challenge",
-      "summary_zh": "The E-ink Computing Challenge"
-    },
-    {
-      "title": "JOP – Java Optimized Processor",
-      "summary": "JOP – Java Optimized Processor",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.jopdesign.com/",
-      "published_at": "2026-11-30T14:05:21+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "33",
-      "item_id": "hn:50700017",
-      "summary_type": "extractive",
-      "title_zh": "JOP – Java Optimized Processor",
-      "summary_zh": "JOP – Java Optimized Processor"
+      "title_zh": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "summary_zh": "This Lady Is Hitting Every Shop in NYC (2024)"
     }
   ]
 }

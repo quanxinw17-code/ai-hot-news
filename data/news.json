@@ -1,7 +1,152 @@
 {
-  "updated_at": "2026-12-04T20:39:35.459108+00:00",
+  "updated_at": "2026-12-05T07:21:28.111888+00:00",
   "count": 50,
   "items": [
+    {
+      "title": "Pipedream Cybersecurity Incident",
+      "summary": "Pipedream Cybersecurity Incident",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "published_at": "2026-12-05T05:43:42+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "11",
+      "item_id": "hn:50770684",
+      "summary_type": "extractive",
+      "title_zh": "Pipedream Cybersecurity Incident",
+      "summary_zh": "Pipedream Cybersecurity Incident"
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "summary": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://bspicesim.com/",
+      "published_at": "2026-12-05T04:52:49+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "48",
+      "item_id": "hn:50770393",
+      "summary_type": "extractive",
+      "title_zh": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "summary_zh": "BetterSPICE is a free, open-source SPICE circuit simulator"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "summary": "What broke when I enabled PQC for Git and SSH",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "published_at": "2026-12-05T04:34:53+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "59",
+      "item_id": "hn:50770294",
+      "summary_type": "extractive",
+      "title_zh": "What broke when I enabled PQC for Git and SSH",
+      "summary_zh": "What broke when I enabled PQC for Git and SSH"
+    },
+    {
+      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "summary": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+      "published_at": "2026-12-05T02:33:21+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "16",
+      "item_id": "hn:50769564",
+      "summary_type": "extractive",
+      "title_zh": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "summary_zh": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert"
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "summary": "Tinybrowser: A browser running directly in the browser",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://tinybrowser.ericc.ch/",
+      "published_at": "2026-12-05T01:48:41+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "93",
+      "item_id": "hn:50769304",
+      "summary_type": "extractive",
+      "title_zh": "Tinybrowser: A browser running directly in the browser",
+      "summary_zh": "Tinybrowser: A browser running directly in the browser"
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "summary": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "published_at": "2026-12-04T22:28:51+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "223",
+      "item_id": "hn:50767789",
+      "summary_type": "extractive",
+      "title_zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "summary_zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
+    },
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "summary": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "published_at": "2026-12-04T22:12:40+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "178",
+      "item_id": "hn:50767641",
+      "summary_type": "extractive",
+      "title_zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "summary_zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "summary": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4",
+      "full_text": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4",
+      "source": "hacker news",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "published_at": "2026-12-04T22:01:24+00:00",
+      "tags": [
+        "paper",
+        "llm"
+      ],
+      "score": "159",
+      "item_id": "hn:50767519",
+      "summary_type": "extractive",
+      "title_zh": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "summary_zh": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4"
+    },
+    {
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "summary": "I just heard from a reliable source that ECC P-256 was broken",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "published_at": "2026-12-04T21:25:29+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "389",
+      "item_id": "hn:50767100",
+      "summary_type": "extractive",
+      "title_zh": "I just heard from a reliable source that ECC P-256 was broken",
+      "summary_zh": "I just heard from a reliable source that ECC P-256 was broken"
+    },
     {
       "title": "Measuring model capabilities for pacing the frontier",
       "summary": "Measuring model capabilities for pacing the frontier",
@@ -12,47 +157,15 @@
       "tags": [
         "ai"
       ],
-      "score": "35",
+      "score": "163",
       "item_id": "hn:50765700",
       "summary_type": "extractive",
       "title_zh": "Measuring model capabilities for pacing the frontier",
       "summary_zh": "Measuring model capabilities for pacing the frontier"
     },
     {
-      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "summary": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
-      "published_at": "2026-12-04T19:23:31+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "9",
-      "item_id": "hn:50765576",
-      "summary_type": "extractive",
-      "title_zh": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
-      "summary_zh": "Hafenbaron – an economic simulation in the style of 'Ports of Call'"
-    },
-    {
-      "title": "Show HN: Plastic disk force chain simulator",
-      "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
-      "full_text": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
-      "source": "hacker news",
-      "url": "https://forcechains.jkool.dev/",
-      "published_at": "2026-12-04T19:15:57+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "7",
-      "item_id": "hn:50765469",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: Plastic disk force chain simulator",
-      "summary_zh": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.You can add disks or increase pressure and see how the force redistibutes itself through the pile."
-    },
-    {
-      "title": "Rust is being rewritten in C#",
-      "summary": "Rust is being rewritten in C#",
+      "title": "Rust (game) is being rewritten in C#",
+      "summary": "Rust (game) is being rewritten in C#",
       "full_text": "",
       "source": "hacker news",
       "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
@@ -60,11 +173,11 @@
       "tags": [
         "ai"
       ],
-      "score": "21",
+      "score": "111",
       "item_id": "hn:50765213",
       "summary_type": "extractive",
-      "title_zh": "Rust is being rewritten in C#",
-      "summary_zh": "Rust is being rewritten in C#"
+      "title_zh": "Rust (game) is being rewritten in C#",
+      "summary_zh": "Rust (game) is being rewritten in C#"
     },
     {
       "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
@@ -76,7 +189,7 @@
       "tags": [
         "ai"
       ],
-      "score": "68",
+      "score": "139",
       "item_id": "hn:50764816",
       "summary_type": "extractive",
       "title_zh": "Darling: Steam, WebKit and the Road to Mac OS 9",
@@ -92,7 +205,7 @@
       "tags": [
         "ai"
       ],
-      "score": "86",
+      "score": "208",
       "item_id": "hn:50764602",
       "summary_type": "extractive",
       "title_zh": "Our next chapter: Thunderbird Technologies Corporation",
@@ -108,14 +221,14 @@
       "tags": [
         "ai"
       ],
-      "score": "37",
+      "score": "152",
       "item_id": "hn:50764457",
       "summary_type": "extractive",
       "title_zh": "Open Source Volumetric Capture",
       "summary_zh": "Open Source Volumetric Capture"
     },
     {
-      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
       "summary": "https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-e...",
       "full_text": "https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-e...",
       "source": "hacker news",
@@ -124,10 +237,10 @@
       "tags": [
         "ai"
       ],
-      "score": "109",
+      "score": "241",
       "item_id": "hn:50764364",
       "summary_type": "extractive",
-      "title_zh": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "title_zh": "Rare books destroyed in truck crash, upending Oakland man's future",
       "summary_zh": "https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-e..."
     },
     {
@@ -140,27 +253,11 @@
       "tags": [
         "ai"
       ],
-      "score": "156",
+      "score": "447",
       "item_id": "hn:50764235",
       "summary_type": "extractive",
       "title_zh": "Into which trinitarian heresy hath ye fallen?",
       "summary_zh": "Into which trinitarian heresy hath ye fallen?"
-    },
-    {
-      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-      "summary": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-      "published_at": "2026-12-04T17:31:39+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "34",
-      "item_id": "hn:50763966",
-      "summary_type": "extractive",
-      "title_zh": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-      "summary_zh": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review"
     },
     {
       "title": "Icewind Dale",
@@ -172,7 +269,7 @@
       "tags": [
         "ai"
       ],
-      "score": "123",
+      "score": "184",
       "item_id": "hn:50763626",
       "summary_type": "extractive",
       "title_zh": "Icewind Dale",
@@ -188,7 +285,7 @@
       "tags": [
         "ai"
       ],
-      "score": "118",
+      "score": "203",
       "item_id": "hn:50763308",
       "summary_type": "extractive",
       "title_zh": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
@@ -204,27 +301,11 @@
       "tags": [
         "ai"
       ],
-      "score": "75",
+      "score": "183",
       "item_id": "hn:50763084",
       "summary_type": "extractive",
       "title_zh": "The spectrum between coding and vibe coding",
       "summary_zh": "The spectrum between coding and vibe coding"
-    },
-    {
-      "title": "Where does the Fourier transform come from?",
-      "summary": "Where does the Fourier transform come from?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
-      "published_at": "2026-12-04T16:03:22+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "38",
-      "item_id": "hn:50762626",
-      "summary_type": "extractive",
-      "title_zh": "Where does the Fourier transform come from?",
-      "summary_zh": "Where does the Fourier transform come from?"
     },
     {
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -236,7 +317,7 @@
       "tags": [
         "ai"
       ],
-      "score": "151",
+      "score": "268",
       "item_id": "hn:50762625",
       "summary_type": "extractive",
       "title_zh": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -252,27 +333,11 @@
       "tags": [
         "ai"
       ],
-      "score": "530",
+      "score": "855",
       "item_id": "hn:50762585",
       "summary_type": "extractive",
       "title_zh": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "summary_zh": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
-    },
-    {
-      "title": "HN Jobs Trends",
-      "summary": "HN Jobs Trends",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://hnjobs.mathieularose.com/",
-      "published_at": "2026-12-04T15:57:57+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "227",
-      "item_id": "hn:50762554",
-      "summary_type": "extractive",
-      "title_zh": "HN Jobs Trends",
-      "summary_zh": "HN Jobs Trends"
     },
     {
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
@@ -284,7 +349,7 @@
       "tags": [
         "ai"
       ],
-      "score": "244",
+      "score": "493",
       "item_id": "hn:50762368",
       "summary_type": "extractive",
       "title_zh": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
@@ -300,31 +365,15 @@
       "tags": [
         "ai"
       ],
-      "score": "135",
+      "score": "198",
       "item_id": "hn:50761885",
       "summary_type": "extractive",
       "title_zh": "Wax: A User-Friendly Syntax for WebAssembly",
       "summary_zh": "Wax: A User-Friendly Syntax for WebAssembly"
     },
     {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "summary": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "published_at": "2026-12-04T13:35:38+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "491",
-      "item_id": "hn:50760520",
-      "summary_type": "extractive",
-      "title_zh": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "summary_zh": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
-    },
-    {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "summary": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "summary": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
       "full_text": "",
       "source": "hacker news",
       "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
@@ -332,27 +381,11 @@
       "tags": [
         "ai"
       ],
-      "score": "551",
+      "score": "679",
       "item_id": "hn:50759957",
       "summary_type": "extractive",
-      "title_zh": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "summary_zh": "US banks are sharing Social Security numbers with advertising giants Reddit, X"
-    },
-    {
-      "title": "Got PQC?",
-      "summary": "Got PQC?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.gotpqc.com",
-      "published_at": "2026-12-04T11:50:20+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "264",
-      "item_id": "hn:50759568",
-      "summary_type": "extractive",
-      "title_zh": "Got PQC?",
-      "summary_zh": "Got PQC?"
+      "title_zh": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "summary_zh": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit"
     },
     {
       "title": "An OS with no threads: The Actor Model",
@@ -364,75 +397,27 @@
       "tags": [
         "ai"
       ],
-      "score": "256",
+      "score": "324",
       "item_id": "hn:50758542",
       "summary_type": "extractive",
       "title_zh": "An OS with no threads: The Actor Model",
       "summary_zh": "An OS with no threads: The Actor Model"
     },
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "summary": "How I almost found the eMudhra d=4 Private Key",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "Intellectual Debt After Generative AI",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "published_at": "2026-12-04T09:15:31+00:00",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "published_at": "2026-12-04T07:24:44+00:00",
       "tags": [
         "ai"
       ],
-      "score": "321",
-      "item_id": "hn:50758376",
+      "score": "551",
+      "item_id": "hn:50757517",
       "summary_type": "extractive",
-      "title_zh": "How I almost found the eMudhra d=4 Private Key",
-      "summary_zh": "How I almost found the eMudhra d=4 Private Key"
-    },
-    {
-      "title": "Avoiding embarrassment is getting expensive",
-      "summary": "Avoiding embarrassment is getting expensive",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "published_at": "2026-12-04T07:29:18+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "389",
-      "item_id": "hn:50757548",
-      "summary_type": "extractive",
-      "title_zh": "Avoiding embarrassment is getting expensive",
-      "summary_zh": "Avoiding embarrassment is getting expensive"
-    },
-    {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "summary": "Keeping HTTPS Connections Safe in Chrome",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "published_at": "2026-12-04T05:16:56+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "475",
-      "item_id": "hn:50756729",
-      "summary_type": "extractive",
-      "title_zh": "Keeping HTTPS Connections Safe in Chrome",
-      "summary_zh": "Keeping HTTPS Connections Safe in Chrome"
-    },
-    {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "published_at": "2026-12-03T20:30:54+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "393",
-      "item_id": "hn:50751970",
-      "summary_type": "extractive",
-      "title_zh": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary_zh": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+      "title_zh": "Intellectual Debt After Generative AI",
+      "summary_zh": "Intellectual Debt After Generative AI"
     },
     {
       "title": "Agentic Geometric Perception",
@@ -461,9 +446,9 @@
       "url": "http://arxiv.org/abs/2612.06318v1",
       "published_at": "2026-12-03T18:59:52Z",
       "tags": [
-        "paper",
         "vision",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06318v1",
@@ -479,8 +464,8 @@
       "url": "http://arxiv.org/abs/2612.06312v1",
       "published_at": "2026-12-03T18:59:23Z",
       "tags": [
-        "paper",
         "vision",
+        "paper",
         "llm",
         "tool"
       ],
@@ -498,8 +483,8 @@
       "url": "http://arxiv.org/abs/2612.06308v1",
       "published_at": "2026-12-03T18:59:09Z",
       "tags": [
-        "paper",
-        "vision"
+        "vision",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06308v1",
@@ -534,9 +519,9 @@
       "url": "http://arxiv.org/abs/2612.06302v1",
       "published_at": "2026-12-03T18:58:47Z",
       "tags": [
-        "paper",
         "vision",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06302v1",
@@ -552,8 +537,8 @@
       "url": "http://arxiv.org/abs/2612.06297v1",
       "published_at": "2026-12-03T18:57:03Z",
       "tags": [
-        "paper",
-        "vision"
+        "vision",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06297v1",
@@ -569,9 +554,9 @@
       "url": "http://arxiv.org/abs/2612.06293v1",
       "published_at": "2026-12-03T18:56:49Z",
       "tags": [
-        "paper",
         "vision",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06293v1",
@@ -587,9 +572,9 @@
       "url": "http://arxiv.org/abs/2612.06285v1",
       "published_at": "2026-12-03T18:54:57Z",
       "tags": [
-        "paper",
         "vision",
-        "agent"
+        "agent",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06285v1",
@@ -791,52 +776,68 @@
       "summary_zh": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their inte"
     },
     {
-      "title": "Rex is now available to everyone",
-      "summary": "Rex is now available to everyone",
+      "title": "The Demise of Deno",
+      "summary": "The Demise of Deno",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "published_at": "2026-12-03T17:20:53+00:00",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "published_at": "2026-12-03T16:25:15+00:00",
       "tags": [
         "ai"
       ],
-      "score": "🔥 1.0k",
-      "item_id": "hn:50749139",
+      "score": "36",
+      "item_id": "hn:50748207",
       "summary_type": "extractive",
-      "title_zh": "Rex is now available to everyone",
-      "summary_zh": "Rex is now available to everyone"
+      "title_zh": "The Demise of Deno",
+      "summary_zh": "The Demise of Deno"
     },
     {
-      "title": "How far behind are open-weight models?",
-      "summary": "How far behind are open-weight models?",
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "summary": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "published_at": "2026-12-03T16:22:57+00:00",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "published_at": "2026-12-03T00:58:03+00:00",
       "tags": [
         "ai"
       ],
-      "score": "793",
-      "item_id": "hn:50748168",
+      "score": "31",
+      "item_id": "hn:50739109",
       "summary_type": "extractive",
-      "title_zh": "How far behind are open-weight models?",
-      "summary_zh": "How far behind are open-weight models?"
+      "title_zh": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "summary_zh": "Boris and Tibo: Silicon Valley Embraces the Franchise Player"
     },
     {
-      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-      "summary": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "summary": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-      "published_at": "2026-12-03T15:11:15+00:00",
+      "url": "https://nand2mario.github.io/posts/2026/z86/",
+      "published_at": "2026-12-02T15:01:22+00:00",
       "tags": [
         "ai"
       ],
-      "score": "79",
-      "item_id": "hn:50746915",
+      "score": "24",
+      "item_id": "hn:50729878",
       "summary_type": "extractive",
-      "title_zh": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-      "summary_zh": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)"
+      "title_zh": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "summary_zh": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA"
+    },
+    {
+      "title": "Termite Mounds as Colimits",
+      "summary": "Termite Mounds as Colimits",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html",
+      "published_at": "2026-12-01T18:35:55+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "4",
+      "item_id": "hn:50719049",
+      "summary_type": "extractive",
+      "title_zh": "Termite Mounds as Colimits",
+      "summary_zh": "Termite Mounds as Colimits"
     }
   ]
 }

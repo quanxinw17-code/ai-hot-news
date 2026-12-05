@@ -1,26 +1,364 @@
 {
-  "updated_at": "2026-12-05T07:21:28.111888+00:00",
+  "updated_at": "2026-12-05T20:17:23.445386+00:00",
   "count": 50,
   "items": [
     {
-      "title": "Pipedream Cybersecurity Incident",
-      "summary": "Pipedream Cybersecurity Incident",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "summary": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-      "published_at": "2026-12-05T05:43:42+00:00",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "published_at": "2026-12-05T19:12:56+00:00",
       "tags": [
         "ai"
       ],
-      "score": "11",
-      "item_id": "hn:50770684",
+      "score": "63",
+      "item_id": "hn:50776787",
       "summary_type": "extractive",
-      "title_zh": "Pipedream Cybersecurity Incident",
-      "summary_zh": "Pipedream Cybersecurity Incident"
+      "title_zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "summary_zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
     },
     {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "summary": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n\nThe results below are against Polars 2.2 streaming:- h2o groupby: 2.2x faster on 1 core, 1.6x on 8- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)- h2o joins: 27% faster on 1 core, 13% slow",
+      "full_text": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n\nThe results below are against Polars 2.2 streaming:- h2o groupby: 2.2x faster on 1 core, 1.6x on 8- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)- h2o joins: 27% faster on 1 core, 13% slow",
+      "source": "hacker news",
+      "url": "https://ibexlang.org/polars.html",
+      "published_at": "2026-12-05T18:37:56+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "9",
+      "item_id": "hn:50776426",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "summary_zh": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n\nThe results below are against Polars 2.2 streaming:- h2o groupby: 2.2x faster on 1 core, 1.6x on 8- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)- h2o joins: 27% faster on 1 core, 13% slow"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "summary": "Yes, P-256 is probably cooked",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "published_at": "2026-12-05T17:37:21+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "46",
+      "item_id": "hn:50775795",
+      "summary_type": "extractive",
+      "title_zh": "Yes, P-256 is probably cooked",
+      "summary_zh": "Yes, P-256 is probably cooked"
+    },
+    {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "summary": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "published_at": "2026-12-05T17:09:04+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "111",
+      "item_id": "hn:50775540",
+      "summary_type": "extractive",
+      "title_zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "summary_zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "Mistral Vibe: The coding agent for chonky codebases",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://mistral.ai/products/vibe/",
+      "published_at": "2026-12-05T15:38:36+00:00",
+      "tags": [
+        "llm",
+        "agent"
+      ],
+      "score": "197",
+      "item_id": "hn:50774578",
+      "summary_type": "extractive",
+      "title_zh": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary_zh": "Mistral Vibe: The coding agent for chonky codebases"
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "summary": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "published_at": "2026-12-05T15:34:07+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "68",
+      "item_id": "hn:50774533",
+      "summary_type": "extractive",
+      "title_zh": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "summary_zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
+    },
+    {
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "summary": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "published_at": "2026-12-05T14:34:08+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "128",
+      "item_id": "hn:50773964",
+      "summary_type": "extractive",
+      "title_zh": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "summary_zh": "Exercise may increase muscle size primarily by reducing protein breakdown"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "published_at": "2026-12-05T14:23:49+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "73",
+      "item_id": "hn:50773867",
+      "summary_type": "extractive",
+      "title_zh": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary_zh": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
+    },
+    {
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "summary": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://rlvrbook.com/",
+      "published_at": "2026-12-05T14:18:04+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "78",
+      "item_id": "hn:50773827",
+      "summary_type": "extractive",
+      "title_zh": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "summary_zh": "Reinforcement Learning from Verifiable Rewards (eBook)"
+    },
+    {
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "summary": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "published_at": "2026-12-05T14:00:02+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "55",
+      "item_id": "hn:50773634",
+      "summary_type": "extractive",
+      "title_zh": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "summary_zh": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic"
+    },
+    {
+      "title": "Website where an animated cat generates your password",
+      "summary": "Website where an animated cat generates your password",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.catpassword.com",
+      "published_at": "2026-12-05T13:49:49+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "185",
+      "item_id": "hn:50773516",
+      "summary_type": "extractive",
+      "title_zh": "Website where an animated cat generates your password",
+      "summary_zh": "Website where an animated cat generates your password"
+    },
+    {
+      "title": "A growing number of heists target cargoes of kit for data centres",
+      "summary": "A growing number of heists target cargoes of kit for data centres",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+      "published_at": "2026-12-05T13:46:02+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "35",
+      "item_id": "hn:50773480",
+      "summary_type": "extractive",
+      "title_zh": "A growing number of heists target cargoes of kit for data centres",
+      "summary_zh": "A growing number of heists target cargoes of kit for data centres"
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "summary": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "published_at": "2026-12-05T13:36:57+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "57",
+      "item_id": "hn:50773386",
+      "summary_type": "extractive",
+      "title_zh": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "summary_zh": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "summary": "Why not rewrite ESLint in Rust?",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "published_at": "2026-12-05T13:19:55+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "170",
+      "item_id": "hn:50773224",
+      "summary_type": "extractive",
+      "title_zh": "Why not rewrite ESLint in Rust?",
+      "summary_zh": "Why not rewrite ESLint in Rust?"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "summary": "OpenAI mcpfs: MCP Filesystem Tools",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/openai/mcpfs",
+      "published_at": "2026-12-05T13:06:08+00:00",
+      "tags": [
+        "llm",
+        "tool"
+      ],
+      "score": "89",
+      "item_id": "hn:50773105",
+      "summary_type": "extractive",
+      "title_zh": "OpenAI mcpfs: MCP Filesystem Tools",
+      "summary_zh": "OpenAI mcpfs: MCP Filesystem Tools"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "summary": "https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219...https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undea...",
+      "full_text": "https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219...https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undea...",
+      "source": "hacker news",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "published_at": "2026-12-05T12:51:07+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "441",
+      "item_id": "hn:50772977",
+      "summary_type": "extractive",
+      "title_zh": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "summary_zh": "https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219...https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undea..."
+    },
+    {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "summary": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/microtun/microtun-boot",
+      "published_at": "2026-12-05T12:50:49+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "70",
+      "item_id": "hn:50772972",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "summary_zh": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "summary": "Your Attention Costs $100k",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "published_at": "2026-12-05T10:41:53+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "910",
+      "item_id": "hn:50772169",
+      "summary_type": "extractive",
+      "title_zh": "Your Attention Costs $100k",
+      "summary_zh": "Your Attention Costs $100k"
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "summary": "California to require businesses to provide customers with human support",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "published_at": "2026-12-05T08:00:58+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "563",
+      "item_id": "hn:50771319",
+      "summary_type": "extractive",
+      "title_zh": "California to require businesses to provide customers with human support",
+      "summary_zh": "California to require businesses to provide customers with human support"
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "summary": "Google Play Integrity locks out alternative operating systems",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "published_at": "2026-12-05T06:44:19+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "696",
+      "item_id": "hn:50770970",
+      "summary_type": "extractive",
+      "title_zh": "Google Play Integrity locks out alternative operating systems",
+      "summary_zh": "Google Play Integrity locks out alternative operating systems"
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "summary": "NSA, NIST, and post-quantum cryptography (2022)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "published_at": "2026-12-05T06:29:36+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "188",
+      "item_id": "hn:50770896",
+      "summary_type": "extractive",
+      "title_zh": "NSA, NIST, and post-quantum cryptography (2022)",
+      "summary_zh": "NSA, NIST, and post-quantum cryptography (2022)"
+    },
+    {
+      "title": "FreeHand",
+      "summary": "FreeHand",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "published_at": "2026-12-05T05:29:40+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "306",
+      "item_id": "hn:50770612",
+      "summary_type": "extractive",
+      "title_zh": "FreeHand",
+      "summary_zh": "FreeHand"
+    },
+    {
+      "title": "BetterSPICE is a free SPICE circuit simulator",
+      "summary": "BetterSPICE is a free SPICE circuit simulator",
       "full_text": "",
       "source": "hacker news",
       "url": "https://bspicesim.com/",
@@ -28,11 +366,11 @@
       "tags": [
         "ai"
       ],
-      "score": "48",
+      "score": "232",
       "item_id": "hn:50770393",
       "summary_type": "extractive",
-      "title_zh": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "summary_zh": "BetterSPICE is a free, open-source SPICE circuit simulator"
+      "title_zh": "BetterSPICE is a free SPICE circuit simulator",
+      "summary_zh": "BetterSPICE is a free SPICE circuit simulator"
     },
     {
       "title": "What broke when I enabled PQC for Git and SSH",
@@ -44,364 +382,11 @@
       "tags": [
         "ai"
       ],
-      "score": "59",
+      "score": "193",
       "item_id": "hn:50770294",
       "summary_type": "extractive",
       "title_zh": "What broke when I enabled PQC for Git and SSH",
       "summary_zh": "What broke when I enabled PQC for Git and SSH"
-    },
-    {
-      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-      "summary": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
-      "published_at": "2026-12-05T02:33:21+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "16",
-      "item_id": "hn:50769564",
-      "summary_type": "extractive",
-      "title_zh": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-      "summary_zh": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert"
-    },
-    {
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "summary": "Tinybrowser: A browser running directly in the browser",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://tinybrowser.ericc.ch/",
-      "published_at": "2026-12-05T01:48:41+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "93",
-      "item_id": "hn:50769304",
-      "summary_type": "extractive",
-      "title_zh": "Tinybrowser: A browser running directly in the browser",
-      "summary_zh": "Tinybrowser: A browser running directly in the browser"
-    },
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "summary": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "published_at": "2026-12-04T22:28:51+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "223",
-      "item_id": "hn:50767789",
-      "summary_type": "extractive",
-      "title_zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "summary_zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
-    },
-    {
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "summary": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "published_at": "2026-12-04T22:12:40+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "178",
-      "item_id": "hn:50767641",
-      "summary_type": "extractive",
-      "title_zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "summary_zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4",
-      "full_text": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4",
-      "source": "hacker news",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "published_at": "2026-12-04T22:01:24+00:00",
-      "tags": [
-        "paper",
-        "llm"
-      ],
-      "score": "159",
-      "item_id": "hn:50767519",
-      "summary_type": "extractive",
-      "title_zh": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary_zh": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4"
-    },
-    {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "summary": "I just heard from a reliable source that ECC P-256 was broken",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "published_at": "2026-12-04T21:25:29+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "389",
-      "item_id": "hn:50767100",
-      "summary_type": "extractive",
-      "title_zh": "I just heard from a reliable source that ECC P-256 was broken",
-      "summary_zh": "I just heard from a reliable source that ECC P-256 was broken"
-    },
-    {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "Measuring model capabilities for pacing the frontier",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "published_at": "2026-12-04T19:32:35+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "163",
-      "item_id": "hn:50765700",
-      "summary_type": "extractive",
-      "title_zh": "Measuring model capabilities for pacing the frontier",
-      "summary_zh": "Measuring model capabilities for pacing the frontier"
-    },
-    {
-      "title": "Rust (game) is being rewritten in C#",
-      "summary": "Rust (game) is being rewritten in C#",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "published_at": "2026-12-04T18:57:46+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "111",
-      "item_id": "hn:50765213",
-      "summary_type": "extractive",
-      "title_zh": "Rust (game) is being rewritten in C#",
-      "summary_zh": "Rust (game) is being rewritten in C#"
-    },
-    {
-      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "summary": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-      "published_at": "2026-12-04T18:28:08+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "139",
-      "item_id": "hn:50764816",
-      "summary_type": "extractive",
-      "title_zh": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "summary_zh": "Darling: Steam, WebKit and the Road to Mac OS 9"
-    },
-    {
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "summary": "Our next chapter: Thunderbird Technologies Corporation",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "published_at": "2026-12-04T18:12:51+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "208",
-      "item_id": "hn:50764602",
-      "summary_type": "extractive",
-      "title_zh": "Our next chapter: Thunderbird Technologies Corporation",
-      "summary_zh": "Our next chapter: Thunderbird Technologies Corporation"
-    },
-    {
-      "title": "Open Source Volumetric Capture",
-      "summary": "Open Source Volumetric Capture",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://ritmps.github.io/chumps/",
-      "published_at": "2026-12-04T18:01:59+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "152",
-      "item_id": "hn:50764457",
-      "summary_type": "extractive",
-      "title_zh": "Open Source Volumetric Capture",
-      "summary_zh": "Open Source Volumetric Capture"
-    },
-    {
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "summary": "https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-e...",
-      "full_text": "https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-e...",
-      "source": "hacker news",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "published_at": "2026-12-04T17:56:12+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "241",
-      "item_id": "hn:50764364",
-      "summary_type": "extractive",
-      "title_zh": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "summary_zh": "https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-e..."
-    },
-    {
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "summary": "Into which trinitarian heresy hath ye fallen?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blesswrong.com",
-      "published_at": "2026-12-04T17:48:54+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "447",
-      "item_id": "hn:50764235",
-      "summary_type": "extractive",
-      "title_zh": "Into which trinitarian heresy hath ye fallen?",
-      "summary_zh": "Into which trinitarian heresy hath ye fallen?"
-    },
-    {
-      "title": "Icewind Dale",
-      "summary": "Icewind Dale",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.filfre.net/2026/12/icewind-dale/",
-      "published_at": "2026-12-04T17:08:25+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "184",
-      "item_id": "hn:50763626",
-      "summary_type": "extractive",
-      "title_zh": "Icewind Dale",
-      "summary_zh": "Icewind Dale"
-    },
-    {
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "summary": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "published_at": "2026-12-04T16:47:29+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "203",
-      "item_id": "hn:50763308",
-      "summary_type": "extractive",
-      "title_zh": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "summary_zh": "I pen plotted secp256k1 (Bitcoin's elliptic curve)"
-    },
-    {
-      "title": "The spectrum between coding and vibe coding",
-      "summary": "The spectrum between coding and vibe coding",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "published_at": "2026-12-04T16:33:53+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "183",
-      "item_id": "hn:50763084",
-      "summary_type": "extractive",
-      "title_zh": "The spectrum between coding and vibe coding",
-      "summary_zh": "The spectrum between coding and vibe coding"
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages.",
-      "full_text": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, ",
-      "source": "hacker news",
-      "url": "https://github.com/weavon/weavon",
-      "published_at": "2026-12-04T16:03:19+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "268",
-      "item_id": "hn:50762625",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "summary_zh": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages."
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://an.dywa.ng/ecc.html",
-      "published_at": "2026-12-04T16:00:11+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "855",
-      "item_id": "hn:50762585",
-      "summary_type": "extractive",
-      "title_zh": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary_zh": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
-    },
-    {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "summary": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://cleanyour.tv",
-      "published_at": "2026-12-04T15:44:29+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "493",
-      "item_id": "hn:50762368",
-      "summary_type": "extractive",
-      "title_zh": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "summary_zh": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
-    },
-    {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "summary": "Wax: A User-Friendly Syntax for WebAssembly",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "published_at": "2026-12-04T15:12:21+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "198",
-      "item_id": "hn:50761885",
-      "summary_type": "extractive",
-      "title_zh": "Wax: A User-Friendly Syntax for WebAssembly",
-      "summary_zh": "Wax: A User-Friendly Syntax for WebAssembly"
-    },
-    {
-      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-      "summary": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "published_at": "2026-12-04T12:37:52+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "679",
-      "item_id": "hn:50759957",
-      "summary_type": "extractive",
-      "title_zh": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-      "summary_zh": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit"
-    },
-    {
-      "title": "An OS with no threads: The Actor Model",
-      "summary": "An OS with no threads: The Actor Model",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "published_at": "2026-12-04T09:34:13+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "324",
-      "item_id": "hn:50758542",
-      "summary_type": "extractive",
-      "title_zh": "An OS with no threads: The Actor Model",
-      "summary_zh": "An OS with no threads: The Actor Model"
     },
     {
       "title": "Intellectual Debt After Generative AI",
@@ -413,7 +398,7 @@
       "tags": [
         "ai"
       ],
-      "score": "551",
+      "score": "670",
       "item_id": "hn:50757517",
       "summary_type": "extractive",
       "title_zh": "Intellectual Debt After Generative AI",
@@ -428,9 +413,9 @@
       "published_at": "2026-12-03T18:59:57Z",
       "tags": [
         "paper",
+        "tool",
         "vision",
-        "agent",
-        "tool"
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06322v1",
@@ -446,8 +431,8 @@
       "url": "http://arxiv.org/abs/2612.06318v1",
       "published_at": "2026-12-03T18:59:52Z",
       "tags": [
-        "vision",
         "llm",
+        "vision",
         "paper"
       ],
       "score": "📄",
@@ -464,10 +449,10 @@
       "url": "http://arxiv.org/abs/2612.06312v1",
       "published_at": "2026-12-03T18:59:23Z",
       "tags": [
-        "vision",
-        "paper",
         "llm",
-        "tool"
+        "vision",
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06312v1",
@@ -500,10 +485,10 @@
       "url": "http://arxiv.org/abs/2612.06304v1",
       "published_at": "2026-12-03T18:59:00Z",
       "tags": [
-        "paper",
-        "vision",
         "llm",
-        "tool"
+        "vision",
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06304v1",
@@ -519,8 +504,8 @@
       "url": "http://arxiv.org/abs/2612.06302v1",
       "published_at": "2026-12-03T18:58:47Z",
       "tags": [
-        "vision",
         "llm",
+        "vision",
         "paper"
       ],
       "score": "📄",
@@ -554,8 +539,8 @@
       "url": "http://arxiv.org/abs/2612.06293v1",
       "published_at": "2026-12-03T18:56:49Z",
       "tags": [
-        "vision",
         "llm",
+        "vision",
         "paper"
       ],
       "score": "📄",
@@ -572,8 +557,8 @@
       "url": "http://arxiv.org/abs/2612.06285v1",
       "published_at": "2026-12-03T18:54:57Z",
       "tags": [
-        "vision",
         "agent",
+        "vision",
         "paper"
       ],
       "score": "📄",
@@ -590,8 +575,8 @@
       "url": "http://arxiv.org/abs/2612.06259v1",
       "published_at": "2026-12-03T18:46:26Z",
       "tags": [
-        "paper",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06259v1",
@@ -607,8 +592,8 @@
       "url": "http://arxiv.org/abs/2612.06243v1",
       "published_at": "2026-12-03T18:39:41Z",
       "tags": [
-        "paper",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06243v1",
@@ -624,8 +609,8 @@
       "url": "http://arxiv.org/abs/2612.06225v1",
       "published_at": "2026-12-03T18:30:10Z",
       "tags": [
-        "paper",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06225v1",
@@ -641,10 +626,10 @@
       "url": "http://arxiv.org/abs/2612.06223v1",
       "published_at": "2026-12-03T18:29:31Z",
       "tags": [
-        "paper",
-        "vision",
         "llm",
-        "tool"
+        "vision",
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06223v1",
@@ -660,8 +645,8 @@
       "url": "http://arxiv.org/abs/2612.06215v1",
       "published_at": "2026-12-03T18:24:04Z",
       "tags": [
-        "paper",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06215v1",
@@ -677,9 +662,9 @@
       "url": "http://arxiv.org/abs/2612.06192v1",
       "published_at": "2026-12-03T18:12:36Z",
       "tags": [
-        "paper",
         "llm",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06192v1",
@@ -695,9 +680,9 @@
       "url": "http://arxiv.org/abs/2612.06175v1",
       "published_at": "2026-12-03T18:03:52Z",
       "tags": [
-        "paper",
         "llm",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06175v1",
@@ -714,8 +699,8 @@
       "published_at": "2026-12-03T18:00:42Z",
       "tags": [
         "paper",
-        "agent",
-        "tool"
+        "tool",
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06172v1",
@@ -731,8 +716,8 @@
       "url": "http://arxiv.org/abs/2612.06170v1",
       "published_at": "2026-12-03T17:58:15Z",
       "tags": [
-        "paper",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06170v1",
@@ -748,8 +733,8 @@
       "url": "http://arxiv.org/abs/2612.06167v1",
       "published_at": "2026-12-03T17:55:15Z",
       "tags": [
-        "paper",
-        "agent"
+        "agent",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06167v1",
@@ -765,9 +750,9 @@
       "url": "http://arxiv.org/abs/2612.06157v1",
       "published_at": "2026-12-03T17:44:48Z",
       "tags": [
-        "paper",
         "llm",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.06157v1",
@@ -776,68 +761,84 @@
       "summary_zh": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their inte"
     },
     {
-      "title": "The Demise of Deno",
-      "summary": "The Demise of Deno",
+      "title": "Forced Colour Testing",
+      "summary": "Forced Colour Testing",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://kitsonkelly.com/posts/demise-of-deno",
-      "published_at": "2026-12-03T16:25:15+00:00",
+      "url": "https://www.24a11y.com/2026/forced-colour-testing/",
+      "published_at": "2026-12-03T08:50:22+00:00",
       "tags": [
         "ai"
       ],
-      "score": "36",
-      "item_id": "hn:50748207",
+      "score": "20",
+      "item_id": "hn:50742755",
       "summary_type": "extractive",
-      "title_zh": "The Demise of Deno",
-      "summary_zh": "The Demise of Deno"
+      "title_zh": "Forced Colour Testing",
+      "summary_zh": "Forced Colour Testing"
     },
     {
-      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-      "summary": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+      "summary": "13 Years' Data Fuels NASA's Prithvi AI Model",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-      "published_at": "2026-12-03T00:58:03+00:00",
+      "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+      "published_at": "2026-12-02T20:40:43+00:00",
       "tags": [
         "ai"
       ],
-      "score": "31",
-      "item_id": "hn:50739109",
+      "score": "5",
+      "item_id": "hn:50735798",
       "summary_type": "extractive",
-      "title_zh": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-      "summary_zh": "Boris and Tibo: Silicon Valley Embraces the Franchise Player"
+      "title_zh": "13 Years' Data Fuels NASA's Prithvi AI Model",
+      "summary_zh": "13 Years' Data Fuels NASA's Prithvi AI Model"
     },
     {
-      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-      "summary": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "summary": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://nand2mario.github.io/posts/2026/z86/",
-      "published_at": "2026-12-02T15:01:22+00:00",
+      "url": "https://scene.p10node.org/en",
+      "published_at": "2026-12-02T19:43:26+00:00",
       "tags": [
         "ai"
       ],
-      "score": "24",
-      "item_id": "hn:50729878",
+      "score": "115",
+      "item_id": "hn:50734761",
       "summary_type": "extractive",
-      "title_zh": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-      "summary_zh": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA"
+      "title_zh": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "summary_zh": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique"
     },
     {
-      "title": "Termite Mounds as Colimits",
-      "summary": "Termite Mounds as Colimits",
+      "title": "For random numbers on the GPU, encrypt a counter",
+      "summary": "For random numbers on the GPU, encrypt a counter",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://presheaf.blogspot.com/2026/12/termite-mounds-as-colimits.html",
-      "published_at": "2026-12-01T18:35:55+00:00",
+      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+      "published_at": "2026-12-02T19:25:21+00:00",
       "tags": [
         "ai"
       ],
-      "score": "4",
-      "item_id": "hn:50719049",
+      "score": "26",
+      "item_id": "hn:50734463",
       "summary_type": "extractive",
-      "title_zh": "Termite Mounds as Colimits",
-      "summary_zh": "Termite Mounds as Colimits"
+      "title_zh": "For random numbers on the GPU, encrypt a counter",
+      "summary_zh": "For random numbers on the GPU, encrypt a counter"
+    },
+    {
+      "title": "Making cement in seconds just needs a big microwave",
+      "summary": "Making cement in seconds just needs a big microwave",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "published_at": "2026-12-02T00:13:24+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "105",
+      "item_id": "hn:50723145",
+      "summary_type": "extractive",
+      "title_zh": "Making cement in seconds just needs a big microwave",
+      "summary_zh": "Making cement in seconds just needs a big microwave"
     }
   ]
 }

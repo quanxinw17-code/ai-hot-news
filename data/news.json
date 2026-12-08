@@ -1,374 +1,438 @@
 {
-  "updated_at": "2026-12-07T07:44:28.005090+00:00",
+  "updated_at": "2026-12-08T01:46:29.481740+00:00",
   "count": 50,
   "items": [
     {
-      "title": "The Nvidia Trainwreck",
-      "summary": "The Nvidia Trainwreck",
+      "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "summary": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-      "published_at": "2026-12-07T07:28:53+00:00",
+      "url": "https://www.sidewalkarchive.com",
+      "published_at": "2026-12-08T00:42:03+00:00",
       "tags": [
         "ai"
       ],
-      "score": "5",
-      "item_id": "hn:50792257",
+      "score": "9",
+      "item_id": "hn:50802780",
       "summary_type": "extractive",
-      "title_zh": "The Nvidia Trainwreck",
-      "summary_zh": "The Nvidia Trainwreck"
+      "title_zh": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "summary_zh": "Sidewalk Archive: How has ordinary life changed since the earliest films?"
     },
     {
-      "title": "Pqtls: Verify your migration to hybrid post-quantum TLS, from src to live prd",
-      "summary": "Pqtls: Verify your migration to hybrid post-quantum TLS, from src to live prd",
-      "full_text": "",
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "summary": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
+      "full_text": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
       "source": "hacker news",
-      "url": "https://github.com/PelagionRobotics/pelagion-quantum-handshake",
-      "published_at": "2026-12-07T05:23:39+00:00",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "published_at": "2026-12-08T00:30:19+00:00",
       "tags": [
         "ai"
       ],
-      "score": "4",
-      "item_id": "hn:50791434",
+      "score": "19",
+      "item_id": "hn:50802686",
       "summary_type": "extractive",
-      "title_zh": "Pqtls: Verify your migration to hybrid post-quantum TLS, from src to live prd",
-      "summary_zh": "Pqtls: Verify your migration to hybrid post-quantum TLS, from src to live prd"
+      "title_zh": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "summary_zh": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated."
     },
     {
-      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "summary": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "full_text": "",
+      "title": "Beyond the Theorem Economy",
+      "summary": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and v",
+      "full_text": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and v",
       "source": "hacker news",
-      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-      "published_at": "2026-12-07T03:57:18+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "103",
-      "item_id": "hn:50790856",
-      "summary_type": "extractive",
-      "title_zh": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "summary_zh": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit"
-    },
-    {
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "summary": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://chetaslua.github.io/pelican-ride/",
-      "published_at": "2026-12-07T03:41:28+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "373",
-      "item_id": "hn:50790743",
-      "summary_type": "extractive",
-      "title_zh": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "summary_zh": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>"
-    },
-    {
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "summary": "FreeCAD 26.3 released, moving to three releases a year",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "published_at": "2026-12-07T03:31:52+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "80",
-      "item_id": "hn:50790663",
-      "summary_type": "extractive",
-      "title_zh": "FreeCAD 26.3 released, moving to three releases a year",
-      "summary_zh": "FreeCAD 26.3 released, moving to three releases a year"
-    },
-    {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "summary": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "published_at": "2026-12-07T03:19:31+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "119",
-      "item_id": "hn:50790598",
-      "summary_type": "extractive",
-      "title_zh": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "summary_zh": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
-    },
-    {
-      "title": "The Proof in the Code",
-      "summary": "The Proof in the Code",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
-      "published_at": "2026-12-07T02:03:46+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "21",
-      "item_id": "hn:50790124",
-      "summary_type": "extractive",
-      "title_zh": "The Proof in the Code",
-      "summary_zh": "The Proof in the Code"
-    },
-    {
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "summary": "Anonymous Lean proof of resolution of singularities",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "published_at": "2026-12-07T01:58:58+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "333",
-      "item_id": "hn:50790089",
-      "summary_type": "extractive",
-      "title_zh": "Anonymous Lean proof of resolution of singularities",
-      "summary_zh": "Anonymous Lean proof of resolution of singularities"
-    },
-    {
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "summary": "\"ARR\" Stands for \"Fraud\"",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-      "published_at": "2026-12-06T23:45:32+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "150",
-      "item_id": "hn:50789142",
-      "summary_type": "extractive",
-      "title_zh": "\"ARR\" Stands for \"Fraud\"",
-      "summary_zh": "\"ARR\" Stands for \"Fraud\""
-    },
-    {
-      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "summary": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "published_at": "2026-12-06T22:32:45+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "228",
-      "item_id": "hn:50788570",
-      "summary_type": "extractive",
-      "title_zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-      "summary_zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
-    },
-    {
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "summary": "Show HN: German Enigma Machine Walkthrough",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://raemond.com/enigma/",
-      "published_at": "2026-12-06T21:36:50+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "119",
-      "item_id": "hn:50788058",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: German Enigma Machine Walkthrough",
-      "summary_zh": "Show HN: German Enigma Machine Walkthrough"
-    },
-    {
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "summary": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "published_at": "2026-12-06T21:33:36+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "162",
-      "item_id": "hn:50788025",
-      "summary_type": "extractive",
-      "title_zh": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "summary_zh": "Open source firmware for MediaTek MT7601U USB WiFi cards"
-    },
-    {
-      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
-      "summary": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
-      "published_at": "2026-12-06T21:29:40+00:00",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "published_at": "2026-12-07T23:56:19+00:00",
       "tags": [
         "ai"
       ],
       "score": "37",
-      "item_id": "hn:50787980",
+      "item_id": "hn:50802424",
       "summary_type": "extractive",
-      "title_zh": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
-      "summary_zh": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU"
+      "title_zh": "Beyond the Theorem Economy",
+      "summary_zh": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and v"
     },
     {
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "summary": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "summary": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-      "published_at": "2026-12-06T21:26:22+00:00",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "published_at": "2026-12-07T21:20:41+00:00",
       "tags": [
         "ai"
       ],
-      "score": "130",
-      "item_id": "hn:50787943",
+      "score": "151",
+      "item_id": "hn:50800830",
       "summary_type": "extractive",
-      "title_zh": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "summary_zh": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2"
+      "title_zh": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "summary_zh": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets"
     },
     {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "NSA weighing restrictions on AI-powered cryptography work",
-      "full_text": "",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "summary": "https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;",
+      "full_text": "https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;",
       "source": "hacker news",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "published_at": "2026-12-06T20:29:13+00:00",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "published_at": "2026-12-07T21:06:26+00:00",
       "tags": [
         "ai"
       ],
-      "score": "277",
-      "item_id": "hn:50787397",
+      "score": "379",
+      "item_id": "hn:50800677",
       "summary_type": "extractive",
-      "title_zh": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary_zh": "NSA weighing restrictions on AI-powered cryptography work"
+      "title_zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "summary_zh": "https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;"
     },
     {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "summary": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "published_at": "2026-12-06T20:21:36+00:00",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "published_at": "2026-12-07T19:49:54+00:00",
       "tags": [
         "ai"
       ],
-      "score": "611",
-      "item_id": "hn:50787332",
+      "score": "246",
+      "item_id": "hn:50799662",
       "summary_type": "extractive",
-      "title_zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "summary_zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
+      "title_zh": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary_zh": "Cohere Transcribe 2: Open-Weight Speech Recognition"
     },
     {
-      "title": "John Scalzi – Five Years a Church Owner",
-      "summary": "John Scalzi – Five Years a Church Owner",
+      "title": "Disruption with GitHub Actions",
+      "summary": "Disruption with GitHub Actions",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/",
-      "published_at": "2026-12-06T20:16:22+00:00",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "published_at": "2026-12-07T19:30:37+00:00",
       "tags": [
         "ai"
       ],
-      "score": "58",
-      "item_id": "hn:50787271",
+      "score": "101",
+      "item_id": "hn:50799396",
       "summary_type": "extractive",
-      "title_zh": "John Scalzi – Five Years a Church Owner",
-      "summary_zh": "John Scalzi – Five Years a Church Owner"
+      "title_zh": "Disruption with GitHub Actions",
+      "summary_zh": "Disruption with GitHub Actions"
     },
     {
-      "title": "Robotic dog designed to scare off bears",
-      "summary": "Robotic dog designed to scare off bears",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "summary": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-      "published_at": "2026-12-06T18:38:33+00:00",
+      "url": "https://defyallchallenges.com/",
+      "published_at": "2026-12-07T19:11:24+00:00",
       "tags": [
         "ai"
       ],
-      "score": "48",
-      "item_id": "hn:50786310",
+      "score": "118",
+      "item_id": "hn:50799160",
       "summary_type": "extractive",
-      "title_zh": "Robotic dog designed to scare off bears",
-      "summary_zh": "Robotic dog designed to scare off bears"
+      "title_zh": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "summary_zh": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it"
     },
     {
-      "title": "How fast can you break an elliptic curve?",
-      "summary": "How fast can you break an elliptic curve?",
+      "title": "Show HN: A map of where your savings would last a lifetime",
+      "summary": "Show HN: A map of where your savings would last a lifetime",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://ecdlp.live/",
-      "published_at": "2026-12-06T17:44:04+00:00",
+      "url": "https://wheretoretire.app",
+      "published_at": "2026-12-07T18:50:29+00:00",
       "tags": [
         "ai"
       ],
-      "score": "257",
-      "item_id": "hn:50785772",
+      "score": "83",
+      "item_id": "hn:50798894",
       "summary_type": "extractive",
-      "title_zh": "How fast can you break an elliptic curve?",
-      "summary_zh": "How fast can you break an elliptic curve?"
+      "title_zh": "Show HN: A map of where your savings would last a lifetime",
+      "summary_zh": "Show HN: A map of where your savings would last a lifetime"
     },
     {
-      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "summary": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "summary": "Six years ago, the HN comment https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.I&#x27;ve written a bl",
+      "full_text": "Six years ago, the HN comment https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.I&#x27;ve written a bl",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "published_at": "2026-12-07T18:46:09+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "650",
+      "item_id": "hn:50798828",
+      "summary_type": "extractive",
+      "title_zh": "Thank You HN: Six Years of Mathematics",
+      "summary_zh": "Six years ago, the HN comment https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.I&#x27;ve written a bl"
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.They came back 5 minutes later with said clone, and although it was extremely ",
+      "full_text": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.They came back 5 minutes later with said clone, and although it was extremely ",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "published_at": "2026-12-07T17:37:36+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "321",
+      "item_id": "hn:50797973",
+      "summary_type": "extractive",
+      "title_zh": "Ask HN: Is Learning a Waste of Time?",
+      "summary_zh": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.They came back 5 minutes later with said clone, and although it was extremely "
+    },
+    {
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "summary": "Converge (YC S23) is hiring a product engineer (NYC)",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://artie.com/careers",
-      "published_at": "2026-12-06T17:04:06+00:00",
+      "url": "https://www.runconverge.com/careers/product-engineer",
+      "published_at": "2026-12-07T17:01:25+00:00",
       "tags": [
         "ai"
       ],
       "score": "1",
-      "item_id": "hn:50785408",
+      "item_id": "hn:50797518",
       "summary_type": "extractive",
-      "title_zh": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "summary_zh": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES"
+      "title_zh": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "summary_zh": "Converge (YC S23) is hiring a product engineer (NYC)"
     },
     {
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "summary": "Cracking the cryptogram in a Zürich law firm's window",
+      "title": "They are vibecoding in the field",
+      "summary": "They are vibecoding in the field",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "published_at": "2026-12-06T16:20:37+00:00",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "published_at": "2026-12-07T17:00:54+00:00",
       "tags": [
         "ai"
       ],
-      "score": "500",
-      "item_id": "hn:50785014",
+      "score": "446",
+      "item_id": "hn:50797510",
       "summary_type": "extractive",
-      "title_zh": "Cracking the cryptogram in a Zürich law firm's window",
-      "summary_zh": "Cracking the cryptogram in a Zürich law firm's window"
+      "title_zh": "They are vibecoding in the field",
+      "summary_zh": "They are vibecoding in the field"
     },
     {
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "summary": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "title": "GitHub needs collective moderation primitives",
+      "summary": "GitHub needs collective moderation primitives",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "published_at": "2026-12-06T14:28:54+00:00",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "published_at": "2026-12-07T16:54:26+00:00",
       "tags": [
         "ai"
       ],
-      "score": "304",
-      "item_id": "hn:50784058",
+      "score": "180",
+      "item_id": "hn:50797440",
       "summary_type": "extractive",
-      "title_zh": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "summary_zh": "Mt. Gox still hasn't finished paying creditors, 12 years on"
+      "title_zh": "GitHub needs collective moderation primitives",
+      "summary_zh": "GitHub needs collective moderation primitives"
     },
     {
-      "title": "Local models are good enough now",
-      "summary": "Local models are good enough now",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "summary": "Small acts of kindness matter more than you think (2023)",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "published_at": "2026-12-06T12:32:50+00:00",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "published_at": "2026-12-07T16:44:34+00:00",
       "tags": [
         "ai"
       ],
-      "score": "581",
-      "item_id": "hn:50783316",
+      "score": "282",
+      "item_id": "hn:50797321",
       "summary_type": "extractive",
-      "title_zh": "Local models are good enough now",
-      "summary_zh": "Local models are good enough now"
+      "title_zh": "Small acts of kindness matter more than you think (2023)",
+      "summary_zh": "Small acts of kindness matter more than you think (2023)"
+    },
+    {
+      "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+      "summary": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "published_at": "2026-12-07T16:26:54+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "153",
+      "item_id": "hn:50797112",
+      "summary_type": "extractive",
+      "title_zh": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+      "summary_zh": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).",
+      "full_text": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project managemen",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "published_at": "2026-12-07T15:39:06+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "167",
+      "item_id": "hn:50796504",
+      "summary_type": "extractive",
+      "title_zh": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "summary_zh": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example)."
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Lawmakers Probe Data Security at ID Verification Firms",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "published_at": "2026-12-07T15:19:41+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "177",
+      "item_id": "hn:50796259",
+      "summary_type": "extractive",
+      "title_zh": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary_zh": "Lawmakers Probe Data Security at ID Verification Firms"
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "summary": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "published_at": "2026-12-07T13:02:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "374",
+      "item_id": "hn:50794739",
+      "summary_type": "extractive",
+      "title_zh": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "summary_zh": "P-256, Workhorse Elliptic Curve, Dies at 29"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "summary": "https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-...https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5...",
+      "full_text": "https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-...https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5...",
+      "source": "hacker news",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "published_at": "2026-12-07T12:12:10+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "314",
+      "item_id": "hn:50794287",
+      "summary_type": "extractive",
+      "title_zh": "Tesla and SpaceX end talks over merger",
+      "summary_zh": "https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-...https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5..."
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "summary": "Critical Vulnerability Chain in TeamViewer Clients",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "published_at": "2026-12-07T11:35:17+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "522",
+      "item_id": "hn:50793983",
+      "summary_type": "extractive",
+      "title_zh": "Critical Vulnerability Chain in TeamViewer Clients",
+      "summary_zh": "Critical Vulnerability Chain in TeamViewer Clients"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "summary": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "published_at": "2026-12-07T10:46:20+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "503",
+      "item_id": "hn:50793627",
+      "summary_type": "extractive",
+      "title_zh": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "summary_zh": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "summary": "So all software is free as in money now?",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "published_at": "2026-12-07T08:43:46+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "498",
+      "item_id": "hn:50792816",
+      "summary_type": "extractive",
+      "title_zh": "So all software is free as in money now?",
+      "summary_zh": "So all software is free as in money now?"
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "summary": "A Better UTF-8 Automaton",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "published_at": "2026-12-06T12:55:15+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "89",
+      "item_id": "hn:50783437",
+      "summary_type": "extractive",
+      "title_zh": "A Better UTF-8 Automaton",
+      "summary_zh": "A Better UTF-8 Automaton"
+    },
+    {
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "summary": "First footage of an anglerfish sucking prey into its toothed maw",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.cbc.ca/lite/story/9.7447059",
+      "published_at": "2026-12-06T01:50:05+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "39",
+      "item_id": "hn:50780079",
+      "summary_type": "extractive",
+      "title_zh": "First footage of an anglerfish sucking prey into its toothed maw",
+      "summary_zh": "First footage of an anglerfish sucking prey into its toothed maw"
+    },
+    {
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "summary": "Hi HackerNews, I&#x27;m the author of gvx.I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel in userspace.It supports standard OCI containers, dind, and local k3s clusters, and provides a docker cli-style standalone CLI (rungvx), an embeddable Go library, and a desktop GUI for macOS and Windows (https:&#x2F;&#x2F;github.com&#x2F;ironpark&#x2F;gvx-desktop) . I paid special attention to mini",
+      "full_text": "Hi HackerNews, I&#x27;m the author of gvx.I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel in userspace.It supports standard OCI containers, dind, and local k3s clusters, and provides a docker cli-style standalone CLI (rungvx), an embeddable Go library, and a desktop GUI for macOS and Windows (https:&#x2F;&#x2F;github.com&#x2F;ironpark&#x2F;gvx-desktop) . I paid special attention to mini",
+      "source": "hacker news",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "published_at": "2026-12-05T15:20:15+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "56",
+      "item_id": "hn:50774390",
+      "summary_type": "extractive",
+      "title_zh": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "summary_zh": "Hi HackerNews, I&#x27;m the author of gvx.I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel in userspace.It supports standard OCI containers, dind, and local k3s clusters, and provides a docker cli-style standalone CLI (rungvx), an embeddable Go library, and a desktop GUI for macOS and Windows (https:&#x2F;&#x2F;github.com&#x2F;ironpark&#x2F;gvx-desktop) . I paid special attention to mini"
+    },
+    {
+      "title": "Tiling the Plane with Pentagons",
+      "summary": "Tiling the Plane with Pentagons",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://plus.maths.org/trouble-five",
+      "published_at": "2026-12-05T11:17:23+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "22",
+      "item_id": "hn:50772341",
+      "summary_type": "extractive",
+      "title_zh": "Tiling the Plane with Pentagons",
+      "summary_zh": "Tiling the Plane with Pentagons"
     },
     {
       "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
@@ -430,9 +494,9 @@
       "published_at": "2026-12-04T18:31:24Z",
       "tags": [
         "paper",
-        "llm",
         "agent",
-        "tool"
+        "tool",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07926v1",
@@ -482,9 +546,9 @@
       "url": "http://arxiv.org/abs/2612.07896v1",
       "published_at": "2026-12-04T18:02:32Z",
       "tags": [
-        "vision",
+        "paper",
         "llm",
-        "paper"
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07896v1",
@@ -518,8 +582,8 @@
       "published_at": "2026-12-04T17:55:23Z",
       "tags": [
         "paper",
-        "llm",
-        "agent"
+        "agent",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07885v1",
@@ -536,8 +600,8 @@
       "published_at": "2026-12-04T17:48:34Z",
       "tags": [
         "paper",
-        "llm",
-        "tool"
+        "tool",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07874v1",
@@ -553,9 +617,9 @@
       "url": "http://arxiv.org/abs/2612.07869v1",
       "published_at": "2026-12-04T17:43:30Z",
       "tags": [
-        "vision",
+        "paper",
         "llm",
-        "paper"
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07869v1",
@@ -572,9 +636,9 @@
       "published_at": "2026-12-04T17:36:43Z",
       "tags": [
         "paper",
-        "llm",
         "agent",
-        "tool"
+        "tool",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07857v1",
@@ -608,8 +672,8 @@
       "url": "http://arxiv.org/abs/2612.07837v1",
       "published_at": "2026-12-04T17:17:02Z",
       "tags": [
-        "vision",
-        "paper"
+        "paper",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07837v1",
@@ -643,9 +707,9 @@
       "published_at": "2026-12-04T17:10:24Z",
       "tags": [
         "paper",
-        "llm",
         "agent",
-        "tool"
+        "tool",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07822v1",
@@ -712,8 +776,8 @@
       "url": "http://arxiv.org/abs/2612.07782v1",
       "published_at": "2026-12-04T16:43:06Z",
       "tags": [
-        "vision",
-        "paper"
+        "paper",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.07782v1",
@@ -722,116 +786,52 @@
       "summary_zh": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture the rich information of real-world multimodal media. To overcome these limitations, we introduce the Expressive Multimodal Graph (EMG) generation task. EMG extracts structured, high-order knowledge such as named entities, conversations, claims, and events across real-world videos"
     },
     {
-      "title": "Visited Links Are Purple",
-      "summary": "Visited Links Are Purple",
+      "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+      "summary": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://dbushell.com/2026/11/16/visited-links/",
-      "published_at": "2026-12-04T13:40:08+00:00",
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "published_at": "2026-12-04T15:33:24+00:00",
       "tags": [
         "ai"
       ],
-      "score": "40",
-      "item_id": "hn:50760568",
+      "score": "52",
+      "item_id": "hn:50762214",
       "summary_type": "extractive",
-      "title_zh": "Visited Links Are Purple",
-      "summary_zh": "Visited Links Are Purple"
+      "title_zh": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+      "summary_zh": "Dehydrated 'water bears' may be able to survive a millennium on Mars"
     },
     {
-      "title": "The Arraylist That Never Moves",
-      "summary": "The Arraylist That Never Moves",
+      "title": "Xbox partners CLI",
+      "summary": "Xbox partners CLI",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
-      "published_at": "2026-12-04T09:11:26+00:00",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "published_at": "2026-12-03T12:13:29+00:00",
       "tags": [
         "ai"
       ],
-      "score": "33",
-      "item_id": "hn:50758346",
+      "score": "169",
+      "item_id": "hn:50744488",
       "summary_type": "extractive",
-      "title_zh": "The Arraylist That Never Moves",
-      "summary_zh": "The Arraylist That Never Moves"
+      "title_zh": "Xbox partners CLI",
+      "summary_zh": "Xbox partners CLI"
     },
     {
-      "title": "Hardware design rules you should never break",
-      "summary": "Hardware design rules you should never break",
+      "title": "No New Crops",
+      "summary": "No New Crops",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "published_at": "2026-12-03T23:23:49+00:00",
+      "url": "https://ambrook.com/offrange/perspective/no-new-crops",
+      "published_at": "2026-12-02T13:00:07+00:00",
       "tags": [
         "ai"
       ],
-      "score": "117",
-      "item_id": "hn:50753954",
+      "score": "27",
+      "item_id": "hn:50728495",
       "summary_type": "extractive",
-      "title_zh": "Hardware design rules you should never break",
-      "summary_zh": "Hardware design rules you should never break"
-    },
-    {
-      "title": "The software industry was built on a capability gap that no longer exists",
-      "summary": "The software industry was built on a capability gap that no longer exists",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
-      "published_at": "2026-12-03T18:14:30+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "39",
-      "item_id": "hn:50750056",
-      "summary_type": "extractive",
-      "title_zh": "The software industry was built on a capability gap that no longer exists",
-      "summary_zh": "The software industry was built on a capability gap that no longer exists"
-    },
-    {
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "summary": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://arxiv.org/abs/2612.00568",
-      "published_at": "2026-12-02T21:29:11+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "73",
-      "item_id": "hn:50736518",
-      "summary_type": "extractive",
-      "title_zh": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "summary_zh": "Quantization Everywhere with Rotated Fourier Surrogate"
-    },
-    {
-      "title": "A Design for a Mechanical Computer",
-      "summary": "A Design for a Mechanical Computer",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
-      "published_at": "2026-12-01T16:40:06+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "9",
-      "item_id": "hn:50717212",
-      "summary_type": "extractive",
-      "title_zh": "A Design for a Mechanical Computer",
-      "summary_zh": "A Design for a Mechanical Computer"
-    },
-    {
-      "title": "I randomly started caring about coconut water",
-      "summary": "https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html",
-      "full_text": "https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html",
-      "source": "hacker news",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "published_at": "2026-12-01T16:14:11+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "416",
-      "item_id": "hn:50716851",
-      "summary_type": "extractive",
-      "title_zh": "I randomly started caring about coconut water",
-      "summary_zh": "https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html"
+      "title_zh": "No New Crops",
+      "summary_zh": "No New Crops"
     }
   ]
 }

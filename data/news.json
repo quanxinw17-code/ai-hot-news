@@ -1,74 +1,395 @@
 {
-  "updated_at": "2026-12-11T14:47:27.824666+00:00",
+  "updated_at": "2026-12-12T09:20:08.457884+00:00",
   "count": 50,
   "items": [
     {
-      "title": "HashiCorp hasn't updated about the breach since 44 hours",
-      "summary": "HashiCorp hasn't updated about the breach since 44 hours",
+      "title": "Humans Have Rights. Machines Do Not",
+      "summary": "Humans Have Rights. Machines Do Not",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-      "published_at": "2026-12-11T13:44:03+00:00",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "published_at": "2026-12-12T07:46:51+00:00",
       "tags": [
         "ai"
       ],
-      "score": "21",
-      "item_id": "hn:50852885",
+      "score": "104",
+      "item_id": "hn:50863491",
       "summary_type": "extractive",
-      "title_zh": "HashiCorp hasn't updated about the breach since 44 hours",
-      "summary_zh": "HashiCorp hasn't updated about the breach since 44 hours"
+      "title_zh": "Humans Have Rights. Machines Do Not",
+      "summary_zh": "Humans Have Rights. Machines Do Not"
     },
     {
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "summary": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "summary": "Is AI killing Advent of Code? It's half the size it used to be",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "published_at": "2026-12-11T12:16:48+00:00",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "published_at": "2026-12-12T07:46:04+00:00",
       "tags": [
         "ai"
       ],
-      "score": "217",
-      "item_id": "hn:50851912",
+      "score": "12",
+      "item_id": "hn:50863489",
       "summary_type": "extractive",
-      "title_zh": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "summary_zh": "Whoops We All Relied on Microsoft and Got Burned Again"
+      "title_zh": "Is AI killing Advent of Code? It's half the size it used to be",
+      "summary_zh": "Is AI killing Advent of Code? It's half the size it used to be"
     },
     {
-      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-      "summary": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "summary": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24&#x2F;7 on 1 GB RAM without reloading tabs). It&#x27;s designed as a PWA so works full screen by &quot;Adding to home screen&quot; from Safari.",
+      "full_text": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24&#x2F;7 on 1 GB RAM without reloading tabs). It&#x27;s designed as a PWA so works full screen by &quot;Adding to home screen&quot; from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall a",
+      "source": "hacker news",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "published_at": "2026-12-12T06:23:05+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "8",
+      "item_id": "hn:50863119",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "summary_zh": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24&#x2F;7 on 1 GB RAM without reloading tabs). It&#x27;s designed as a PWA so works full screen by &quot;Adding to home screen&quot; from Safari."
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "summary": "Notes on the TRACE Act",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "published_at": "2026-12-12T05:16:54+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "94",
+      "item_id": "hn:50862859",
+      "summary_type": "extractive",
+      "title_zh": "Notes on the TRACE Act",
+      "summary_zh": "Notes on the TRACE Act"
+    },
+    {
+      "title": "Interoperable Context",
+      "summary": "Interoperable Context",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://interoperable-context.org/en/letter",
+      "published_at": "2026-12-12T05:00:39+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "15",
+      "item_id": "hn:50862783",
+      "summary_type": "extractive",
+      "title_zh": "Interoperable Context",
+      "summary_zh": "Interoperable Context"
+    },
+    {
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "summary": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world.",
+      "full_text": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It&#x27;s not a heaps serious idea, but I think it could be really fun!I&#x27;ve contributed to Gol",
+      "source": "hacker news",
+      "url": "https://rdui.app",
+      "published_at": "2026-12-12T03:38:42+00:00",
+      "tags": [
+        "vision",
+        "agent"
+      ],
+      "score": "7",
+      "item_id": "hn:50862399",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "summary_zh": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world."
+    },
+    {
+      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "summary": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://blue-continuum.com/the-invention-of-immortality",
+      "published_at": "2026-12-12T02:04:11+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "22",
+      "item_id": "hn:50861843",
+      "summary_type": "extractive",
+      "title_zh": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "summary_zh": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection"
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "summary": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://eraofai.org/",
+      "published_at": "2026-12-12T01:34:36+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "62",
+      "item_id": "hn:50861666",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "summary_zh": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "summary": "How Diplomats See the World",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "published_at": "2026-12-12T01:09:04+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "219",
+      "item_id": "hn:50861500",
+      "summary_type": "extractive",
+      "title_zh": "How Diplomats See the World",
+      "summary_zh": "How Diplomats See the World"
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "summary": "TensorFlow Enters Maintenance Mode",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "published_at": "2026-12-11T23:26:07+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "111",
+      "item_id": "hn:50860741",
+      "summary_type": "extractive",
+      "title_zh": "TensorFlow Enters Maintenance Mode",
+      "summary_zh": "TensorFlow Enters Maintenance Mode"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "summary": "Cosmopolitan v5.0",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "published_at": "2026-12-11T23:10:41+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "271",
+      "item_id": "hn:50860580",
+      "summary_type": "extractive",
+      "title_zh": "Cosmopolitan v5.0",
+      "summary_zh": "Cosmopolitan v5.0"
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "summary": "PostHog got attacked and what we're doing about it",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "published_at": "2026-12-11T22:46:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "162",
+      "item_id": "hn:50860362",
+      "summary_type": "extractive",
+      "title_zh": "PostHog got attacked and what we're doing about it",
+      "summary_zh": "PostHog got attacked and what we're doing about it"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "summary": "Portable Markdown – A PDF Alternative",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://portablemarkdown.com",
+      "published_at": "2026-12-11T21:32:56+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "389",
+      "item_id": "hn:50859578",
+      "summary_type": "extractive",
+      "title_zh": "Portable Markdown – A PDF Alternative",
+      "summary_zh": "Portable Markdown – A PDF Alternative"
+    },
+    {
+      "title": "A kind thing more people should do",
+      "summary": "A kind thing more people should do",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "published_at": "2026-12-11T21:23:24+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "193",
+      "item_id": "hn:50859459",
+      "summary_type": "extractive",
+      "title_zh": "A kind thing more people should do",
+      "summary_zh": "A kind thing more people should do"
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "summary": "IBM banning communications about HashiCorp incident",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "published_at": "2026-12-11T20:17:24+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "408",
+      "item_id": "hn:50858627",
+      "summary_type": "extractive",
+      "title_zh": "IBM banning communications about HashiCorp incident",
+      "summary_zh": "IBM banning communications about HashiCorp incident"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "summary": "Jank is being renamed to ClojureNative",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "published_at": "2026-12-11T18:53:40+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "372",
+      "item_id": "hn:50857365",
+      "summary_type": "extractive",
+      "title_zh": "Jank is being renamed to ClojureNative",
+      "summary_zh": "Jank is being renamed to ClojureNative"
+    },
+    {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "summary": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "published_at": "2026-12-11T18:23:01+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "99",
+      "item_id": "hn:50856949",
+      "summary_type": "extractive",
+      "title_zh": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "summary_zh": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards"
+    },
+    {
+      "title": "Crush v1.0",
+      "summary": "https:&#x2F;&#x2F;github.com&#x2F;charmbracelet&#x2F;crush",
+      "full_text": "https:&#x2F;&#x2F;github.com&#x2F;charmbracelet&#x2F;crush",
+      "source": "hacker news",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "published_at": "2026-12-11T18:05:42+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "227",
+      "item_id": "hn:50856699",
+      "summary_type": "extractive",
+      "title_zh": "Crush v1.0",
+      "summary_zh": "https:&#x2F;&#x2F;github.com&#x2F;charmbracelet&#x2F;crush"
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "summary": "Lean is cool, but have you heard of Dafny?",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "published_at": "2026-12-11T17:42:32+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "211",
+      "item_id": "hn:50856392",
+      "summary_type": "extractive",
+      "title_zh": "Lean is cool, but have you heard of Dafny?",
+      "summary_zh": "Lean is cool, but have you heard of Dafny?"
+    },
+    {
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "summary": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "published_at": "2026-12-11T17:36:09+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "103",
+      "item_id": "hn:50856305",
+      "summary_type": "extractive",
+      "title_zh": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "summary_zh": "Secret Squares: Why Do Quadratic Forms Rule Physics?"
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "full_text": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "published_at": "2026-12-11T15:57:15+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "216",
+      "item_id": "hn:50854831",
+      "summary_type": "extractive",
+      "title_zh": "Ask HN: Technical books for learning AI?",
+      "summary_zh": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!"
+    },
+    {
+      "title": "Drones that land on live power lines and recharge from the magnetic field",
+      "summary": "Drones that land on live power lines and recharge from the magnetic field",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "published_at": "2026-12-11T15:26:35+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "156",
+      "item_id": "hn:50854365",
+      "summary_type": "extractive",
+      "title_zh": "Drones that land on live power lines and recharge from the magnetic field",
+      "summary_zh": "Drones that land on live power lines and recharge from the magnetic field"
+    },
+    {
+      "title": "Radius",
+      "summary": "Radius",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://earendil.com/posts/radius/",
+      "published_at": "2026-12-11T14:57:28+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "285",
+      "item_id": "hn:50853931",
+      "summary_type": "extractive",
+      "title_zh": "Radius",
+      "summary_zh": "Radius"
+    },
+    {
+      "title": "Don McLean has died",
+      "summary": "https:&#x2F;&#x2F;donmclean.com&#x2F;don-mclean-singer-songwriter-of-americ...",
+      "full_text": "https:&#x2F;&#x2F;donmclean.com&#x2F;don-mclean-singer-songwriter-of-americ...",
+      "source": "hacker news",
+      "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
       "published_at": "2026-12-11T09:42:28+00:00",
       "tags": [
         "ai"
       ],
-      "score": "167",
+      "score": "268",
       "item_id": "hn:50850750",
       "summary_type": "extractive",
-      "title_zh": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-      "summary_zh": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81"
+      "title_zh": "Don McLean has died",
+      "summary_zh": "https:&#x2F;&#x2F;donmclean.com&#x2F;don-mclean-singer-songwriter-of-americ..."
     },
     {
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "published_at": "2026-12-11T09:13:04+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "101",
-      "item_id": "hn:50850547",
-      "summary_type": "extractive",
-      "title_zh": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "summary_zh": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
-    },
-    {
-      "title": "OpenFace – a permanent archive for open-source AI models",
-      "summary": "OpenFace – a permanent archive for open-source AI models",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "summary": "OpenFace – A permanent archive for open-source AI models",
       "full_text": "",
       "source": "hacker news",
       "url": "https://openface.co/",
@@ -76,203 +397,11 @@
       "tags": [
         "ai"
       ],
-      "score": "165",
+      "score": "955",
       "item_id": "hn:50850418",
       "summary_type": "extractive",
-      "title_zh": "OpenFace – a permanent archive for open-source AI models",
-      "summary_zh": "OpenFace – a permanent archive for open-source AI models"
-    },
-    {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "summary": "Compromising Global Passport, Visa and Immigration Systems",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "published_at": "2026-12-11T08:17:03+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "219",
-      "item_id": "hn:50850084",
-      "summary_type": "extractive",
-      "title_zh": "Compromising Global Passport, Visa and Immigration Systems",
-      "summary_zh": "Compromising Global Passport, Visa and Immigration Systems"
-    },
-    {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "summary": "How to Make Real Pixel Art Games with AI",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "published_at": "2026-12-11T06:19:26+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "215",
-      "item_id": "hn:50849320",
-      "summary_type": "extractive",
-      "title_zh": "How to Make Real Pixel Art Games with AI",
-      "summary_zh": "How to Make Real Pixel Art Games with AI"
-    },
-    {
-      "title": "Is your son an open source AI hacker?",
-      "summary": "https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...",
-      "full_text": "https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...",
-      "source": "hacker news",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "published_at": "2026-12-11T05:00:21+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "738",
-      "item_id": "hn:50848787",
-      "summary_type": "extractive",
-      "title_zh": "Is your son an open source AI hacker?",
-      "summary_zh": "https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon..."
-    },
-    {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "summary": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "published_at": "2026-12-11T02:39:54+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "790",
-      "item_id": "hn:50847856",
-      "summary_type": "extractive",
-      "title_zh": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "summary_zh": "US govt and frontier AI labs plotting to kill off open-weight AI models?"
-    },
-    {
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "summary": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "published_at": "2026-12-10T23:32:35+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "222",
-      "item_id": "hn:50846306",
-      "summary_type": "extractive",
-      "title_zh": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "summary_zh": "Breaking HDCP 2.x – Part 1: Keys in the Firmware"
-    },
-    {
-      "title": "Bring back netbooks please",
-      "summary": "Bring back netbooks please",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "published_at": "2026-12-10T20:48:43+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "506",
-      "item_id": "hn:50844197",
-      "summary_type": "extractive",
-      "title_zh": "Bring back netbooks please",
-      "summary_zh": "Bring back netbooks please"
-    },
-    {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "summary": "GitLab pushes a prompt injection to every instance",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "published_at": "2026-12-10T20:13:06+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "706",
-      "item_id": "hn:50843712",
-      "summary_type": "extractive",
-      "title_zh": "GitLab pushes a prompt injection to every instance",
-      "summary_zh": "GitLab pushes a prompt injection to every instance"
-    },
-    {
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "summary": "MyTcl Is a Tcl/Tk IDE",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "published_at": "2026-12-10T20:06:35+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "116",
-      "item_id": "hn:50843623",
-      "summary_type": "extractive",
-      "title_zh": "MyTcl Is a Tcl/Tk IDE",
-      "summary_zh": "MyTcl Is a Tcl/Tk IDE"
-    },
-    {
-      "title": "Attention really is all you need",
-      "summary": "Attention really is all you need",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "published_at": "2026-12-10T20:01:47+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "704",
-      "item_id": "hn:50843521",
-      "summary_type": "extractive",
-      "title_zh": "Attention really is all you need",
-      "summary_zh": "Attention really is all you need"
-    },
-    {
-      "title": "Art is best seen in person",
-      "summary": "Art is best seen in person",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-      "published_at": "2026-12-10T19:40:09+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "146",
-      "item_id": "hn:50843169",
-      "summary_type": "extractive",
-      "title_zh": "Art is best seen in person",
-      "summary_zh": "Art is best seen in person"
-    },
-    {
-      "title": "Grafana introduces open-weight models for Observability",
-      "summary": "Grafana introduces open-weight models for Observability",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "published_at": "2026-12-10T19:37:37+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "326",
-      "item_id": "hn:50843120",
-      "summary_type": "extractive",
-      "title_zh": "Grafana introduces open-weight models for Observability",
-      "summary_zh": "Grafana introduces open-weight models for Observability"
-    },
-    {
-      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "summary": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "published_at": "2026-12-10T19:17:07+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "365",
-      "item_id": "hn:50842801",
-      "summary_type": "extractive",
-      "title_zh": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "summary_zh": "The vulnerability flood is 40 years of technical debt [pdf]"
+      "title_zh": "OpenFace – A permanent archive for open-source AI models",
+      "summary_zh": "OpenFace – A permanent archive for open-source AI models"
     },
     {
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
@@ -282,11 +411,11 @@
       "url": "http://arxiv.org/abs/2612.17347v1",
       "published_at": "2026-12-10T18:59:59Z",
       "tags": [
-        "llm",
         "vision",
         "tool",
-        "agent",
-        "paper"
+        "paper",
+        "llm",
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.17347v1",
@@ -302,9 +431,9 @@
       "url": "http://arxiv.org/abs/2612.17336v1",
       "published_at": "2026-12-10T18:59:33Z",
       "tags": [
-        "paper",
-        "agent",
         "vision",
+        "agent",
+        "paper",
         "tool"
       ],
       "score": "📄",
@@ -458,9 +587,9 @@
       "url": "http://arxiv.org/abs/2612.17284v1",
       "published_at": "2026-12-10T18:46:25Z",
       "tags": [
-        "paper",
         "vision",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.17284v1",
@@ -510,8 +639,8 @@
       "url": "http://arxiv.org/abs/2612.17263v1",
       "published_at": "2026-12-10T18:35:09Z",
       "tags": [
-        "paper",
         "vision",
+        "paper",
         "tool"
       ],
       "score": "📄",
@@ -536,22 +665,6 @@
       "summary_type": "extractive",
       "title_zh": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
       "summary_zh": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class imbalance inherent in the dataset, where instances of ``No Regret'' heavily outnumber ``Action'' and ``Inaction'', we introduce a cost-sensitive learning approach via a dynamically weighted Cross-Entro"
-    },
-    {
-      "title": "Evangelion UI",
-      "summary": "Evangelion UI",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "published_at": "2026-12-10T18:28:53+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "903",
-      "item_id": "hn:50842081",
-      "summary_type": "extractive",
-      "title_zh": "Evangelion UI",
-      "summary_zh": "Evangelion UI"
     },
     {
       "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
@@ -588,22 +701,6 @@
       "summary_zh": "We study finite characterizations of ontologies formulated in the description logics $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ in terms of positive and negative examples. We consider examples in the form of finite interpretations and finite pointed interpretations, the latter exhibiting greater expressive power. We show that every non-tautological $\\mathcal{E\\mkern-2mu LI}$ concept inclusion or equivalence can be characterized by a finite set of pointed examples, while $\\mathcal{E"
     },
     {
-      "title": "IPLisp: A Lisp 1.5 written in IPL-V",
-      "summary": "IPLisp: A Lisp 1.5 written in IPL-V",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
-      "published_at": "2026-12-10T18:15:05+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "9",
-      "item_id": "hn:50841857",
-      "summary_type": "extractive",
-      "title_zh": "IPLisp: A Lisp 1.5 written in IPL-V",
-      "summary_zh": "IPLisp: A Lisp 1.5 written in IPL-V"
-    },
-    {
       "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
       "summary": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems.",
       "full_text": "",
@@ -611,11 +708,11 @@
       "url": "http://arxiv.org/abs/2612.17231v1",
       "published_at": "2026-12-10T18:13:41Z",
       "tags": [
-        "llm",
         "vision",
+        "paper",
         "tool",
-        "agent",
-        "paper"
+        "llm",
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.17231v1",
@@ -660,180 +757,84 @@
       "summary_zh": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations."
     },
     {
-      "title": "Show HN: Danish public transport isochrones computed in the browser",
-      "summary": "After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It&#x27;s powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact representation of a day worth of timetable data and runs the Raptor algorithm locally, which enables more interesting viz that if you had to ping a server every time.",
-      "full_text": "After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It&#x27;s powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact representation of a day worth of timetable data and runs the Raptor algorithm locally, which enables more interesting viz that if you had to ping a server every time.",
+      "title": "Show HN: I built a retro game console for my kids",
+      "summary": "Hi, built a retro game console where my kids can place NFC tokens onto the console to &quot;login&quot; and pick games. My first time 3D printing, a very cool experience.",
+      "full_text": "Hi, built a retro game console where my kids can place NFC tokens onto the console to &quot;login&quot; and pick games. My first time 3D printing, a very cool experience.",
       "source": "hacker news",
-      "url": "https://www.isochrone.dk/",
-      "published_at": "2026-12-10T15:10:29+00:00",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "published_at": "2026-12-10T14:04:33+00:00",
       "tags": [
         "ai"
       ],
-      "score": "11",
-      "item_id": "hn:50839235",
+      "score": "245",
+      "item_id": "hn:50838363",
       "summary_type": "extractive",
-      "title_zh": "Show HN: Danish public transport isochrones computed in the browser",
-      "summary_zh": "After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It&#x27;s powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact representation of a day worth of timetable data and runs the Raptor algorithm locally, which enables more interesting viz that if you had to ping a server every time."
+      "title_zh": "Show HN: I built a retro game console for my kids",
+      "summary_zh": "Hi, built a retro game console where my kids can place NFC tokens onto the console to &quot;login&quot; and pick games. My first time 3D printing, a very cool experience."
     },
     {
-      "title": "The First Tandy Business Computer",
-      "summary": "The First Tandy Business Computer",
+      "title": "Managing Ubuntu Desktops \"As Code\"",
+      "summary": "Managing Ubuntu Desktops \"As Code\"",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://tandy10.com/",
-      "published_at": "2026-12-10T14:14:56+00:00",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "published_at": "2026-12-09T21:45:48+00:00",
       "tags": [
         "ai"
       ],
-      "score": "9",
-      "item_id": "hn:50838492",
+      "score": "26",
+      "item_id": "hn:50829379",
       "summary_type": "extractive",
-      "title_zh": "The First Tandy Business Computer",
-      "summary_zh": "The First Tandy Business Computer"
+      "title_zh": "Managing Ubuntu Desktops \"As Code\"",
+      "summary_zh": "Managing Ubuntu Desktops \"As Code\""
     },
     {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "summary": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published_at": "2026-12-10T14:04:16+00:00",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "published_at": "2026-12-09T17:17:53+00:00",
       "tags": [
         "ai"
       ],
-      "score": "313",
-      "item_id": "hn:50838361",
+      "score": "98",
+      "item_id": "hn:50825488",
       "summary_type": "extractive",
-      "title_zh": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "summary_zh": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+      "title_zh": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "summary_zh": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet"
     },
     {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "DeepSeek weighs $250B IPO, filing by February",
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "summary": "My bike was stolen. I tracked it down and got it back",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "published_at": "2026-12-10T11:40:19+00:00",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "published_at": "2026-12-06T22:56:38+00:00",
       "tags": [
         "ai"
       ],
-      "score": "254",
-      "item_id": "hn:50836838",
+      "score": "204",
+      "item_id": "hn:50788801",
       "summary_type": "extractive",
-      "title_zh": "DeepSeek weighs $250B IPO, filing by February",
-      "summary_zh": "DeepSeek weighs $250B IPO, filing by February"
+      "title_zh": "My bike was stolen. I tracked it down and got it back",
+      "summary_zh": "My bike was stolen. I tracked it down and got it back"
     },
     {
-      "title": "New Danish social network Theta reaches 86k users in two days",
-      "summary": "New Danish social network Theta reaches 86k users in two days",
+      "title": "The Ardent Titan, part 1",
+      "summary": "The Ardent Titan, part 1",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
-      "published_at": "2026-12-10T11:14:54+00:00",
+      "url": "https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/",
+      "published_at": "2026-12-06T19:08:46+00:00",
       "tags": [
         "ai"
       ],
-      "score": "965",
-      "item_id": "hn:50836606",
+      "score": "7",
+      "item_id": "hn:50786618",
       "summary_type": "extractive",
-      "title_zh": "New Danish social network Theta reaches 86k users in two days",
-      "summary_zh": "New Danish social network Theta reaches 86k users in two days"
-    },
-    {
-      "title": "Snail Box",
-      "summary": "Snail Box",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://aegir.org/words/snail-box",
-      "published_at": "2026-12-09T20:19:51+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "20",
-      "item_id": "hn:50828233",
-      "summary_type": "extractive",
-      "title_zh": "Snail Box",
-      "summary_zh": "Snail Box"
-    },
-    {
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "summary": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://thanosapollo.org/posts/romacs-intro/",
-      "published_at": "2026-12-09T14:48:54+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "256",
-      "item_id": "hn:50823234",
-      "summary_type": "extractive",
-      "title_zh": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "summary_zh": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded"
-    },
-    {
-      "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
-      "summary": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
-      "published_at": "2026-12-09T11:32:07+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "77",
-      "item_id": "hn:50821328",
-      "summary_type": "extractive",
-      "title_zh": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
-      "summary_zh": "No Source Code? No Problem. Adding Features Through Reverse Engineering"
-    },
-    {
-      "title": "A tale of two production designs: Ramayana and Whalefall",
-      "summary": "A tale of two production designs: Ramayana and Whalefall",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
-      "published_at": "2026-12-09T09:57:31+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "31",
-      "item_id": "hn:50820636",
-      "summary_type": "extractive",
-      "title_zh": "A tale of two production designs: Ramayana and Whalefall",
-      "summary_zh": "A tale of two production designs: Ramayana and Whalefall"
-    },
-    {
-      "title": "Tensordyne is making AI more efficient using logarithms",
-      "summary": "Tensordyne is making AI more efficient using logarithms",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-      "published_at": "2026-12-09T06:11:44+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "35",
-      "item_id": "hn:50819034",
-      "summary_type": "extractive",
-      "title_zh": "Tensordyne is making AI more efficient using logarithms",
-      "summary_zh": "Tensordyne is making AI more efficient using logarithms"
-    },
-    {
-      "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "summary": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-      "published_at": "2026-12-07T19:03:04+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "55",
-      "item_id": "hn:50799027",
-      "summary_type": "extractive",
-      "title_zh": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-      "summary_zh": "I'm Back to Daily-Driving a BlackBerry Kind Of"
+      "title_zh": "The Ardent Titan, part 1",
+      "summary_zh": "The Ardent Titan, part 1"
     }
   ]
 }

@@ -1,38 +1,118 @@
 {
-  "updated_at": "2026-12-17T21:57:02.612567+00:00",
+  "updated_at": "2026-12-18T04:58:51.484965+00:00",
   "count": 50,
   "items": [
     {
-      "title": "AI companies said the quiet part out loud",
-      "summary": "AI companies said the quiet part out loud",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary": "Formally Verifying Signal's Security at the Machine-Code Level",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "published_at": "2026-12-17T21:33:07+00:00",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "published_at": "2026-12-18T02:53:49+00:00",
       "tags": [
         "ai"
       ],
-      "score": "27",
-      "item_id": "hn:50943084",
+      "score": "22",
+      "item_id": "hn:50946331",
       "summary_type": "extractive",
-      "title_zh": "AI companies said the quiet part out loud",
-      "summary_zh": "AI companies said the quiet part out loud"
+      "title_zh": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary_zh": "Formally Verifying Signal's Security at the Machine-Code Level"
     },
     {
-      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-      "summary": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "summary": "GCC, Clang and Rust string sorting is quadratically slow",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
-      "published_at": "2026-12-17T21:19:51+00:00",
+      "url": "https://github.com/tczajka/slow-sort",
+      "published_at": "2026-12-18T02:14:33+00:00",
       "tags": [
         "ai"
       ],
-      "score": "5",
-      "item_id": "hn:50942882",
+      "score": "10",
+      "item_id": "hn:50946046",
       "summary_type": "extractive",
-      "title_zh": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-      "summary_zh": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration"
+      "title_zh": "GCC, Clang and Rust string sorting is quadratically slow",
+      "summary_zh": "GCC, Clang and Rust string sorting is quadratically slow"
+    },
+    {
+      "title": "Mathocalypse Tracker",
+      "summary": "Mathocalypse Tracker",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "published_at": "2026-12-18T00:33:39+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "99",
+      "item_id": "hn:50945279",
+      "summary_type": "extractive",
+      "title_zh": "Mathocalypse Tracker",
+      "summary_zh": "Mathocalypse Tracker"
+    },
+    {
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "summary": "Π1: Expanding the Horizon of Physical Autonomy",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.pi.website/blog/pi1",
+      "published_at": "2026-12-18T00:32:18+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "69",
+      "item_id": "hn:50945268",
+      "summary_type": "extractive",
+      "title_zh": "Π1: Expanding the Horizon of Physical Autonomy",
+      "summary_zh": "Π1: Expanding the Horizon of Physical Autonomy"
+    },
+    {
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "summary": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "published_at": "2026-12-17T22:46:15+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "62",
+      "item_id": "hn:50944081",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "summary_zh": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed"
+    },
+    {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "summary": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "published_at": "2026-12-17T22:30:17+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "55",
+      "item_id": "hn:50943885",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "summary_zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
+    },
+    {
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "summary": "macOS securityd hands the System keychain master key to any process",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "published_at": "2026-12-17T21:44:11+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "34",
+      "item_id": "hn:50943225",
+      "summary_type": "extractive",
+      "title_zh": "macOS securityd hands the System keychain master key to any process",
+      "summary_zh": "macOS securityd hands the System keychain master key to any process"
     },
     {
       "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -51,20 +131,20 @@
       "summary_zh": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco"
     },
     {
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "summary": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "full_text": "",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary": "https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...",
+      "full_text": "https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...",
       "source": "hacker news",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "published_at": "2026-12-17T20:44:55+00:00",
       "tags": [
         "ai"
       ],
-      "score": "103",
+      "score": "317",
       "item_id": "hn:50942394",
       "summary_type": "extractive",
-      "title_zh": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "summary_zh": "9.6 CVE in RedHat's Keycloak actively being exploited"
+      "title_zh": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary_zh": "https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026..."
     },
     {
       "title": "Magnolia, a free post-quantum CA operated in Europe",
@@ -76,7 +156,7 @@
       "tags": [
         "ai"
       ],
-      "score": "29",
+      "score": "220",
       "item_id": "hn:50942178",
       "summary_type": "extractive",
       "title_zh": "Magnolia, a free post-quantum CA operated in Europe",
@@ -92,7 +172,7 @@
       "tags": [
         "ai"
       ],
-      "score": "10",
+      "score": "46",
       "item_id": "hn:50941287",
       "summary_type": "extractive",
       "title_zh": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
@@ -108,27 +188,11 @@
       "tags": [
         "ai"
       ],
-      "score": "64",
+      "score": "124",
       "item_id": "hn:50940786",
       "summary_type": "extractive",
       "title_zh": "Mojo v1.3.0",
       "summary_zh": "Mojo v1.3.0"
-    },
-    {
-      "title": "Ask HN: How should I securely shred documents now?",
-      "summary": "Is there a straightforward way to shred or destroy documents at home now?",
-      "full_text": "Is there a straightforward way to shred or destroy documents at home now?",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=50939678",
-      "published_at": "2026-12-17T17:58:11+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "23",
-      "item_id": "hn:50939678",
-      "summary_type": "extractive",
-      "title_zh": "Ask HN: How should I securely shred documents now?",
-      "summary_zh": "Is there a straightforward way to shred or destroy documents at home now?"
     },
     {
       "title": "1Password autofill leaked name, email and partial card numbers",
@@ -140,7 +204,7 @@
       "tags": [
         "ai"
       ],
-      "score": "193",
+      "score": "392",
       "item_id": "hn:50939439",
       "summary_type": "extractive",
       "title_zh": "1Password autofill leaked name, email and partial card numbers",
@@ -156,27 +220,11 @@
       "tags": [
         "ai"
       ],
-      "score": "130",
+      "score": "184",
       "item_id": "hn:50938897",
       "summary_type": "extractive",
       "title_zh": "Go 1.28 Release Candidate is released",
       "summary_zh": "Go 1.28 Release Candidate is released"
-    },
-    {
-      "title": "WebKit Features for Safari 27.3",
-      "summary": "WebKit Features for Safari 27.3",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "published_at": "2026-12-17T16:40:27+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "76",
-      "item_id": "hn:50938459",
-      "summary_type": "extractive",
-      "title_zh": "WebKit Features for Safari 27.3",
-      "summary_zh": "WebKit Features for Safari 27.3"
     },
     {
       "title": "USB Lidar",
@@ -188,7 +236,7 @@
       "tags": [
         "ai"
       ],
-      "score": "156",
+      "score": "206",
       "item_id": "hn:50937027",
       "summary_type": "extractive",
       "title_zh": "USB Lidar",
@@ -204,27 +252,11 @@
       "tags": [
         "ai"
       ],
-      "score": "714",
+      "score": "865",
       "item_id": "hn:50936753",
       "summary_type": "extractive",
       "title_zh": "Goodbye Electron: Native desktop and web on Rune",
       "summary_zh": "Goodbye Electron: Native desktop and web on Rune"
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "summary": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren&#x27;t documented or even intended to be used as ROM entry points. The general estimation is that you&#x27;d need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech&#x2F;Laser did) gave you a leg up on the effort.",
-      "full_text": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren&#x27;t documented or even intended to be used as ROM entry points. The general estimation is that you&#x27;d need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech&#x2F;Laser did) gave you a leg up on the effort. Fortunately Microsoft 6502 BASIC is MIT-lice",
-      "source": "hacker news",
-      "url": "https://openii.gs/",
-      "published_at": "2026-12-17T14:31:16+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "24",
-      "item_id": "hn:50936289",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "summary_zh": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren&#x27;t documented or even intended to be used as ROM entry points. The general estimation is that you&#x27;d need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech&#x2F;Laser did) gave you a leg up on the effort."
     },
     {
       "title": "Bill C-22's passage is a generational mistake",
@@ -236,7 +268,7 @@
       "tags": [
         "ai"
       ],
-      "score": "🔥 1.0k",
+      "score": "🔥 1.3k",
       "item_id": "hn:50936183",
       "summary_type": "extractive",
       "title_zh": "Bill C-22's passage is a generational mistake",
@@ -252,7 +284,7 @@
       "tags": [
         "ai"
       ],
-      "score": "557",
+      "score": "663",
       "item_id": "hn:50936177",
       "summary_type": "extractive",
       "title_zh": "Ask HN: Google disabled my company's billing mail out of the blue",
@@ -268,15 +300,15 @@
       "tags": [
         "ai"
       ],
-      "score": "52",
+      "score": "151",
       "item_id": "hn:50935913",
       "summary_type": "extractive",
       "title_zh": "BX3D Engine for NES",
       "summary_zh": "https:&#x2F;&#x2F;x.com&#x2F;benjedwards&#x2F;status&#x2F;2133306912720486587"
     },
     {
-      "title": "UK House of Lords to be replaced with elected Senate",
-      "summary": "UK House of Lords to be replaced with elected Senate",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "summary": "UK House of Lords to be scrapped in Burnham's 10-year plan",
       "full_text": "",
       "source": "hacker news",
       "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
@@ -284,59 +316,375 @@
       "tags": [
         "ai"
       ],
-      "score": "145",
+      "score": "315",
       "item_id": "hn:50934614",
       "summary_type": "extractive",
-      "title_zh": "UK House of Lords to be replaced with elected Senate",
-      "summary_zh": "UK House of Lords to be replaced with elected Senate"
+      "title_zh": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "summary_zh": "UK House of Lords to be scrapped in Burnham's 10-year plan"
     },
     {
-      "title": "Sergey Brin's remaking of Google",
-      "summary": "https:&#x2F;&#x2F;archive.ph&#x2F;2jPQK",
-      "full_text": "https:&#x2F;&#x2F;archive.ph&#x2F;2jPQK",
-      "source": "hacker news",
-      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-      "published_at": "2026-12-17T09:30:01+00:00",
+      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods face the twin challenges of slow convergence from a supervised fine-tuning (SFT) model and incomplete recovery of expert performance. In this paper, we rethink when to use expert weights in MOPD and find that a strong initial merge lets ordinary MOPD outperform fully trained baselines early in trai",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28478v1",
+      "published_at": "2026-12-17T12:04:21Z",
       "tags": [
-        "ai"
+        "llm",
+        "paper"
       ],
-      "score": "96",
-      "item_id": "hn:50933214",
+      "score": "📄",
+      "item_id": "arxiv:2612.28478v1",
       "summary_type": "extractive",
-      "title_zh": "Sergey Brin's remaking of Google",
-      "summary_zh": "https:&#x2F;&#x2F;archive.ph&#x2F;2jPQK"
+      "title_zh": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+      "summary_zh": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods face the twin challenges of slow convergence from a supervised fine-tuning (SFT) model and incomplete recovery of expert performance. In this paper, we rethink when to use expert weights in MOPD and find that a strong initial merge lets ordinary MOPD outperform fully trained baselines early in trai"
     },
     {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "summary": "My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?",
-      "full_text": "My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.&quot;it flagged due to &quot;Frontier AI&quot; and sent me to opus5",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "published_at": "2026-12-17T09:18:12+00:00",
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "summary": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2).",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28470v1",
+      "published_at": "2026-12-17T12:02:51Z",
       "tags": [
-        "ai"
+        "llm",
+        "paper"
       ],
-      "score": "657",
-      "item_id": "hn:50933107",
+      "score": "📄",
+      "item_id": "arxiv:2612.28470v1",
       "summary_type": "extractive",
-      "title_zh": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "summary_zh": "My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?"
+      "title_zh": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "summary_zh": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2)."
     },
     {
-      "title": "Bumbition – An alternative route to success in life",
-      "summary": "Bumbition – An alternative route to success in life",
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "summary": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization across asymmetric token lengths and target alignment with executed actions. First, sequence-level token pooling weights observations over actions by their length ratio.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28456v1",
+      "published_at": "2026-12-17T11:56:05Z",
+      "tags": [
+        "llm",
+        "vision",
+        "agent",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28456v1",
+      "summary_type": "extractive",
+      "title_zh": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "summary_zh": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization across asymmetric token lengths and target alignment with executed actions. First, sequence-level token pooling weights observations over actions by their length ratio."
+    },
+    {
+      "title": "Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification",
+      "summary": "MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a faulty client can scale its matrices, flip its labels, or send a Gram matrix that no bounded features could produce, and there is no later round to wash the damage out. This paper puts a statistics-aware check in front of the sum.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28445v1",
+      "published_at": "2026-12-17T11:47:52Z",
+      "tags": [
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28445v1",
+      "summary_type": "extractive",
+      "title_zh": "Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification",
+      "summary_zh": "MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a faulty client can scale its matrices, flip its labels, or send a Gram matrix that no bounded features could produce, and there is no later round to wash the damage out. This paper puts a statistics-aware check in front of the sum."
+    },
+    {
+      "title": "Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement",
+      "summary": "Accurate measurement of the structural parameters of railway catenary cantilever-support devices is essential to ensure safe, reliable railway operations. This article proposes an integrated framework for 3-D point-cloud semantic segmentation and structural parameter measurement of catenary cantilever-support devices. First, a Hypergraph and Cross-Scan Network (HGCSNet) is developed by integrating dual-domain hypergraph modeling with multi-directional Cross-Scan Mamba-2 (CSM2) to achieve accurat",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28440v1",
+      "published_at": "2026-12-17T11:37:39Z",
+      "tags": [
+        "vision",
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28440v1",
+      "summary_type": "extractive",
+      "title_zh": "Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement",
+      "summary_zh": "Accurate measurement of the structural parameters of railway catenary cantilever-support devices is essential to ensure safe, reliable railway operations. This article proposes an integrated framework for 3-D point-cloud semantic segmentation and structural parameter measurement of catenary cantilever-support devices. First, a Hypergraph and Cross-Scan Network (HGCSNet) is developed by integrating dual-domain hypergraph modeling with multi-directional Cross-Scan Mamba-2 (CSM2) to achieve accurat"
+    },
+    {
+      "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+      "summary": "Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repair RTL, but reliability also depends on workflows that determine circuit representations, evidence acquisition, and semantic repair targets. Misalignment between task requirements and predefined workflows",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28436v1",
+      "published_at": "2026-12-17T11:32:45Z",
+      "tags": [
+        "tool",
+        "agent",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28436v1",
+      "summary_type": "extractive",
+      "title_zh": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+      "summary_zh": "Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repair RTL, but reliability also depends on workflows that determine circuit representations, evidence acquisition, and semantic repair targets. Misalignment between task requirements and predefined workflows"
+    },
+    {
+      "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
+      "summary": "A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical effects, and revise the questions as results emerge. We demonstrate how substantial parts of this work can be delegated to a simulator-connected language-model agent under expert supervision.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28434v1",
+      "published_at": "2026-12-17T11:30:43Z",
+      "tags": [
+        "vision",
+        "tool",
+        "agent",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28434v1",
+      "summary_type": "extractive",
+      "title_zh": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
+      "summary_zh": "A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical effects, and revise the questions as results emerge. We demonstrate how substantial parts of this work can be delegated to a simulator-connected language-model agent under expert supervision."
+    },
+    {
+      "title": "Label-Free Adaptation of Indic Printed OCR",
+      "summary": "Optical Character Recognition (OCR) for Indic scripts faces severe performance drops when models are deployed in domains with unseen fonts, degraded print quality, or complex background common in historical and low-resource archives. Annotating new data for each domain is costly and often impractical. We present a label-free adaptation framework for Indic printed OCR requiring zero manual annotations.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28429v1",
+      "published_at": "2026-12-17T11:27:53Z",
+      "tags": [
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28429v1",
+      "summary_type": "extractive",
+      "title_zh": "Label-Free Adaptation of Indic Printed OCR",
+      "summary_zh": "Optical Character Recognition (OCR) for Indic scripts faces severe performance drops when models are deployed in domains with unseen fonts, degraded print quality, or complex background common in historical and low-resource archives. Annotating new data for each domain is costly and often impractical. We present a label-free adaptation framework for Indic printed OCR requiring zero manual annotations."
+    },
+    {
+      "title": "Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC",
+      "summary": "Conversational search must recover the context of follow-up questions while keeping query processing efficient. We present Retrieval-Oriented Context Compression (ROCC), a query-conditioned selector based on MiniLM, trained on GPT-5.4 span annotations. Its compact, readable history recovers retrieval quality under tight budgets and provides complementary views through rewriting and direct retrieval.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28417v1",
+      "published_at": "2026-12-17T11:13:48Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28417v1",
+      "summary_type": "extractive",
+      "title_zh": "Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC",
+      "summary_zh": "Conversational search must recover the context of follow-up questions while keeping query processing efficient. We present Retrieval-Oriented Context Compression (ROCC), a query-conditioned selector based on MiniLM, trained on GPT-5.4 span annotations. Its compact, readable history recovers retrieval quality under tight budgets and provides complementary views through rewriting and direct retrieval."
+    },
+    {
+      "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+      "summary": "Egocentric video provides human demonstrations for learning dexterous manipulation at scale. As hands enter or leave the frame, partial visibility can bias 3D hand position estimates. Across seven splits, an average of 27% of annotated hand-frames have at least one joint outside the image, and within HOT3D tracks, median wrist depth error for two leading methods roughly doubles as visibility drops from all joints to fewer than half.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28413v1",
+      "published_at": "2026-12-17T11:09:48Z",
+      "tags": [
+        "vision",
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28413v1",
+      "summary_type": "extractive",
+      "title_zh": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+      "summary_zh": "Egocentric video provides human demonstrations for learning dexterous manipulation at scale. As hands enter or leave the frame, partial visibility can bias 3D hand position estimates. Across seven splits, an average of 27% of annotated hand-frames have at least one joint outside the image, and within HOT3D tracks, median wrist depth error for two leading methods roughly doubles as visibility drops from all joints to fewer than half."
+    },
+    {
+      "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
+      "summary": "Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by changing adversary-controlled artefacts and infrastructure. This paper presents SHARP, an autonomous system that produces behavioural detection rules, higher in the pyramid, that re",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28412v1",
+      "published_at": "2026-12-17T11:08:09Z",
+      "tags": [
+        "agent",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28412v1",
+      "summary_type": "extractive",
+      "title_zh": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
+      "summary_zh": "Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by changing adversary-controlled artefacts and infrastructure. This paper presents SHARP, an autonomous system that produces behavioural detection rules, higher in the pyramid, that re"
+    },
+    {
+      "title": "MARINER: Measuring and Modeling Repetition Harm for Multi-Epoch Data Mixing",
+      "summary": "Pretraining a language model requires choosing a data mixture: a set of weights that determine how much to train on each of many sources. Upweighting small, high-quality sources relative to their natural proportions is often beneficial, but excessive upweighting results in repetition that makes the model overfit. Regression-based data mixing trains small proxy runs on different mixtures, fits a data-mixing model that predicts loss from the mixture weights, and proposes the mixture with the lowes",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28402v1",
+      "published_at": "2026-12-17T11:04:57Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28402v1",
+      "summary_type": "extractive",
+      "title_zh": "MARINER: Measuring and Modeling Repetition Harm for Multi-Epoch Data Mixing",
+      "summary_zh": "Pretraining a language model requires choosing a data mixture: a set of weights that determine how much to train on each of many sources. Upweighting small, high-quality sources relative to their natural proportions is often beneficial, but excessive upweighting results in repetition that makes the model overfit. Regression-based data mixing trains small proxy runs on different mixtures, fits a data-mixing model that predicts loss from the mixture weights, and proposes the mixture with the lowes"
+    },
+    {
+      "title": "AI-Powered Text-to-SQL System for Large Databases",
+      "summary": "Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making them challenging for conventional Text-to-SQL approaches. This paper presents an end-to-end AI-powered Text-to-SQL system for a real enterprise ERP application spanning 68 tables and 1,078 columns across two functional modules.\n  The system comprises four phases: (1) ingestion of ERP design documents into an SME-reviewed schema and business-vocabulary store; (2) hyb",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28376v1",
+      "published_at": "2026-12-17T10:48:15Z",
+      "tags": [
+        "agent",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28376v1",
+      "summary_type": "extractive",
+      "title_zh": "AI-Powered Text-to-SQL System for Large Databases",
+      "summary_zh": "Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making them challenging for conventional Text-to-SQL approaches. This paper presents an end-to-end AI-powered Text-to-SQL system for a real enterprise ERP application spanning 68 tables and 1,078 columns across two functional modules.\n  The system comprises four phases: (1) ingestion of ERP design documents into an SME-reviewed schema and business-vocabulary store; (2) hyb"
+    },
+    {
+      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "summary": "Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition, or the distributive norm being enacted. We introduce FAIR-ALLOC, a trajectory-level audit spanning 5 LLM backbones across 4 agent architectures with different moral profiles in two resource allocatio",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28372v1",
+      "published_at": "2026-12-17T10:45:54Z",
+      "tags": [
+        "llm",
+        "agent",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28372v1",
+      "summary_type": "extractive",
+      "title_zh": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "summary_zh": "Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition, or the distributive norm being enacted. We introduce FAIR-ALLOC, a trajectory-level audit spanning 5 LLM backbones across 4 agent architectures with different moral profiles in two resource allocatio"
+    },
+    {
+      "title": "Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection",
+      "summary": "Vision-language models (VLMs) can localize objects described in natural language, but they have been evaluated mostly on natural images with few, well-separated objects. Can they detect nuclei in pathology images, where a single image contains hundreds of them? We address this question using Ki67-stained breast cancer immunohistochemistry images, in which nuclei often touch or overlap and staining intensity varies from dark brown to light blue, making Ki67-positive and Ki67-negative nuclei diffi",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28369v1",
+      "published_at": "2026-12-17T10:45:01Z",
+      "tags": [
+        "llm",
+        "vision",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28369v1",
+      "summary_type": "extractive",
+      "title_zh": "Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection",
+      "summary_zh": "Vision-language models (VLMs) can localize objects described in natural language, but they have been evaluated mostly on natural images with few, well-separated objects. Can they detect nuclei in pathology images, where a single image contains hundreds of them? We address this question using Ki67-stained breast cancer immunohistochemistry images, in which nuclei often touch or overlap and staining intensity varies from dark brown to light blue, making Ki67-positive and Ki67-negative nuclei diffi"
+    },
+    {
+      "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+      "summary": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external data; a complementary risk arises when the transaction-generating model itself is untrusted. Such a model may contain an implanted backdoor, while an otherwise benign model may exhibit systematic preferences.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28362v1",
+      "published_at": "2026-12-17T10:40:56Z",
+      "tags": [
+        "agent",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28362v1",
+      "summary_type": "extractive",
+      "title_zh": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+      "summary_zh": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external data; a complementary risk arises when the transaction-generating model itself is untrusted. Such a model may contain an implanted backdoor, while an otherwise benign model may exhibit systematic preferences."
+    },
+    {
+      "title": "Old-Unit Tool Histories and First-Call Encoding Errors After a Contract Upgrade",
+      "summary": "A tool can change the unit of a numeric argument without altering its function name or parameter fields, leaving earlier valid calls in context with obsolete numeric encodings. We investigate whether retaining verified old-unit conversation histories after an explicit contract upgrade induces first-attempt encoding errors on subsequent requests. Across a frozen 240-task English benchmark spanning eight unit-conversion directions and seven history conditions, we evaluate Qwen2.5-3B-Instruct and L",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28359v1",
+      "published_at": "2026-12-17T10:36:26Z",
+      "tags": [
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28359v1",
+      "summary_type": "extractive",
+      "title_zh": "Old-Unit Tool Histories and First-Call Encoding Errors After a Contract Upgrade",
+      "summary_zh": "A tool can change the unit of a numeric argument without altering its function name or parameter fields, leaving earlier valid calls in context with obsolete numeric encodings. We investigate whether retaining verified old-unit conversation histories after an explicit contract upgrade induces first-attempt encoding errors on subsequent requests. Across a frozen 240-task English benchmark spanning eight unit-conversion directions and seven history conditions, we evaluate Qwen2.5-3B-Instruct and L"
+    },
+    {
+      "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
+      "summary": "Step-level collaborative reasoning aims to improve the accuracy--cost trade-off by allowing a weak model to generate most reasoning steps while selectively invoking a stronger model. Existing approaches primarily determine \\emph{when} to invoke the strong model and typically rely on direct step regeneration, an intervention mode termed \\textsc{Takeover}. While effective for severe reasoning failures, \\textsc{Takeover} may discard useful partial reasoning and introduce context shifts when generat",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28357v1",
+      "published_at": "2026-12-17T10:34:40Z",
+      "tags": [
+        "ai",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28357v1",
+      "summary_type": "extractive",
+      "title_zh": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
+      "summary_zh": "Step-level collaborative reasoning aims to improve the accuracy--cost trade-off by allowing a weak model to generate most reasoning steps while selectively invoking a stronger model. Existing approaches primarily determine \\emph{when} to invoke the strong model and typically rely on direct step regeneration, an intervention mode termed \\textsc{Takeover}. While effective for severe reasoning failures, \\textsc{Takeover} may discard useful partial reasoning and introduce context shifts when generat"
+    },
+    {
+      "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+      "summary": "Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representations from unlabeled sensor datasets. Recently, Weight-Space Programming (WSP) emerged as an alternative to construct neural networks by translating domain knowledge into numerical weights through a large language model (LLM).\n  In this paper, we investigate whether LLMs can program neural HAR encoders using domain knowledge about inertial sensing a",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28354v1",
+      "published_at": "2026-12-17T10:31:10Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28354v1",
+      "summary_type": "extractive",
+      "title_zh": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+      "summary_zh": "Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representations from unlabeled sensor datasets. Recently, Weight-Space Programming (WSP) emerged as an alternative to construct neural networks by translating domain knowledge into numerical weights through a large language model (LLM).\n  In this paper, we investigate whether LLMs can program neural HAR encoders using domain knowledge about inertial sensing a"
+    },
+    {
+      "title": "From Linguistic Information Density to Pretraining Efficiency: Evidence from Chinese-English Parallel Texts",
+      "summary": "The amount of information conveyed by a character or word can vary across languages even when the content is the same. Language and tokenization jointly determine how many tokens are needed to encode that content. Models trained with the same budget may therefore see different amounts of content across languages.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.28351v1",
+      "published_at": "2026-12-17T10:30:35Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.28351v1",
+      "summary_type": "extractive",
+      "title_zh": "From Linguistic Information Density to Pretraining Efficiency: Evidence from Chinese-English Parallel Texts",
+      "summary_zh": "The amount of information conveyed by a character or word can vary across languages even when the content is the same. Language and tokenization jointly determine how many tokens are needed to encode that content. Models trained with the same budget may therefore see different amounts of content across languages."
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "summary": "Gmail \"Send as\" for third-party accounts is staying",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.noahpinion.blog/p/bumbition",
-      "published_at": "2026-12-17T07:21:02+00:00",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "published_at": "2026-12-17T06:42:36+00:00",
       "tags": [
         "ai"
       ],
-      "score": "91",
-      "item_id": "hn:50932152",
+      "score": "151",
+      "item_id": "hn:50931799",
       "summary_type": "extractive",
-      "title_zh": "Bumbition – An alternative route to success in life",
-      "summary_zh": "Bumbition – An alternative route to success in life"
+      "title_zh": "Gmail \"Send as\" for third-party accounts is staying",
+      "summary_zh": "Gmail \"Send as\" for third-party accounts is staying"
     },
     {
       "title": "Reflections on xkcd's “Internet Friends”",
@@ -348,7 +696,7 @@
       "tags": [
         "ai"
       ],
-      "score": "332",
+      "score": "482",
       "item_id": "hn:50931374",
       "summary_type": "extractive",
       "title_zh": "Reflections on xkcd's “Internet Friends”",
@@ -364,7 +712,7 @@
       "tags": [
         "ai"
       ],
-      "score": "245",
+      "score": "523",
       "item_id": "hn:50930817",
       "summary_type": "extractive",
       "title_zh": "Unshredding the Epstein Files",
@@ -380,7 +728,7 @@
       "tags": [
         "ai"
       ],
-      "score": "188",
+      "score": "426",
       "item_id": "hn:50928360",
       "summary_type": "extractive",
       "title_zh": "Google Search now forcing login after 30 results",
@@ -396,7 +744,7 @@
       "tags": [
         "ai"
       ],
-      "score": "65",
+      "score": "115",
       "item_id": "hn:50927911",
       "summary_type": "extractive",
       "title_zh": "Superconductivity in high-pressure hydrides confirmed near the ice point",
@@ -412,7 +760,7 @@
       "tags": [
         "ai"
       ],
-      "score": "53",
+      "score": "117",
       "item_id": "hn:50926759",
       "summary_type": "extractive",
       "title_zh": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
@@ -428,7 +776,7 @@
       "tags": [
         "ai"
       ],
-      "score": "135",
+      "score": "205",
       "item_id": "hn:50926093",
       "summary_type": "extractive",
       "title_zh": "Evolving a Coding Font for Astigmatism",
@@ -451,90 +799,20 @@
       "summary_zh": "Own Your Phone"
     },
     {
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier.",
+      "title": "The end of Anna's Archive",
+      "summary": "The end of Anna's Archive",
       "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27231v1",
-      "published_at": "2026-12-16T18:59:56Z",
+      "source": "hacker news",
+      "url": "https://annas-archive.gl/",
+      "published_at": "2026-12-16T18:58:40+00:00",
       "tags": [
-        "llm",
-        "paper",
-        "vision"
+        "ai"
       ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27231v1",
+      "score": "🔥 3.8k",
+      "item_id": "hn:50924202",
       "summary_type": "extractive",
-      "title_zh": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "summary_zh": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier."
-    },
-    {
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27227v1",
-      "published_at": "2026-12-16T18:59:34Z",
-      "tags": [
-        "llm",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27227v1",
-      "summary_type": "extractive",
-      "title_zh": "Sampling a Language Model by Perturbing Its Weights",
-      "summary_zh": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed."
-    },
-    {
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27226v1",
-      "published_at": "2026-12-16T18:59:31Z",
-      "tags": [
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27226v1",
-      "summary_type": "extractive",
-      "title_zh": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "summary_zh": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful."
-    },
-    {
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27214v1",
-      "published_at": "2026-12-16T18:58:06Z",
-      "tags": [
-        "paper",
-        "tool",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27214v1",
-      "summary_type": "extractive",
-      "title_zh": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "summary_zh": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept."
-    },
-    {
-      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27211v1",
-      "published_at": "2026-12-16T18:56:23Z",
-      "tags": [
-        "paper",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27211v1",
-      "summary_type": "extractive",
-      "title_zh": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "summary_zh": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests."
+      "title_zh": "The end of Anna's Archive",
+      "summary_zh": "The end of Anna's Archive"
     },
     {
       "title": "Internet Friends",
@@ -546,299 +824,11 @@
       "tags": [
         "ai"
       ],
-      "score": "🔥 1.2k",
+      "score": "🔥 2.2k",
       "item_id": "hn:50924121",
       "summary_type": "extractive",
       "title_zh": "Internet Friends",
       "summary_zh": "Related: Reflections on xkcd&#x27;s “Internet Friends” - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374"
-    },
-    {
-      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27189v1",
-      "published_at": "2026-12-16T18:51:33Z",
-      "tags": [
-        "llm",
-        "paper",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27189v1",
-      "summary_type": "extractive",
-      "title_zh": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-      "summary_zh": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood."
-    },
-    {
-      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
-      "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27143v1",
-      "published_at": "2026-12-16T18:31:25Z",
-      "tags": [
-        "paper",
-        "tool",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27143v1",
-      "summary_type": "extractive",
-      "title_zh": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
-      "summary_zh": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables."
-    },
-    {
-      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-      "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27115v1",
-      "published_at": "2026-12-16T18:20:35Z",
-      "tags": [
-        "paper",
-        "vision",
-        "tool",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27115v1",
-      "summary_type": "extractive",
-      "title_zh": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-      "summary_zh": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks."
-    },
-    {
-      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
-      "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-Aware Recursive Induction (CARI), an end-to-end framework that reuses the same reasoning model acros",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27114v1",
-      "published_at": "2026-12-16T18:20:30Z",
-      "tags": [
-        "paper",
-        "vision",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27114v1",
-      "summary_type": "extractive",
-      "title_zh": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
-      "summary_zh": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-Aware Recursive Induction (CARI), an end-to-end framework that reuses the same reasoning model acros"
-    },
-    {
-      "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
-      "summary": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its design features have not been systematically investigated. We build Fast Temporal-IDIR (ftIDIR), a time-conditioned INR, up from a minimal base by greedy forward selection with objec",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27099v1",
-      "published_at": "2026-12-16T18:10:43Z",
-      "tags": [
-        "paper",
-        "vision"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27099v1",
-      "summary_type": "extractive",
-      "title_zh": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
-      "summary_zh": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its design features have not been systematically investigated. We build Fast Temporal-IDIR (ftIDIR), a time-conditioned INR, up from a minimal base by greedy forward selection with objec"
-    },
-    {
-      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
-      "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27096v1",
-      "published_at": "2026-12-16T18:10:16Z",
-      "tags": [
-        "llm",
-        "paper",
-        "tool",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27096v1",
-      "summary_type": "extractive",
-      "title_zh": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
-      "summary_zh": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment."
-    },
-    {
-      "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
-      "summary": "Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed. We calculate the cost of three defenses that require no computational hardness.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27093v1",
-      "published_at": "2026-12-16T18:08:02Z",
-      "tags": [
-        "paper",
-        "ai"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27093v1",
-      "summary_type": "extractive",
-      "title_zh": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
-      "summary_zh": "Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed. We calculate the cost of three defenses that require no computational hardness."
-    },
-    {
-      "title": "Exploring Natural Language Interfaces for Storage Systems",
-      "summary": "Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As generative AI (GenAI) increasingly mediates user interactions, users implicitly rely on natural language requests to store and manage information. However, systematic studies are lacking on whether natural language requests convey precise storage semantics and whether they can be executed correctly.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27088v1",
-      "published_at": "2026-12-16T18:05:59Z",
-      "tags": [
-        "paper",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27088v1",
-      "summary_type": "extractive",
-      "title_zh": "Exploring Natural Language Interfaces for Storage Systems",
-      "summary_zh": "Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As generative AI (GenAI) increasingly mediates user interactions, users implicitly rely on natural language requests to store and manage information. However, systematic studies are lacking on whether natural language requests convey precise storage semantics and whether they can be executed correctly."
-    },
-    {
-      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
-      "summary": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitu",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27086v1",
-      "published_at": "2026-12-16T18:05:17Z",
-      "tags": [
-        "agent",
-        "llm",
-        "paper",
-        "vision",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27086v1",
-      "summary_type": "extractive",
-      "title_zh": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
-      "summary_zh": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitu"
-    },
-    {
-      "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
-      "summary": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded question answering over multiple documents. It pairs every answerable question with sentence-level gold evidence and includes two no-answer regimes, in which the model should abstain.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27085v1",
-      "published_at": "2026-12-16T18:04:13Z",
-      "tags": [
-        "llm",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27085v1",
-      "summary_type": "extractive",
-      "title_zh": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
-      "summary_zh": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded question answering over multiple documents. It pairs every answerable question with sentence-level gold evidence and includes two no-answer regimes, in which the model should abstain."
-    },
-    {
-      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
-      "summary": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27082v1",
-      "published_at": "2026-12-16T18:03:34Z",
-      "tags": [
-        "paper",
-        "vision",
-        "tool",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27082v1",
-      "summary_type": "extractive",
-      "title_zh": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
-      "summary_zh": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot."
-    },
-    {
-      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
-      "summary": "Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on the scale of organization we consider and on where we draw the boundary between agent and environment. We therefore ask how alternative agent-environment representations can be constructed and compared.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27078v1",
-      "published_at": "2026-12-16T18:00:57Z",
-      "tags": [
-        "paper",
-        "vision",
-        "tool",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27078v1",
-      "summary_type": "extractive",
-      "title_zh": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
-      "summary_zh": "Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on the scale of organization we consider and on where we draw the boundary between agent and environment. We therefore ask how alternative agent-environment representations can be constructed and compared."
-    },
-    {
-      "title": "Are we aligned yet?",
-      "summary": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27075v1",
-      "published_at": "2026-12-16T18:00:29Z",
-      "tags": [
-        "llm",
-        "paper",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27075v1",
-      "summary_type": "extractive",
-      "title_zh": "Are we aligned yet?",
-      "summary_zh": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly."
-    },
-    {
-      "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
-      "summary": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. We introduce Lyncia-o1, a Chinese counseling model that combines SFT with interactive reinforcement learning (RL) on Qwen3-Omni-30B-A3B.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27068v1",
-      "published_at": "2026-12-16T17:55:25Z",
-      "tags": [
-        "llm",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27068v1",
-      "summary_type": "extractive",
-      "title_zh": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
-      "summary_zh": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. We introduce Lyncia-o1, a Chinese counseling model that combines SFT with interactive reinforcement learning (RL) on Qwen3-Omni-30B-A3B."
-    },
-    {
-      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-      "summary": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performanc",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.27067v1",
-      "published_at": "2026-12-16T17:54:57Z",
-      "tags": [
-        "paper",
-        "vision",
-        "tool",
-        "agent"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.27067v1",
-      "summary_type": "extractive",
-      "title_zh": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-      "summary_zh": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performanc"
-    },
-    {
-      "title": "Pixel art for an incompetent artist",
-      "summary": "Pixel art for an incompetent artist",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "published_at": "2026-12-14T14:03:28+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "176",
-      "item_id": "hn:50890124",
-      "summary_type": "extractive",
-      "title_zh": "Pixel art for an incompetent artist",
-      "summary_zh": "Pixel art for an incompetent artist"
     }
   ]
 }

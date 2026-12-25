@@ -1,118 +1,390 @@
 {
-  "updated_at": "2026-12-25T13:29:31.790322+00:00",
+  "updated_at": "2026-12-25T22:42:22.628415+00:00",
   "count": 50,
   "items": [
     {
-      "title": "Ruby 4.1.0 Released",
-      "summary": "Ruby 4.1.0 Released",
-      "full_text": "",
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes.",
+      "full_text": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.Merry Christmas!",
       "source": "hacker news",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "published_at": "2026-12-25T13:10:21+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "10",
-      "item_id": "hn:51049178",
-      "summary_type": "extractive",
-      "title_zh": "Ruby 4.1.0 Released",
-      "summary_zh": "Ruby 4.1.0 Released"
-    },
-    {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "summary": "Opus disagreed with my decisions changed my project and lied about it",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "published_at": "2026-12-25T12:45:18+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "72",
-      "item_id": "hn:51048937",
-      "summary_type": "extractive",
-      "title_zh": "Opus disagreed with my decisions changed my project and lied about it",
-      "summary_zh": "Opus disagreed with my decisions changed my project and lied about it"
-    },
-    {
-      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "summary": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "published_at": "2026-12-25T12:36:02+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "5",
-      "item_id": "hn:51048870",
-      "summary_type": "extractive",
-      "title_zh": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "summary_zh": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh"
-    },
-    {
-      "title": "How Perplexity made sessions faster",
-      "summary": "How Perplexity made sessions faster",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "published_at": "2026-12-25T12:30:48+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "4",
-      "item_id": "hn:51048822",
-      "summary_type": "extractive",
-      "title_zh": "How Perplexity made sessions faster",
-      "summary_zh": "How Perplexity made sessions faster"
-    },
-    {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "summary": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://yle.fi/a/74-20264001",
-      "published_at": "2026-12-25T11:44:04+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "222",
-      "item_id": "hn:51048515",
-      "summary_type": "extractive",
-      "title_zh": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "summary_zh": "Object shot down by Finland \"highly likely\" a Russian cruise missile"
-    },
-    {
-      "title": "Trying Nuance Audio's Glasses",
-      "summary": "Trying Nuance Audio's Glasses",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
-      "published_at": "2026-12-25T11:39:20+00:00",
+      "url": "https://github.com/ryanseys/zr",
+      "published_at": "2026-12-25T21:17:37+00:00",
       "tags": [
         "ai"
       ],
       "score": "7",
-      "item_id": "hn:51048483",
+      "item_id": "hn:51054032",
       "summary_type": "extractive",
-      "title_zh": "Trying Nuance Audio's Glasses",
-      "summary_zh": "Trying Nuance Audio's Glasses"
+      "title_zh": "Show HN: Zr – Ruby compiler written in Ruby",
+      "summary_zh": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes."
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
-      "full_text": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "summary": "Recreation of the EIM-1 wedding alignment incident",
+      "full_text": "",
       "source": "hacker news",
-      "url": "https://pixelart.studio/",
-      "published_at": "2026-12-25T11:34:31+00:00",
+      "url": "https://heartofthelake.art/",
+      "published_at": "2026-12-25T20:44:57+00:00",
       "tags": [
         "ai"
       ],
-      "score": "26",
-      "item_id": "hn:51048456",
+      "score": "16",
+      "item_id": "hn:51053701",
       "summary_type": "extractive",
-      "title_zh": "Show HN: Open-source Pixel Art games harness",
-      "summary_zh": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness."
+      "title_zh": "Recreation of the EIM-1 wedding alignment incident",
+      "summary_zh": "Recreation of the EIM-1 wedding alignment incident"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/daedlock/hyperbox",
+      "published_at": "2026-12-25T20:26:59+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "59",
+      "item_id": "hn:51053511",
+      "summary_type": "extractive",
+      "title_zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary_zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "summary": "I Built a Ruby Compiler",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "published_at": "2026-12-25T20:05:39+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "60",
+      "item_id": "hn:51053272",
+      "summary_type": "extractive",
+      "title_zh": "I Built a Ruby Compiler",
+      "summary_zh": "I Built a Ruby Compiler"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings.",
+      "full_text": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?As for myself, I&#x27;ve finally read A Tale of Two Cities, by Charles Dickens.The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The ",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "published_at": "2026-12-25T19:53:20+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "35",
+      "item_id": "hn:51053147",
+      "summary_type": "extractive",
+      "title_zh": "Ask HN: What fiction books have you been reading in 2026?",
+      "summary_zh": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings."
+    },
+    {
+      "title": "Hy4.1 Flash",
+      "summary": "Hy4.1 Flash",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "published_at": "2026-12-25T19:50:33+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "80",
+      "item_id": "hn:51053113",
+      "summary_type": "extractive",
+      "title_zh": "Hy4.1 Flash",
+      "summary_zh": "Hy4.1 Flash"
+    },
+    {
+      "title": "Jev 1.16",
+      "summary": "Jev 1.16",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "published_at": "2026-12-25T19:15:02+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "112",
+      "item_id": "hn:51052794",
+      "summary_type": "extractive",
+      "title_zh": "Jev 1.16",
+      "summary_zh": "Jev 1.16"
+    },
+    {
+      "title": "Why does England have green belts?",
+      "summary": "Why does England have green belts?",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+      "published_at": "2026-12-25T18:49:05+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "24",
+      "item_id": "hn:51052555",
+      "summary_type": "extractive",
+      "title_zh": "Why does England have green belts?",
+      "summary_zh": "Why does England have green belts?"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-...",
+      "full_text": "https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-...",
+      "source": "hacker news",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "published_at": "2026-12-25T18:32:19+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "67",
+      "item_id": "hn:51052363",
+      "summary_type": "extractive",
+      "title_zh": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary_zh": "https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-..."
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "summary": "Challenging projects every programmer should try (2019)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "published_at": "2026-12-25T18:26:27+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "95",
+      "item_id": "hn:51052301",
+      "summary_type": "extractive",
+      "title_zh": "Challenging projects every programmer should try (2019)",
+      "summary_zh": "Challenging projects every programmer should try (2019)"
+    },
+    {
+      "title": "Freenet 1.0",
+      "summary": "Freenet 1.0",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "published_at": "2026-12-25T18:01:56+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "498",
+      "item_id": "hn:51052051",
+      "summary_type": "extractive",
+      "title_zh": "Freenet 1.0",
+      "summary_zh": "Freenet 1.0"
+    },
+    {
+      "title": "What makes a quantum programming language?",
+      "summary": "What makes a quantum programming language?",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "published_at": "2026-12-25T17:59:16+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "32",
+      "item_id": "hn:51052017",
+      "summary_type": "extractive",
+      "title_zh": "What makes a quantum programming language?",
+      "summary_zh": "What makes a quantum programming language?"
+    },
+    {
+      "title": "World's largest telescope dome perform its first half-turn",
+      "summary": "World's largest telescope dome perform its first half-turn",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "published_at": "2026-12-25T17:57:49+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "34",
+      "item_id": "hn:51051998",
+      "summary_type": "extractive",
+      "title_zh": "World's largest telescope dome perform its first half-turn",
+      "summary_zh": "World's largest telescope dome perform its first half-turn"
+    },
+    {
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "summary": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://microsprite.com/",
+      "published_at": "2026-12-25T17:03:56+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "45",
+      "item_id": "hn:51051388",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "summary_zh": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP"
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "summary": "I&#x27;m a software engineer and (naturally) a huge LEGO fan. I&#x27;ve 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it&#x27;s a perfect challenge to get it to generate a new design for me.",
+      "full_text": "I&#x27;m a software engineer and (naturally) a huge LEGO fan. I&#x27;ve 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it&#x27;s a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off",
+      "source": "hacker news",
+      "url": "https://rejigged.app/",
+      "published_at": "2026-12-25T16:49:28+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "55",
+      "item_id": "hn:51051252",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "summary_zh": "I&#x27;m a software engineer and (naturally) a huge LEGO fan. I&#x27;ve 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it&#x27;s a perfect challenge to get it to generate a new design for me."
+    },
+    {
+      "title": "Ask HN: Christmas HN Edition?",
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
+      "full_text": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "published_at": "2026-12-25T16:21:43+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "127",
+      "item_id": "hn:51050983",
+      "summary_type": "extractive",
+      "title_zh": "Ask HN: Christmas HN Edition?",
+      "summary_zh": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things."
+    },
+    {
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity?",
+      "full_text": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts&#x2F;apps?",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "published_at": "2026-12-25T15:19:36+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "94",
+      "item_id": "hn:51050386",
+      "summary_type": "extractive",
+      "title_zh": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "summary_zh": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity?"
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "summary": "Found a backdoor on my NixOS laptop",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "published_at": "2026-12-25T14:59:10+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "470",
+      "item_id": "hn:51050196",
+      "summary_type": "extractive",
+      "title_zh": "Found a backdoor on my NixOS laptop",
+      "summary_zh": "Found a backdoor on my NixOS laptop"
+    },
+    {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "summary": "Coinbase Hack – $80M+ Stolen",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "published_at": "2026-12-25T14:24:43+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "264",
+      "item_id": "hn:51049880",
+      "summary_type": "extractive",
+      "title_zh": "Coinbase Hack – $80M+ Stolen",
+      "summary_zh": "Coinbase Hack – $80M+ Stolen"
+    },
+    {
+      "title": "Post-Millennium Problem 1",
+      "summary": "Post-Millennium Problem 1",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "published_at": "2026-12-25T14:11:51+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "59",
+      "item_id": "hn:51049767",
+      "summary_type": "extractive",
+      "title_zh": "Post-Millennium Problem 1",
+      "summary_zh": "Post-Millennium Problem 1"
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "summary": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "published_at": "2026-12-25T14:05:26+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "109",
+      "item_id": "hn:51049698",
+      "summary_type": "extractive",
+      "title_zh": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "summary_zh": "Ladybird 2026.52.0 (alpha); password manager improvements, among others"
+    },
+    {
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "summary": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://progklub.si/news/programmable-christmas-tree/",
+      "published_at": "2026-12-25T13:50:14+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "27",
+      "item_id": "hn:51049564",
+      "summary_type": "extractive",
+      "title_zh": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "summary_zh": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker"
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "summary": "The Grug Brained Developer (2022)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://grugbrain.dev/",
+      "published_at": "2026-12-25T13:35:44+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "538",
+      "item_id": "hn:51049398",
+      "summary_type": "extractive",
+      "title_zh": "The Grug Brained Developer (2022)",
+      "summary_zh": "The Grug Brained Developer (2022)"
+    },
+    {
+      "title": "The Teletext Museum",
+      "summary": "The Teletext Museum",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://teletext.mb21.co.uk/",
+      "published_at": "2026-12-25T12:03:11+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "30",
+      "item_id": "hn:51048642",
+      "summary_type": "extractive",
+      "title_zh": "The Teletext Museum",
+      "summary_zh": "The Teletext Museum"
     },
     {
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
@@ -124,11 +396,43 @@
       "tags": [
         "ai"
       ],
-      "score": "15",
+      "score": "231",
       "item_id": "hn:51048325",
       "summary_type": "extractive",
       "title_zh": "KFC Japan breach exposes up to 17.45M app accounts",
       "summary_zh": "KFC Japan breach exposes up to 17.45M app accounts"
+    },
+    {
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "summary": "A V.92 software modem that connects to real modems, plus the BBS",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/D-Modem",
+      "published_at": "2026-12-25T10:52:14+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "26",
+      "item_id": "hn:51048204",
+      "summary_type": "extractive",
+      "title_zh": "A V.92 software modem that connects to real modems, plus the BBS",
+      "summary_zh": "A V.92 software modem that connects to real modems, plus the BBS"
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "summary": "C-Portify: USB-B to USB-C conversion kit",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "published_at": "2026-12-25T09:12:35+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "85",
+      "item_id": "hn:51047663",
+      "summary_type": "extractive",
+      "title_zh": "C-Portify: USB-B to USB-C conversion kit",
+      "summary_zh": "C-Portify: USB-B to USB-C conversion kit"
     },
     {
       "title": "CollectWise (YC F24) Is Hiring",
@@ -147,148 +451,36 @@
       "summary_zh": "CollectWise (YC F24) Is Hiring"
     },
     {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "summary": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "title": "A proposal for a new KDE design system",
+      "summary": "A proposal for a new KDE design system",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://regolith-desktop.com/",
-      "published_at": "2026-12-25T06:44:12+00:00",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "published_at": "2026-12-25T04:38:21+00:00",
       "tags": [
         "ai"
       ],
-      "score": "57",
-      "item_id": "hn:51046821",
+      "score": "55",
+      "item_id": "hn:51046184",
       "summary_type": "extractive",
-      "title_zh": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "summary_zh": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux"
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "summary": "Evenlab, a new color space",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://meetevenlab.vercel.app/",
-      "published_at": "2026-12-25T05:54:30+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "73",
-      "item_id": "hn:51046539",
-      "summary_type": "extractive",
-      "title_zh": "Evenlab, a new color space",
-      "summary_zh": "Evenlab, a new color space"
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "published_at": "2026-12-25T05:34:38+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "936",
-      "item_id": "hn:51046440",
-      "summary_type": "extractive",
-      "title_zh": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "summary_zh": "Opus had silently removed full protein sequences from our mutation SFT data"
+      "title_zh": "A proposal for a new KDE design system",
+      "summary_zh": "A proposal for a new KDE design system"
     },
     {
       "title": "Anacron was backdoored, what now",
-      "summary": "Anacron was backdoored, what now",
-      "full_text": "",
+      "summary": "Previous thread: Backdoor in upstream anacron since Dec 2025 - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51041924 (272 comments)",
+      "full_text": "Previous thread: Backdoor in upstream anacron since Dec 2025 - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51041924 (272 comments)",
       "source": "hacker news",
       "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
       "published_at": "2026-12-25T03:05:17+00:00",
       "tags": [
         "ai"
       ],
-      "score": "129",
+      "score": "247",
       "item_id": "hn:51045657",
       "summary_type": "extractive",
       "title_zh": "Anacron was backdoored, what now",
-      "summary_zh": "Anacron was backdoored, what now"
-    },
-    {
-      "title": "What's New in Ruby 4.1",
-      "summary": "What's New in Ruby 4.1",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "published_at": "2026-12-25T02:58:54+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "211",
-      "item_id": "hn:51045612",
-      "summary_type": "extractive",
-      "title_zh": "What's New in Ruby 4.1",
-      "summary_zh": "What's New in Ruby 4.1"
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "summary": "Zerotier Data Security Incident",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "published_at": "2026-12-25T02:49:27+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "149",
-      "item_id": "hn:51045551",
-      "summary_type": "extractive",
-      "title_zh": "Zerotier Data Security Incident",
-      "summary_zh": "Zerotier Data Security Incident"
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "A full 0-click AirDrop chain from a TLS bug",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://calif.io/research/airdrop",
-      "published_at": "2026-12-24T21:42:31+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "367",
-      "item_id": "hn:51043148",
-      "summary_type": "extractive",
-      "title_zh": "A full 0-click AirDrop chain from a TLS bug",
-      "summary_zh": "A full 0-click AirDrop chain from a TLS bug"
-    },
-    {
-      "title": "Roc is sans-io",
-      "summary": "Roc is sans-io",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "published_at": "2026-12-24T20:40:16+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "155",
-      "item_id": "hn:51042528",
-      "summary_type": "extractive",
-      "title_zh": "Roc is sans-io",
-      "summary_zh": "Roc is sans-io"
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "summary": "Backdoor in upstream anacron since Dec 2025",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "published_at": "2026-12-24T19:48:05+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "611",
-      "item_id": "hn:51041924",
-      "summary_type": "extractive",
-      "title_zh": "Backdoor in upstream anacron since Dec 2025",
-      "summary_zh": "Backdoor in upstream anacron since Dec 2025"
+      "summary_zh": "Previous thread: Backdoor in upstream anacron since Dec 2025 - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51041924 (272 comments)"
     },
     {
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
@@ -298,9 +490,9 @@
       "url": "http://arxiv.org/abs/2612.41455v1",
       "published_at": "2026-12-24T18:59:54Z",
       "tags": [
-        "paper",
+        "vision",
         "tool",
-        "vision"
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41455v1",
@@ -316,8 +508,8 @@
       "url": "http://arxiv.org/abs/2612.41454v1",
       "published_at": "2026-12-24T18:59:52Z",
       "tags": [
-        "paper",
         "vision",
+        "paper",
         "llm"
       ],
       "score": "📄",
@@ -334,8 +526,8 @@
       "url": "http://arxiv.org/abs/2612.41447v1",
       "published_at": "2026-12-24T18:59:21Z",
       "tags": [
-        "paper",
         "vision",
+        "paper",
         "llm"
       ],
       "score": "📄",
@@ -352,9 +544,9 @@
       "url": "http://arxiv.org/abs/2612.41437v1",
       "published_at": "2026-12-24T18:58:11Z",
       "tags": [
-        "paper",
         "agent",
         "vision",
+        "paper",
         "llm"
       ],
       "score": "📄",
@@ -371,8 +563,8 @@
       "url": "http://arxiv.org/abs/2612.41435v1",
       "published_at": "2026-12-24T18:57:07Z",
       "tags": [
-        "paper",
         "agent",
+        "paper",
         "llm"
       ],
       "score": "📄",
@@ -440,8 +632,8 @@
       "url": "http://arxiv.org/abs/2612.41408v1",
       "published_at": "2026-12-24T18:43:56Z",
       "tags": [
-        "paper",
-        "ai"
+        "ai",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41408v1",
@@ -457,8 +649,8 @@
       "url": "http://arxiv.org/abs/2612.41406v1",
       "published_at": "2026-12-24T18:43:14Z",
       "tags": [
-        "paper",
         "agent",
+        "paper",
         "llm"
       ],
       "score": "📄",
@@ -475,8 +667,8 @@
       "url": "http://arxiv.org/abs/2612.41397v1",
       "published_at": "2026-12-24T18:37:23Z",
       "tags": [
-        "paper",
         "agent",
+        "paper",
         "tool",
         "llm"
       ],
@@ -485,22 +677,6 @@
       "summary_type": "extractive",
       "title_zh": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
       "summary_zh": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together "
-    },
-    {
-      "title": "An Ode to Header Files (2025)",
-      "summary": "An Ode to Header Files (2025)",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "published_at": "2026-12-24T18:33:57+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "138",
-      "item_id": "hn:51041097",
-      "summary_type": "extractive",
-      "title_zh": "An Ode to Header Files (2025)",
-      "summary_zh": "An Ode to Header Files (2025)"
     },
     {
       "title": "Waterproof River: An AI Tutor for Waterproof",
@@ -544,8 +720,8 @@
       "url": "http://arxiv.org/abs/2612.41368v1",
       "published_at": "2026-12-24T18:21:59Z",
       "tags": [
-        "paper",
         "agent",
+        "paper",
         "tool",
         "llm"
       ],
@@ -580,10 +756,10 @@
       "url": "http://arxiv.org/abs/2612.41338v1",
       "published_at": "2026-12-24T17:59:09Z",
       "tags": [
-        "llm",
-        "paper",
+        "vision",
         "tool",
-        "vision"
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41338v1",
@@ -617,11 +793,11 @@
       "url": "http://arxiv.org/abs/2612.41332v1",
       "published_at": "2026-12-24T17:55:10Z",
       "tags": [
-        "paper",
+        "tool",
         "vision",
-        "llm",
         "agent",
-        "tool"
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41332v1",
@@ -637,8 +813,8 @@
       "url": "http://arxiv.org/abs/2612.41318v1",
       "published_at": "2026-12-24T17:45:53Z",
       "tags": [
-        "paper",
-        "ai"
+        "ai",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41318v1",
@@ -654,8 +830,8 @@
       "url": "http://arxiv.org/abs/2612.41317v1",
       "published_at": "2026-12-24T17:45:44Z",
       "tags": [
-        "paper",
         "agent",
+        "paper",
         "tool"
       ],
       "score": "📄",
@@ -663,182 +839,6 @@
       "summary_type": "extractive",
       "title_zh": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
       "summary_zh": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation."
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "summary": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "published_at": "2026-12-24T17:05:01+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "273",
-      "item_id": "hn:51040075",
-      "summary_type": "extractive",
-      "title_zh": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "summary_zh": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "summary": "  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth   ",
-      "full_text": "  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth   ",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "published_at": "2026-12-24T15:58:26+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "🔥 1.4k",
-      "item_id": "hn:51039205",
-      "summary_type": "extractive",
-      "title_zh": "Tell HN: Merry Christmas",
-      "summary_zh": "  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth   "
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "summary": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "published_at": "2026-12-24T15:42:51+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "514",
-      "item_id": "hn:51039008",
-      "summary_type": "extractive",
-      "title_zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "summary_zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "summary": "https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...",
-      "full_text": "https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...",
-      "source": "hacker news",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "published_at": "2026-12-24T11:23:22+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "903",
-      "item_id": "hn:51036098",
-      "summary_type": "extractive",
-      "title_zh": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "summary_zh": "https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire..."
-    },
-    {
-      "title": "I built a live commentator for my kids' table hockey game",
-      "summary": "I built a live commentator for my kids' table hockey game",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "published_at": "2026-12-24T10:33:33+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "179",
-      "item_id": "hn:51035762",
-      "summary_type": "extractive",
-      "title_zh": "I built a live commentator for my kids' table hockey game",
-      "summary_zh": "I built a live commentator for my kids' table hockey game"
-    },
-    {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary": "The IBM mainframe: How it runs and why it survives (2023)",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "published_at": "2026-12-24T03:58:11+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "204",
-      "item_id": "hn:51032936",
-      "summary_type": "extractive",
-      "title_zh": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary_zh": "The IBM mainframe: How it runs and why it survives (2023)"
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "summary": "The hard problem of consciousness doesn't correlate with anything",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "published_at": "2026-12-23T23:50:16+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "289",
-      "item_id": "hn:51030842",
-      "summary_type": "extractive",
-      "title_zh": "The hard problem of consciousness doesn't correlate with anything",
-      "summary_zh": "The hard problem of consciousness doesn't correlate with anything"
-    },
-    {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "summary": "https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH",
-      "full_text": "https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH",
-      "source": "hacker news",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "published_at": "2026-12-23T20:50:59+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "191",
-      "item_id": "hn:51028723",
-      "summary_type": "extractive",
-      "title_zh": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "summary_zh": "https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH"
-    },
-    {
-      "title": "Show HN: Say Sans – see how English sounds",
-      "summary": "Show HN: Say Sans – see how English sounds",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://adam.am/saysans/",
-      "published_at": "2026-12-23T20:34:29+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "246",
-      "item_id": "hn:51028540",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: Say Sans – see how English sounds",
-      "summary_zh": "Show HN: Say Sans – see how English sounds"
-    },
-    {
-      "title": "Shellvetica",
-      "summary": "Shellvetica",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://eieio.games/shellvetica/",
-      "published_at": "2026-12-23T17:13:48+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "🔥 1.4k",
-      "item_id": "hn:51025885",
-      "summary_type": "extractive",
-      "title_zh": "Shellvetica",
-      "summary_zh": "Shellvetica"
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;.",
-      "full_text": "Author here. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time",
-      "source": "hacker news",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "published_at": "2026-12-21T14:59:51+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "🔥 1.2k",
-      "item_id": "hn:50991550",
-      "summary_type": "extractive",
-      "title_zh": "Getting Started with Open Models",
-      "summary_zh": "Author here. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;."
     }
   ]
 }

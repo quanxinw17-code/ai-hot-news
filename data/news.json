@@ -1,38 +1,167 @@
 {
-  "updated_at": "2026-12-25T22:42:22.628415+00:00",
+  "updated_at": "2026-12-26T05:34:31.775640+00:00",
   "count": 50,
   "items": [
     {
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes.",
-      "full_text": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.Merry Christmas!",
+      "title": "Goodbye, Indie Hacking",
+      "summary": "Goodbye, Indie Hacking",
+      "full_text": "",
       "source": "hacker news",
-      "url": "https://github.com/ryanseys/zr",
-      "published_at": "2026-12-25T21:17:37+00:00",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "published_at": "2026-12-26T04:40:48+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "36",
+      "item_id": "hn:51057482",
+      "summary_type": "extractive",
+      "title_zh": "Goodbye, Indie Hacking",
+      "summary_zh": "Goodbye, Indie Hacking"
+    },
+    {
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "summary": "FTLC is a _fast_ C and C++ compiler",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/rysana-os/ftlc",
+      "published_at": "2026-12-26T02:35:56+00:00",
       "tags": [
         "ai"
       ],
       "score": "7",
-      "item_id": "hn:51054032",
+      "item_id": "hn:51056627",
       "summary_type": "extractive",
-      "title_zh": "Show HN: Zr – Ruby compiler written in Ruby",
-      "summary_zh": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes."
+      "title_zh": "FTLC is a _fast_ C and C++ compiler",
+      "summary_zh": "FTLC is a _fast_ C and C++ compiler"
     },
     {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "summary": "Recreation of the EIM-1 wedding alignment incident",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "summary": "The Coming Technological Singularity, Vernor Vinge (1993)",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://heartofthelake.art/",
-      "published_at": "2026-12-25T20:44:57+00:00",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "published_at": "2026-12-26T02:23:44+00:00",
       "tags": [
         "ai"
       ],
-      "score": "16",
-      "item_id": "hn:51053701",
+      "score": "26",
+      "item_id": "hn:51056536",
       "summary_type": "extractive",
-      "title_zh": "Recreation of the EIM-1 wedding alignment incident",
-      "summary_zh": "Recreation of the EIM-1 wedding alignment incident"
+      "title_zh": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "summary_zh": "The Coming Technological Singularity, Vernor Vinge (1993)"
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "summary": "In-browser STM32 bare metal Arduino-like IDE",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "published_at": "2026-12-26T01:53:14+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "21",
+      "item_id": "hn:51056331",
+      "summary_type": "extractive",
+      "title_zh": "In-browser STM32 bare metal Arduino-like IDE",
+      "summary_zh": "In-browser STM32 bare metal Arduino-like IDE"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "summary": "Thin NbP wires outperform copper in computer chips",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "published_at": "2026-12-26T00:39:14+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "45",
+      "item_id": "hn:51055742",
+      "summary_type": "extractive",
+      "title_zh": "Thin NbP wires outperform copper in computer chips",
+      "summary_zh": "Thin NbP wires outperform copper in computer chips"
+    },
+    {
+      "title": "Dolphin Progress Release 2612",
+      "summary": "Dolphin Progress Release 2612",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "published_at": "2026-12-26T00:37:41+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "87",
+      "item_id": "hn:51055724",
+      "summary_type": "extractive",
+      "title_zh": "Dolphin Progress Release 2612",
+      "summary_zh": "Dolphin Progress Release 2612"
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "summary": "Bash is the only tool a coding agent needs",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "published_at": "2026-12-26T00:25:10+00:00",
+      "tags": [
+        "tool",
+        "agent"
+      ],
+      "score": "91",
+      "item_id": "hn:51055600",
+      "summary_type": "extractive",
+      "title_zh": "Bash is the only tool a coding agent needs",
+      "summary_zh": "Bash is the only tool a coding agent needs"
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "summary": "Hardening Neural Networks for Space",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "published_at": "2026-12-26T00:19:57+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "27",
+      "item_id": "hn:51055548",
+      "summary_type": "extractive",
+      "title_zh": "Hardening Neural Networks for Space",
+      "summary_zh": "Hardening Neural Networks for Space"
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "summary": "150 Years of the Telephone",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "published_at": "2026-12-25T22:34:07+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "78",
+      "item_id": "hn:51054657",
+      "summary_type": "extractive",
+      "title_zh": "150 Years of the Telephone",
+      "summary_zh": "150 Years of the Telephone"
+    },
+    {
+      "title": "End of an Era",
+      "summary": "End of an Era",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "published_at": "2026-12-25T21:29:57+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "173",
+      "item_id": "hn:51054158",
+      "summary_type": "extractive",
+      "title_zh": "End of an Era",
+      "summary_zh": "End of an Era"
     },
     {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -44,7 +173,7 @@
       "tags": [
         "ai"
       ],
-      "score": "59",
+      "score": "148",
       "item_id": "hn:51053511",
       "summary_type": "extractive",
       "title_zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -60,7 +189,7 @@
       "tags": [
         "ai"
       ],
-      "score": "60",
+      "score": "121",
       "item_id": "hn:51053272",
       "summary_type": "extractive",
       "title_zh": "I Built a Ruby Compiler",
@@ -76,7 +205,7 @@
       "tags": [
         "ai"
       ],
-      "score": "35",
+      "score": "274",
       "item_id": "hn:51053147",
       "summary_type": "extractive",
       "title_zh": "Ask HN: What fiction books have you been reading in 2026?",
@@ -92,43 +221,11 @@
       "tags": [
         "ai"
       ],
-      "score": "80",
+      "score": "136",
       "item_id": "hn:51053113",
       "summary_type": "extractive",
       "title_zh": "Hy4.1 Flash",
       "summary_zh": "Hy4.1 Flash"
-    },
-    {
-      "title": "Jev 1.16",
-      "summary": "Jev 1.16",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "published_at": "2026-12-25T19:15:02+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "112",
-      "item_id": "hn:51052794",
-      "summary_type": "extractive",
-      "title_zh": "Jev 1.16",
-      "summary_zh": "Jev 1.16"
-    },
-    {
-      "title": "Why does England have green belts?",
-      "summary": "Why does England have green belts?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "published_at": "2026-12-25T18:49:05+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "24",
-      "item_id": "hn:51052555",
-      "summary_type": "extractive",
-      "title_zh": "Why does England have green belts?",
-      "summary_zh": "Why does England have green belts?"
     },
     {
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
@@ -140,7 +237,7 @@
       "tags": [
         "ai"
       ],
-      "score": "67",
+      "score": "150",
       "item_id": "hn:51052363",
       "summary_type": "extractive",
       "title_zh": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
@@ -156,7 +253,7 @@
       "tags": [
         "ai"
       ],
-      "score": "95",
+      "score": "159",
       "item_id": "hn:51052301",
       "summary_type": "extractive",
       "title_zh": "Challenging projects every programmer should try (2019)",
@@ -172,7 +269,7 @@
       "tags": [
         "ai"
       ],
-      "score": "498",
+      "score": "895",
       "item_id": "hn:51052051",
       "summary_type": "extractive",
       "title_zh": "Freenet 1.0",
@@ -188,7 +285,7 @@
       "tags": [
         "ai"
       ],
-      "score": "32",
+      "score": "52",
       "item_id": "hn:51052017",
       "summary_type": "extractive",
       "title_zh": "What makes a quantum programming language?",
@@ -204,27 +301,11 @@
       "tags": [
         "ai"
       ],
-      "score": "34",
+      "score": "104",
       "item_id": "hn:51051998",
       "summary_type": "extractive",
       "title_zh": "World's largest telescope dome perform its first half-turn",
       "summary_zh": "World's largest telescope dome perform its first half-turn"
-    },
-    {
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "summary": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://microsprite.com/",
-      "published_at": "2026-12-25T17:03:56+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "45",
-      "item_id": "hn:51051388",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "summary_zh": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP"
     },
     {
       "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
@@ -236,43 +317,11 @@
       "tags": [
         "ai"
       ],
-      "score": "55",
+      "score": "77",
       "item_id": "hn:51051252",
       "summary_type": "extractive",
       "title_zh": "Show HN: Rejigged - New Designs from Technic sets you already own",
       "summary_zh": "I&#x27;m a software engineer and (naturally) a huge LEGO fan. I&#x27;ve 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it&#x27;s a perfect challenge to get it to generate a new design for me."
-    },
-    {
-      "title": "Ask HN: Christmas HN Edition?",
-      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
-      "full_text": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "published_at": "2026-12-25T16:21:43+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "127",
-      "item_id": "hn:51050983",
-      "summary_type": "extractive",
-      "title_zh": "Ask HN: Christmas HN Edition?",
-      "summary_zh": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things."
-    },
-    {
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity?",
-      "full_text": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts&#x2F;apps?",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51050386",
-      "published_at": "2026-12-25T15:19:36+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "94",
-      "item_id": "hn:51050386",
-      "summary_type": "extractive",
-      "title_zh": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "summary_zh": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity?"
     },
     {
       "title": "Found a backdoor on my NixOS laptop",
@@ -284,27 +333,11 @@
       "tags": [
         "ai"
       ],
-      "score": "470",
+      "score": "546",
       "item_id": "hn:51050196",
       "summary_type": "extractive",
       "title_zh": "Found a backdoor on my NixOS laptop",
       "summary_zh": "Found a backdoor on my NixOS laptop"
-    },
-    {
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "summary": "Coinbase Hack – $80M+ Stolen",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "published_at": "2026-12-25T14:24:43+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "264",
-      "item_id": "hn:51049880",
-      "summary_type": "extractive",
-      "title_zh": "Coinbase Hack – $80M+ Stolen",
-      "summary_zh": "Coinbase Hack – $80M+ Stolen"
     },
     {
       "title": "Post-Millennium Problem 1",
@@ -316,7 +349,7 @@
       "tags": [
         "ai"
       ],
-      "score": "59",
+      "score": "126",
       "item_id": "hn:51049767",
       "summary_type": "extractive",
       "title_zh": "Post-Millennium Problem 1",
@@ -332,27 +365,11 @@
       "tags": [
         "ai"
       ],
-      "score": "109",
+      "score": "153",
       "item_id": "hn:51049698",
       "summary_type": "extractive",
       "title_zh": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
       "summary_zh": "Ladybird 2026.52.0 (alpha); password manager improvements, among others"
-    },
-    {
-      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "summary": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://progklub.si/news/programmable-christmas-tree/",
-      "published_at": "2026-12-25T13:50:14+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "27",
-      "item_id": "hn:51049564",
-      "summary_type": "extractive",
-      "title_zh": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "summary_zh": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker"
     },
     {
       "title": "The Grug Brained Developer (2022)",
@@ -364,7 +381,7 @@
       "tags": [
         "ai"
       ],
-      "score": "538",
+      "score": "614",
       "item_id": "hn:51049398",
       "summary_type": "extractive",
       "title_zh": "The Grug Brained Developer (2022)",
@@ -380,27 +397,11 @@
       "tags": [
         "ai"
       ],
-      "score": "30",
+      "score": "58",
       "item_id": "hn:51048642",
       "summary_type": "extractive",
       "title_zh": "The Teletext Museum",
       "summary_zh": "The Teletext Museum"
-    },
-    {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "summary": "KFC Japan breach exposes up to 17.45M app accounts",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "published_at": "2026-12-25T11:12:12+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "231",
-      "item_id": "hn:51048325",
-      "summary_type": "extractive",
-      "title_zh": "KFC Japan breach exposes up to 17.45M app accounts",
-      "summary_zh": "KFC Japan breach exposes up to 17.45M app accounts"
     },
     {
       "title": "A V.92 software modem that connects to real modems, plus the BBS",
@@ -412,7 +413,7 @@
       "tags": [
         "ai"
       ],
-      "score": "26",
+      "score": "66",
       "item_id": "hn:51048204",
       "summary_type": "extractive",
       "title_zh": "A V.92 software modem that connects to real modems, plus the BBS",
@@ -428,27 +429,11 @@
       "tags": [
         "ai"
       ],
-      "score": "85",
+      "score": "175",
       "item_id": "hn:51047663",
       "summary_type": "extractive",
       "title_zh": "C-Portify: USB-B to USB-C conversion kit",
       "summary_zh": "C-Portify: USB-B to USB-C conversion kit"
-    },
-    {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "summary": "CollectWise (YC F24) Is Hiring",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "published_at": "2026-12-25T07:01:20+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "1",
-      "item_id": "hn:51046929",
-      "summary_type": "extractive",
-      "title_zh": "CollectWise (YC F24) Is Hiring",
-      "summary_zh": "CollectWise (YC F24) Is Hiring"
     },
     {
       "title": "A proposal for a new KDE design system",
@@ -460,7 +445,7 @@
       "tags": [
         "ai"
       ],
-      "score": "55",
+      "score": "138",
       "item_id": "hn:51046184",
       "summary_type": "extractive",
       "title_zh": "A proposal for a new KDE design system",
@@ -476,7 +461,7 @@
       "tags": [
         "ai"
       ],
-      "score": "247",
+      "score": "267",
       "item_id": "hn:51045657",
       "summary_type": "extractive",
       "title_zh": "Anacron was backdoored, what now",
@@ -490,9 +475,9 @@
       "url": "http://arxiv.org/abs/2612.41455v1",
       "published_at": "2026-12-24T18:59:54Z",
       "tags": [
-        "vision",
         "tool",
-        "paper"
+        "paper",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41455v1",
@@ -508,9 +493,9 @@
       "url": "http://arxiv.org/abs/2612.41454v1",
       "published_at": "2026-12-24T18:59:52Z",
       "tags": [
-        "vision",
+        "llm",
         "paper",
-        "llm"
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41454v1",
@@ -526,9 +511,9 @@
       "url": "http://arxiv.org/abs/2612.41447v1",
       "published_at": "2026-12-24T18:59:21Z",
       "tags": [
-        "vision",
+        "llm",
         "paper",
-        "llm"
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41447v1",
@@ -544,10 +529,10 @@
       "url": "http://arxiv.org/abs/2612.41437v1",
       "published_at": "2026-12-24T18:58:11Z",
       "tags": [
-        "agent",
-        "vision",
+        "llm",
         "paper",
-        "llm"
+        "agent",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41437v1",
@@ -563,9 +548,9 @@
       "url": "http://arxiv.org/abs/2612.41435v1",
       "published_at": "2026-12-24T18:57:07Z",
       "tags": [
-        "agent",
+        "llm",
         "paper",
-        "llm"
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41435v1",
@@ -581,8 +566,8 @@
       "url": "http://arxiv.org/abs/2612.41432v1",
       "published_at": "2026-12-24T18:56:31Z",
       "tags": [
-        "paper",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41432v1",
@@ -598,9 +583,9 @@
       "url": "http://arxiv.org/abs/2612.41428v1",
       "published_at": "2026-12-24T18:55:17Z",
       "tags": [
+        "llm",
         "paper",
-        "tool",
-        "llm"
+        "tool"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41428v1",
@@ -649,9 +634,9 @@
       "url": "http://arxiv.org/abs/2612.41406v1",
       "published_at": "2026-12-24T18:43:14Z",
       "tags": [
-        "agent",
+        "llm",
         "paper",
-        "llm"
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41406v1",
@@ -667,10 +652,10 @@
       "url": "http://arxiv.org/abs/2612.41397v1",
       "published_at": "2026-12-24T18:37:23Z",
       "tags": [
-        "agent",
+        "llm",
         "paper",
         "tool",
-        "llm"
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41397v1",
@@ -686,8 +671,8 @@
       "url": "http://arxiv.org/abs/2612.41392v1",
       "published_at": "2026-12-24T18:33:29Z",
       "tags": [
-        "paper",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41392v1",
@@ -703,8 +688,8 @@
       "url": "http://arxiv.org/abs/2612.41391v1",
       "published_at": "2026-12-24T18:33:08Z",
       "tags": [
-        "paper",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41391v1",
@@ -720,10 +705,10 @@
       "url": "http://arxiv.org/abs/2612.41368v1",
       "published_at": "2026-12-24T18:21:59Z",
       "tags": [
-        "agent",
+        "llm",
         "paper",
         "tool",
-        "llm"
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41368v1",
@@ -739,8 +724,8 @@
       "url": "http://arxiv.org/abs/2612.41344v1",
       "published_at": "2026-12-24T18:00:43Z",
       "tags": [
-        "paper",
-        "llm"
+        "llm",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41344v1",
@@ -756,10 +741,10 @@
       "url": "http://arxiv.org/abs/2612.41338v1",
       "published_at": "2026-12-24T17:59:09Z",
       "tags": [
-        "vision",
-        "tool",
+        "llm",
         "paper",
-        "llm"
+        "tool",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41338v1",
@@ -775,9 +760,9 @@
       "url": "http://arxiv.org/abs/2612.41334v1",
       "published_at": "2026-12-24T17:56:57Z",
       "tags": [
+        "llm",
         "paper",
-        "tool",
-        "llm"
+        "tool"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41334v1",
@@ -793,11 +778,11 @@
       "url": "http://arxiv.org/abs/2612.41332v1",
       "published_at": "2026-12-24T17:55:10Z",
       "tags": [
+        "llm",
         "tool",
-        "vision",
         "agent",
         "paper",
-        "llm"
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41332v1",
@@ -830,15 +815,31 @@
       "url": "http://arxiv.org/abs/2612.41317v1",
       "published_at": "2026-12-24T17:45:44Z",
       "tags": [
-        "agent",
+        "tool",
         "paper",
-        "tool"
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41317v1",
       "summary_type": "extractive",
       "title_zh": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
       "summary_zh": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation."
+    },
+    {
+      "title": "Shellvetica",
+      "summary": "Shellvetica",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://eieio.games/shellvetica/",
+      "published_at": "2026-12-23T17:13:48+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "🔥 1.4k",
+      "item_id": "hn:51025885",
+      "summary_type": "extractive",
+      "title_zh": "Shellvetica",
+      "summary_zh": "Shellvetica"
     }
   ]
 }

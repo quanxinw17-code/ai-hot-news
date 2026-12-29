@@ -1,22 +1,294 @@
 {
-  "updated_at": "2026-12-28T16:12:25.087816+00:00",
+  "updated_at": "2026-12-29T01:43:09.734429+00:00",
   "count": 50,
   "items": [
     {
-      "title": "Magic the Gathering and D&D staff have unionized",
-      "summary": "Magic the Gathering and D&D staff have unionized",
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "summary": "Springer Nature websites offline for days after cyberattack",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-      "published_at": "2026-12-28T15:43:25+00:00",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "published_at": "2026-12-29T01:05:50+00:00",
       "tags": [
         "ai"
       ],
-      "score": "18",
-      "item_id": "hn:51089303",
+      "score": "15",
+      "item_id": "hn:51097345",
       "summary_type": "extractive",
-      "title_zh": "Magic the Gathering and D&D staff have unionized",
-      "summary_zh": "Magic the Gathering and D&D staff have unionized"
+      "title_zh": "Springer Nature websites offline for days after cyberattack",
+      "summary_zh": "Springer Nature websites offline for days after cyberattack"
+    },
+    {
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI&#x27;s Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.You can try it with WebGPU in your browser -- it&#x27;s pretty quick even on a phone.",
+      "full_text": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI&#x27;s Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.You can try it with WebGPU in your browser -- it&#x27;s pretty quick even on a phone. There&#x27;s a lot of variety in crack p",
+      "source": "hacker news",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "published_at": "2026-12-29T00:28:19+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "8",
+      "item_id": "hn:51096951",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "summary_zh": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI&#x27;s Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.You can try it with WebGPU in your browser -- it&#x27;s pretty quick even on a phone."
+    },
+    {
+      "title": "Progress in the slow removal of high memory",
+      "summary": "Progress in the slow removal of high memory",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://lwn.net/Articles/1111617/",
+      "published_at": "2026-12-28T23:09:32+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "15",
+      "item_id": "hn:51096046",
+      "summary_type": "extractive",
+      "title_zh": "Progress in the slow removal of high memory",
+      "summary_zh": "Progress in the slow removal of high memory"
+    },
+    {
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "summary": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "published_at": "2026-12-28T22:35:04+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "152",
+      "item_id": "hn:51095595",
+      "summary_type": "extractive",
+      "title_zh": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "summary_zh": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike"
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "summary": "The recovery of the Morris Worm's original source code, after 38 years",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "published_at": "2026-12-28T22:13:22+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "74",
+      "item_id": "hn:51095312",
+      "summary_type": "extractive",
+      "title_zh": "The recovery of the Morris Worm's original source code, after 38 years",
+      "summary_zh": "The recovery of the Morris Worm's original source code, after 38 years"
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals&#x2F;drums&#x2F;bass&#x2F;other instruments inside of it.Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team).",
+      "full_text": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals&#x2F;drums&#x2F;bass&#x2F;other instruments inside of it.Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now.Stem Fission achieves a new state-of-th",
+      "source": "hacker news",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "published_at": "2026-12-28T21:28:47+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "52",
+      "item_id": "hn:51094636",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Stem Fission, a new music source separation model",
+      "summary_zh": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals&#x2F;drums&#x2F;bass&#x2F;other instruments inside of it.Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team)."
+    },
+    {
+      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "summary": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "published_at": "2026-12-28T20:39:24+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "113",
+      "item_id": "hn:51093891",
+      "summary_type": "extractive",
+      "title_zh": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "summary_zh": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders"
+    },
+    {
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "summary": "Beyond the Git bottleneck: scaling Git on any server",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "published_at": "2026-12-28T20:36:38+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "48",
+      "item_id": "hn:51093845",
+      "summary_type": "extractive",
+      "title_zh": "Beyond the Git bottleneck: scaling Git on any server",
+      "summary_zh": "Beyond the Git bottleneck: scaling Git on any server"
+    },
+    {
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "summary": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://yacht-simulator.up.railway.app",
+      "published_at": "2026-12-28T20:35:37+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "60",
+      "item_id": "hn:51093827",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "summary_zh": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary": "Linux man-pages are no longer maintained due to lack of funding",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "published_at": "2026-12-28T20:16:25+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "598",
+      "item_id": "hn:51093501",
+      "summary_type": "extractive",
+      "title_zh": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary_zh": "Linux man-pages are no longer maintained due to lack of funding"
+    },
+    {
+      "title": "Tell HN: Read more \"noob\" stories and comments",
+      "summary": "Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view them.Stories from new accounts (&quot;noobs&quot;):https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobstoriesComments from new accounts:https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobcomments",
+      "full_text": "Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view them.Stories from new accounts (&quot;noobs&quot;):https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobstoriesComments from new accounts:https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobcomments",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51093184",
+      "published_at": "2026-12-28T19:55:10+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "68",
+      "item_id": "hn:51093184",
+      "summary_type": "extractive",
+      "title_zh": "Tell HN: Read more \"noob\" stories and comments",
+      "summary_zh": "Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view them.Stories from new accounts (&quot;noobs&quot;):https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobstoriesComments from new accounts:https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobcomments"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "summary": "The Mind of a DeepSeek Engineer",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "published_at": "2026-12-28T19:51:59+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "279",
+      "item_id": "hn:51093131",
+      "summary_type": "extractive",
+      "title_zh": "The Mind of a DeepSeek Engineer",
+      "summary_zh": "The Mind of a DeepSeek Engineer"
+    },
+    {
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "summary": "Old cRPGs on a Cheap Plastic Handheld",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "published_at": "2026-12-28T19:48:43+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "84",
+      "item_id": "hn:51093092",
+      "summary_type": "extractive",
+      "title_zh": "Old cRPGs on a Cheap Plastic Handheld",
+      "summary_zh": "Old cRPGs on a Cheap Plastic Handheld"
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "summary": "What will enter the public domain in 2027?",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "published_at": "2026-12-28T19:39:32+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "285",
+      "item_id": "hn:51092981",
+      "summary_type": "extractive",
+      "title_zh": "What will enter the public domain in 2027?",
+      "summary_zh": "What will enter the public domain in 2027?"
+    },
+    {
+      "title": "Mosquito biting preferences at a large music festival",
+      "summary": "Mosquito biting preferences at a large music festival",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "published_at": "2026-12-28T19:36:56+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "113",
+      "item_id": "hn:51092939",
+      "summary_type": "extractive",
+      "title_zh": "Mosquito biting preferences at a large music festival",
+      "summary_zh": "Mosquito biting preferences at a large music festival"
+    },
+    {
+      "title": "File descriptors with strings attached",
+      "summary": "File descriptors with strings attached",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "published_at": "2026-12-28T17:03:47+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "63",
+      "item_id": "hn:51090522",
+      "summary_type": "extractive",
+      "title_zh": "File descriptors with strings attached",
+      "summary_zh": "File descriptors with strings attached"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "summary": "Major breach of Ansible's official registry",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "published_at": "2026-12-28T17:00:54+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "438",
+      "item_id": "hn:51090466",
+      "summary_type": "extractive",
+      "title_zh": "Major breach of Ansible's official registry",
+      "summary_zh": "Major breach of Ansible's official registry"
+    },
+    {
+      "title": "Claymation with Three.js",
+      "summary": "Claymation with Three.js",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/fournarin/claymation",
+      "published_at": "2026-12-28T16:52:49+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "590",
+      "item_id": "hn:51090336",
+      "summary_type": "extractive",
+      "title_zh": "Claymation with Three.js",
+      "summary_zh": "Claymation with Three.js"
     },
     {
       "title": "QBasically",
@@ -28,15 +300,15 @@
       "tags": [
         "ai"
       ],
-      "score": "10",
+      "score": "217",
       "item_id": "hn:51089265",
       "summary_type": "extractive",
       "title_zh": "QBasically",
       "summary_zh": "QBasically"
     },
     {
-      "title": "OpenSSH 10.7 Released",
-      "summary": "OpenSSH 10.7 Released",
+      "title": "OpenSSH 10.7",
+      "summary": "OpenSSH 10.7",
       "full_text": "",
       "source": "hacker news",
       "url": "https://www.openssh.org/releasenotes.html",
@@ -44,124 +316,44 @@
       "tags": [
         "ai"
       ],
-      "score": "238",
+      "score": "514",
       "item_id": "hn:51087429",
       "summary_type": "extractive",
-      "title_zh": "OpenSSH 10.7 Released",
-      "summary_zh": "OpenSSH 10.7 Released"
-    },
-    {
-      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
-      "summary": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
-      "published_at": "2026-12-28T13:38:58+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "15",
-      "item_id": "hn:51087392",
-      "summary_type": "extractive",
-      "title_zh": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
-      "summary_zh": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account"
+      "title_zh": "OpenSSH 10.7",
+      "summary_zh": "OpenSSH 10.7"
     },
     {
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "summary": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "full_text": "",
+      "summary": "https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th...",
+      "full_text": "https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th...",
       "source": "hacker news",
       "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
       "published_at": "2026-12-28T13:07:00+00:00",
       "tags": [
         "ai"
       ],
-      "score": "100",
+      "score": "282",
       "item_id": "hn:51086990",
       "summary_type": "extractive",
       "title_zh": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "summary_zh": "A SpaceX Odyssey: Hacking the Starlink User Terminal"
+      "summary_zh": "https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th..."
     },
     {
-      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "summary": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary": "Anthropic is stealing researchers' work and banning their accounts?",
       "full_text": "",
       "source": "hacker news",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "published_at": "2026-12-28T12:36:17+00:00",
       "tags": [
-        "llm",
-        "paper"
+        "paper",
+        "llm"
       ],
-      "score": "589",
+      "score": "🔥 1.8k",
       "item_id": "hn:51086611",
       "summary_type": "extractive",
-      "title_zh": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "summary_zh": "Anthropic is stealing researchers' work worldwide–and banning their accounts"
-    },
-    {
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-      "summary": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "published_at": "2026-12-28T11:09:37+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "211",
-      "item_id": "hn:51085572",
-      "summary_type": "extractive",
-      "title_zh": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-      "summary_zh": "Scientists found the missing nutrients bees need, boosting colonies up to 15x"
-    },
-    {
-      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-      "summary": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "published_at": "2026-12-28T11:07:42+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "136",
-      "item_id": "hn:51085553",
-      "summary_type": "extractive",
-      "title_zh": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-      "summary_zh": "Insecure RSA Keys in China's Passport-Issuing Certificates"
-    },
-    {
-      "title": "I Give Up on Games",
-      "summary": "I Give Up on Games",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://ivysly.com/blog/i-give-up-on-games",
-      "published_at": "2026-12-28T10:49:57+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "345",
-      "item_id": "hn:51085372",
-      "summary_type": "extractive",
-      "title_zh": "I Give Up on Games",
-      "summary_zh": "I Give Up on Games"
-    },
-    {
-      "title": "Exploring CPU Caches",
-      "summary": "Exploring CPU Caches",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
-      "published_at": "2026-12-28T10:30:31+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "40",
-      "item_id": "hn:51085152",
-      "summary_type": "extractive",
-      "title_zh": "Exploring CPU Caches",
-      "summary_zh": "Exploring CPU Caches"
+      "title_zh": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary_zh": "Anthropic is stealing researchers' work and banning their accounts?"
     },
     {
       "title": "NetHack 5.0.1",
@@ -173,219 +365,91 @@
       "tags": [
         "ai"
       ],
-      "score": "134",
+      "score": "221",
       "item_id": "hn:51084462",
       "summary_type": "extractive",
       "title_zh": "NetHack 5.0.1",
       "summary_zh": "NetHack 5.0.1"
     },
     {
-      "title": "Joining Thinking Machines",
-      "summary": "Joining Thinking Machines",
+      "title": "Playing chess with Astra and Fable",
+      "summary": "Playing chess with Astra and Fable",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "published_at": "2026-12-28T08:42:48+00:00",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "published_at": "2026-12-28T08:31:20+00:00",
       "tags": [
         "ai"
       ],
-      "score": "133",
-      "item_id": "hn:51084032",
+      "score": "181",
+      "item_id": "hn:51083908",
       "summary_type": "extractive",
-      "title_zh": "Joining Thinking Machines",
-      "summary_zh": "Joining Thinking Machines"
+      "title_zh": "Playing chess with Astra and Fable",
+      "summary_zh": "Playing chess with Astra and Fable"
     },
     {
-      "title": "I'm Exhausted",
-      "summary": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change.",
-      "full_text": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.It&#x27;s not just software. Life is changing too. We now talk to AI about everything and ",
+      "title": "US launches airstrikes on Cuba",
+      "summary": "https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched...https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strike...https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;28&#x2F;politics&#x2F;live-news&#x2F;us-cuba-tr...",
+      "full_text": "https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched...https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strike...https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;28&#x2F;politics&#x2F;live-news&#x2F;us-cuba-tr...",
       "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "published_at": "2026-12-28T07:38:47+00:00",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "published_at": "2026-12-28T07:39:31+00:00",
       "tags": [
         "ai"
       ],
-      "score": "🔥 1.7k",
-      "item_id": "hn:51083345",
+      "score": "884",
+      "item_id": "hn:51083354",
       "summary_type": "extractive",
-      "title_zh": "I'm Exhausted",
-      "summary_zh": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change."
+      "title_zh": "US launches airstrikes on Cuba",
+      "summary_zh": "https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched...https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strike...https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;28&#x2F;politics&#x2F;live-news&#x2F;us-cuba-tr..."
     },
     {
-      "title": "FM Radio Cartridge for Game Boy",
-      "summary": "FM Radio Cartridge for Game Boy",
+      "title": "Fingerprinting the Encoder – Part II",
+      "summary": "Fingerprinting the Encoder – Part II",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "published_at": "2026-12-28T04:39:26+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "142",
-      "item_id": "hn:51081936",
-      "summary_type": "extractive",
-      "title_zh": "FM Radio Cartridge for Game Boy",
-      "summary_zh": "FM Radio Cartridge for Game Boy"
-    },
-    {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "summary": "University of Arizona Systems Down After Cybersecurity Incident",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://it.arizona.edu/incident",
-      "published_at": "2026-12-28T03:45:35+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "183",
-      "item_id": "hn:51081476",
-      "summary_type": "extractive",
-      "title_zh": "University of Arizona Systems Down After Cybersecurity Incident",
-      "summary_zh": "University of Arizona Systems Down After Cybersecurity Incident"
-    },
-    {
-      "title": "Writing Leads to Thinking",
-      "summary": "Writing Leads to Thinking",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "published_at": "2026-12-28T02:59:06+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "646",
-      "item_id": "hn:51081074",
-      "summary_type": "extractive",
-      "title_zh": "Writing Leads to Thinking",
-      "summary_zh": "Writing Leads to Thinking"
-    },
-    {
-      "title": "My Little Software Factory",
-      "summary": "My Little Software Factory",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://obryant.dev/p/little-software-factory/",
-      "published_at": "2026-12-28T02:42:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "135",
-      "item_id": "hn:51080911",
-      "summary_type": "extractive",
-      "title_zh": "My Little Software Factory",
-      "summary_zh": "My Little Software Factory"
-    },
-    {
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "summary": "I&#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it&#x27;s tons of fun to work on!Still early stage, lots of bugs included, but that&#x27;s what we&#x27;re building things like this for, right?Video: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=cS_yhG3PGwIPS: Also, belated Merry Christmas everyone!",
-      "full_text": "I&#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it&#x27;s tons of fun to work on!Still early stage, lots of bugs included, but that&#x27;s what we&#x27;re building things like this for, right?Video: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=cS_yhG3PGwIPS: Also, belated Merry Christmas everyone!",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "published_at": "2026-12-28T01:14:56+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "192",
-      "item_id": "hn:51080177",
-      "summary_type": "extractive",
-      "title_zh": "Ask HN: What are you building in your Christmas holidays?",
-      "summary_zh": "I&#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it&#x27;s tons of fun to work on!Still early stage, lots of bugs included, but that&#x27;s what we&#x27;re building things like this for, right?Video: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=cS_yhG3PGwIPS: Also, belated Merry Christmas everyone!"
-    },
-    {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "summary": "M4 Max on Linux: up to 2.8× the battery life",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "published_at": "2026-12-28T00:56:44+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "662",
-      "item_id": "hn:51080048",
-      "summary_type": "extractive",
-      "title_zh": "M4 Max on Linux: up to 2.8× the battery life",
-      "summary_zh": "M4 Max on Linux: up to 2.8× the battery life"
-    },
-    {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "summary": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://status.ansible.community",
-      "published_at": "2026-12-28T00:46:43+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "201",
-      "item_id": "hn:51079983",
-      "summary_type": "extractive",
-      "title_zh": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "summary_zh": "Ansible Galaxy down over 24 hours, no ETA for recovery"
-    },
-    {
-      "title": "Unbricking a Fiio Echo Mini",
-      "summary": "Unbricking a Fiio Echo Mini",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
-      "published_at": "2026-12-28T00:32:13+00:00",
+      "url": "https://hendrvx.bearblog.dev/fingerprinting-the-encoder-part-ii/",
+      "published_at": "2026-12-27T12:39:33+00:00",
       "tags": [
         "ai"
       ],
       "score": "7",
-      "item_id": "hn:51079885",
+      "item_id": "hn:51073191",
       "summary_type": "extractive",
-      "title_zh": "Unbricking a Fiio Echo Mini",
-      "summary_zh": "Unbricking a Fiio Echo Mini"
+      "title_zh": "Fingerprinting the Encoder – Part II",
+      "summary_zh": "Fingerprinting the Encoder – Part II"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "title": "Lockfree Programming: A Mental Model",
+      "summary": "Lockfree Programming: A Mental Model",
       "full_text": "",
       "source": "hacker news",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "published_at": "2026-12-27T16:51:00+00:00",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "published_at": "2026-12-27T02:22:32+00:00",
       "tags": [
         "ai"
       ],
-      "score": "626",
-      "item_id": "hn:51075712",
+      "score": "37",
+      "item_id": "hn:51069475",
       "summary_type": "extractive",
-      "title_zh": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "summary_zh": "JSON Huang: an algorithm for parsing JSON on GPUs"
+      "title_zh": "Lockfree Programming: A Mental Model",
+      "summary_zh": "Lockfree Programming: A Mental Model"
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "summary": "Model_Citizens: 40th Chaos Communication Congress",
+      "title": "Biology won't fall to AI the way math did",
+      "summary": "Biology won't fall to AI the way math did",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "published_at": "2026-12-27T15:05:27+00:00",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "published_at": "2026-12-26T19:49:28+00:00",
       "tags": [
         "ai"
       ],
-      "score": "287",
-      "item_id": "hn:51074580",
+      "score": "125",
+      "item_id": "hn:51065739",
       "summary_type": "extractive",
-      "title_zh": "Model_Citizens: 40th Chaos Communication Congress",
-      "summary_zh": "Model_Citizens: 40th Chaos Communication Congress"
-    },
-    {
-      "title": "Pulling up the ladder, locking down the future",
-      "summary": "Pulling up the ladder, locking down the future",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "published_at": "2026-12-27T15:02:38+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "🔥 1.5k",
-      "item_id": "hn:51074546",
-      "summary_type": "extractive",
-      "title_zh": "Pulling up the ladder, locking down the future",
-      "summary_zh": "Pulling up the ladder, locking down the future"
+      "title_zh": "Biology won't fall to AI the way math did",
+      "summary_zh": "Biology won't fall to AI the way math did"
     },
     {
       "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
@@ -397,59 +461,11 @@
       "tags": [
         "ai"
       ],
-      "score": "5",
+      "score": "51",
       "item_id": "hn:51055323",
       "summary_type": "extractive",
       "title_zh": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
       "summary_zh": "Show HN: Outfit – Portable Ruby for Computers and Smartphones"
-    },
-    {
-      "title": "Fsend – Computer-to-computer file transfer",
-      "summary": "Fsend – Computer-to-computer file transfer",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/polius/fsend",
-      "published_at": "2026-12-25T21:47:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "43",
-      "item_id": "hn:51054311",
-      "summary_type": "extractive",
-      "title_zh": "Fsend – Computer-to-computer file transfer",
-      "summary_zh": "Fsend – Computer-to-computer file transfer"
-    },
-    {
-      "title": "Simulating audio effects with SPICE (2013)",
-      "summary": "Simulating audio effects with SPICE (2013)",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://hforsten.com/simulating-audio-effects-with-spice.html",
-      "published_at": "2026-12-25T15:44:31+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "14",
-      "item_id": "hn:51050612",
-      "summary_type": "extractive",
-      "title_zh": "Simulating audio effects with SPICE (2013)",
-      "summary_zh": "Simulating audio effects with SPICE (2013)"
-    },
-    {
-      "title": "Using Codex for echolocation on a Pixel 8",
-      "summary": "Using Codex for echolocation on a Pixel 8",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://corlin.io/echo-orbit",
-      "published_at": "2026-12-24T19:00:05+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "65",
-      "item_id": "hn:51041372",
-      "summary_type": "extractive",
-      "title_zh": "Using Codex for echolocation on a Pixel 8",
-      "summary_zh": "Using Codex for echolocation on a Pixel 8"
     },
     {
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
@@ -459,8 +475,8 @@
       "url": "http://arxiv.org/abs/2612.41455v1",
       "published_at": "2026-12-24T18:59:54Z",
       "tags": [
-        "vision",
         "paper",
+        "vision",
         "tool"
       ],
       "score": "📄",
@@ -477,9 +493,9 @@
       "url": "http://arxiv.org/abs/2612.41454v1",
       "published_at": "2026-12-24T18:59:52Z",
       "tags": [
+        "paper",
         "vision",
-        "llm",
-        "paper"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41454v1",
@@ -495,9 +511,9 @@
       "url": "http://arxiv.org/abs/2612.41447v1",
       "published_at": "2026-12-24T18:59:21Z",
       "tags": [
+        "paper",
         "vision",
-        "llm",
-        "paper"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41447v1",
@@ -513,9 +529,9 @@
       "url": "http://arxiv.org/abs/2612.41437v1",
       "published_at": "2026-12-24T18:58:11Z",
       "tags": [
+        "paper",
         "vision",
         "llm",
-        "paper",
         "agent"
       ],
       "score": "📄",
@@ -532,8 +548,8 @@
       "url": "http://arxiv.org/abs/2612.41435v1",
       "published_at": "2026-12-24T18:57:07Z",
       "tags": [
-        "llm",
         "paper",
+        "llm",
         "agent"
       ],
       "score": "📄",
@@ -550,8 +566,8 @@
       "url": "http://arxiv.org/abs/2612.41432v1",
       "published_at": "2026-12-24T18:56:31Z",
       "tags": [
-        "llm",
-        "paper"
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41432v1",
@@ -567,9 +583,9 @@
       "url": "http://arxiv.org/abs/2612.41428v1",
       "published_at": "2026-12-24T18:55:17Z",
       "tags": [
+        "paper",
         "tool",
-        "llm",
-        "paper"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41428v1",
@@ -601,8 +617,8 @@
       "url": "http://arxiv.org/abs/2612.41408v1",
       "published_at": "2026-12-24T18:43:56Z",
       "tags": [
-        "ai",
-        "paper"
+        "paper",
+        "ai"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41408v1",
@@ -618,8 +634,8 @@
       "url": "http://arxiv.org/abs/2612.41406v1",
       "published_at": "2026-12-24T18:43:14Z",
       "tags": [
-        "llm",
         "paper",
+        "llm",
         "agent"
       ],
       "score": "📄",
@@ -636,9 +652,9 @@
       "url": "http://arxiv.org/abs/2612.41397v1",
       "published_at": "2026-12-24T18:37:23Z",
       "tags": [
+        "paper",
         "tool",
         "llm",
-        "paper",
         "agent"
       ],
       "score": "📄",
@@ -655,8 +671,8 @@
       "url": "http://arxiv.org/abs/2612.41392v1",
       "published_at": "2026-12-24T18:33:29Z",
       "tags": [
-        "llm",
-        "paper"
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41392v1",
@@ -672,8 +688,8 @@
       "url": "http://arxiv.org/abs/2612.41391v1",
       "published_at": "2026-12-24T18:33:08Z",
       "tags": [
-        "tool",
-        "paper"
+        "paper",
+        "tool"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41391v1",
@@ -689,9 +705,9 @@
       "url": "http://arxiv.org/abs/2612.41368v1",
       "published_at": "2026-12-24T18:21:59Z",
       "tags": [
+        "paper",
         "tool",
         "llm",
-        "paper",
         "agent"
       ],
       "score": "📄",
@@ -708,8 +724,8 @@
       "url": "http://arxiv.org/abs/2612.41344v1",
       "published_at": "2026-12-24T18:00:43Z",
       "tags": [
-        "llm",
-        "paper"
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41344v1",
@@ -725,10 +741,10 @@
       "url": "http://arxiv.org/abs/2612.41338v1",
       "published_at": "2026-12-24T17:59:09Z",
       "tags": [
-        "vision",
-        "llm",
         "paper",
-        "tool"
+        "vision",
+        "tool",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41338v1",
@@ -744,9 +760,9 @@
       "url": "http://arxiv.org/abs/2612.41334v1",
       "published_at": "2026-12-24T17:56:57Z",
       "tags": [
+        "paper",
         "tool",
-        "llm",
-        "paper"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41334v1",
@@ -762,11 +778,11 @@
       "url": "http://arxiv.org/abs/2612.41332v1",
       "published_at": "2026-12-24T17:55:10Z",
       "tags": [
-        "vision",
+        "tool",
         "llm",
+        "vision",
         "paper",
-        "agent",
-        "tool"
+        "agent"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41332v1",
@@ -782,8 +798,8 @@
       "url": "http://arxiv.org/abs/2612.41318v1",
       "published_at": "2026-12-24T17:45:53Z",
       "tags": [
-        "ai",
-        "paper"
+        "paper",
+        "ai"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.41318v1",
@@ -799,8 +815,8 @@
       "url": "http://arxiv.org/abs/2612.41317v1",
       "published_at": "2026-12-24T17:45:44Z",
       "tags": [
-        "tool",
         "paper",
+        "tool",
         "agent"
       ],
       "score": "📄",
@@ -810,8 +826,8 @@
       "summary_zh": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation."
     },
     {
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "summary": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "summary": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
       "full_text": "",
       "source": "hacker news",
       "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
@@ -819,27 +835,11 @@
       "tags": [
         "ai"
       ],
-      "score": "42",
+      "score": "248",
       "item_id": "hn:51036649",
       "summary_type": "extractive",
-      "title_zh": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "summary_zh": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test"
-    },
-    {
-      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "summary": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "published_at": "2026-12-23T18:38:31+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "69",
-      "item_id": "hn:51027024",
-      "summary_type": "extractive",
-      "title_zh": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "summary_zh": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics"
+      "title_zh": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "summary_zh": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test"
     }
   ]
 }

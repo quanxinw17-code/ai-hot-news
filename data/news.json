@@ -1,262 +1,487 @@
 {
-  "updated_at": "2026-12-29T14:51:53.139657+00:00",
+  "updated_at": "2026-12-29T23:24:00.130203+00:00",
   "count": 50,
   "items": [
     {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "summary": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "title": "Why is everyone making the same game?",
+      "summary": "Why is everyone making the same game?",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://github.com/constantterm/gln/tree/main",
-      "published_at": "2026-12-29T13:22:29+00:00",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "published_at": "2026-12-29T22:09:08+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "85",
+      "item_id": "hn:51110905",
+      "summary_type": "extractive",
+      "title_zh": "Why is everyone making the same game?",
+      "summary_zh": "Why is everyone making the same game?"
+    },
+    {
+      "title": "String operations are evil, pick a better data structure instead",
+      "summary": "String operations are evil, pick a better data structure instead",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://boppreh.com/strings",
+      "published_at": "2026-12-29T21:29:12+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "32",
+      "item_id": "hn:51110347",
+      "summary_type": "extractive",
+      "title_zh": "String operations are evil, pick a better data structure instead",
+      "summary_zh": "String operations are evil, pick a better data structure instead"
+    },
+    {
+      "title": "Simulation of Gravitation",
+      "summary": "Simulation of Gravitation",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "published_at": "2026-12-29T21:01:40+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "14",
+      "item_id": "hn:51109911",
+      "summary_type": "extractive",
+      "title_zh": "Simulation of Gravitation",
+      "summary_zh": "Simulation of Gravitation"
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "summary": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information dense but short and not just a textbook?To put it like karpathy, a high “eurekas per second”",
+      "full_text": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information dense but short and not just a textbook?To put it like karpathy, a high “eurekas per second”",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "published_at": "2026-12-29T20:50:58+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "171",
+      "item_id": "hn:51109767",
+      "summary_type": "extractive",
+      "title_zh": "Ask HN: Best short but information dense books?",
+      "summary_zh": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information dense but short and not just a textbook?To put it like karpathy, a high “eurekas per second”"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "summary": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "published_at": "2026-12-29T20:17:47+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "113",
+      "item_id": "hn:51109304",
+      "summary_type": "extractive",
+      "title_zh": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "summary_zh": "ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    },
+    {
+      "title": "How Postgres Gets Developed",
+      "summary": "How Postgres Gets Developed",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "published_at": "2026-12-29T20:16:18+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "16",
+      "item_id": "hn:51109285",
+      "summary_type": "extractive",
+      "title_zh": "How Postgres Gets Developed",
+      "summary_zh": "How Postgres Gets Developed"
+    },
+    {
+      "title": "5.4M Solar Panels",
+      "summary": "5.4M Solar Panels",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "published_at": "2026-12-29T20:13:52+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "59",
+      "item_id": "hn:51109261",
+      "summary_type": "extractive",
+      "title_zh": "5.4M Solar Panels",
+      "summary_zh": "5.4M Solar Panels"
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "summary": "A 26-year-old glibc bug that gives you root without a password",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "published_at": "2026-12-29T20:01:30+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "507",
+      "item_id": "hn:51109070",
+      "summary_type": "extractive",
+      "title_zh": "A 26-year-old glibc bug that gives you root without a password",
+      "summary_zh": "A 26-year-old glibc bug that gives you root without a password"
+    },
+    {
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "summary": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://pentester.ca/blog/troomi",
+      "published_at": "2026-12-29T19:11:52+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "60",
+      "item_id": "hn:51108351",
+      "summary_type": "extractive",
+      "title_zh": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "summary_zh": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice"
+    },
+    {
+      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+      "summary": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "published_at": "2026-12-29T18:48:53+00:00",
       "tags": [
         "ai"
       ],
       "score": "58",
-      "item_id": "hn:51103319",
+      "item_id": "hn:51108037",
       "summary_type": "extractive",
-      "title_zh": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "summary_zh": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc."
+      "title_zh": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+      "summary_zh": "Discovery of auroral radio emission from the exoplanet β Pictoris b"
     },
     {
-      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-      "summary": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "summary": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
       "full_text": "",
+      "source": "hacker news",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "published_at": "2026-12-29T17:38:47+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "123",
+      "item_id": "hn:51107070",
+      "summary_type": "extractive",
+      "title_zh": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "summary_zh": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0"
+    },
+    {
+      "title": "TexFont: A font that typesets LaTeX",
+      "summary": "TexFont: A font that typesets LaTeX",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://theblazehen.github.io/texfont/",
+      "published_at": "2026-12-29T17:13:12+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "28",
+      "item_id": "hn:51106701",
+      "summary_type": "extractive",
+      "title_zh": "TexFont: A font that typesets LaTeX",
+      "summary_zh": "TexFont: A font that typesets LaTeX"
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "summary": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "published_at": "2026-12-29T17:06:32+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "100",
+      "item_id": "hn:51106581",
+      "summary_type": "extractive",
+      "title_zh": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "summary_zh": "Japan engineer behind QR code drew inspiration from Go board games with father"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "summary": "Europe's Electricity, Live",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://380kv.eu/",
+      "published_at": "2026-12-29T16:56:17+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "519",
+      "item_id": "hn:51106419",
+      "summary_type": "extractive",
+      "title_zh": "Europe's Electricity, Live",
+      "summary_zh": "Europe's Electricity, Live"
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "summary": "Small, quirky, needy: building language models from scratch [video]",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "published_at": "2026-12-29T16:30:26+00:00",
+      "tags": [
+        "llm",
+        "vision"
+      ],
+      "score": "224",
+      "item_id": "hn:51106023",
+      "summary_type": "extractive",
+      "title_zh": "Small, quirky, needy: building language models from scratch [video]",
+      "summary_zh": "Small, quirky, needy: building language models from scratch [video]"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "summary": "The next wave of software innovation will come from removing layers",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "published_at": "2026-12-29T15:33:56+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "37",
+      "item_id": "hn:51105149",
+      "summary_type": "extractive",
+      "title_zh": "The next wave of software innovation will come from removing layers",
+      "summary_zh": "The next wave of software innovation will come from removing layers"
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6.",
+      "full_text": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work.It&#x27;s still rough around the edges, so don&#x27;t use it in production, but it&#x27;s good for a game of Solitaire.",
+      "source": "hacker news",
+      "url": "https://john-leitch.github.io/win31.html",
+      "published_at": "2026-12-29T15:16:26+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "27",
+      "item_id": "hn:51104864",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "summary_zh": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6."
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "summary": "1700 rave tapes uploaded to the Internet Archive",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "published_at": "2026-12-29T14:34:50+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "297",
+      "item_id": "hn:51104263",
+      "summary_type": "extractive",
+      "title_zh": "1700 rave tapes uploaded to the Internet Archive",
+      "summary_zh": "1700 rave tapes uploaded to the Internet Archive"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "summary": "https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...",
+      "full_text": "https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...",
+      "source": "hacker news",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "published_at": "2026-12-29T14:16:35+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "🔥 1.4k",
+      "item_id": "hn:51104011",
+      "summary_type": "extractive",
+      "title_zh": "Unauthorized exfiltration from a testing environment",
+      "summary_zh": "https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke..."
+    },
+    {
+      "title": "Building a Statically Typed Shell",
+      "summary": "Building a Statically Typed Shell",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "published_at": "2026-12-29T13:15:33+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "16",
+      "item_id": "hn:51103200",
+      "summary_type": "extractive",
+      "title_zh": "Building a Statically Typed Shell",
+      "summary_zh": "Building a Statically Typed Shell"
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "summary": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...",
+      "full_text": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...",
       "source": "hacker news",
       "url": "https://github.com/constantterm/gln",
       "published_at": "2026-12-29T11:58:22+00:00",
       "tags": [
         "ai"
       ],
-      "score": "75",
+      "score": "277",
       "item_id": "hn:51102377",
       "summary_type": "extractive",
-      "title_zh": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-      "summary_zh": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis"
+      "title_zh": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "summary_zh": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u..."
     },
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "title": "Terry A. Davis",
+      "summary": "Terry A. Davis",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "published_at": "2026-12-29T11:37:46+00:00",
+      "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+      "published_at": "2026-12-29T11:56:16+00:00",
       "tags": [
         "ai"
       ],
-      "score": "344",
-      "item_id": "hn:51102198",
+      "score": "108",
+      "item_id": "hn:51102346",
       "summary_type": "extractive",
-      "title_zh": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary_zh": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+      "title_zh": "Terry A. Davis",
+      "summary_zh": "Terry A. Davis"
     },
     {
-      "title": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science",
-      "summary": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science",
+      "title": "EWM – Emacs Wayland Manager",
+      "summary": "EWM – Emacs Wayland Manager",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
-      "published_at": "2026-12-29T11:25:41+00:00",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "published_at": "2026-12-29T05:16:12+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "83",
+      "item_id": "hn:51099258",
+      "summary_type": "extractive",
+      "title_zh": "EWM – Emacs Wayland Manager",
+      "summary_zh": "EWM – Emacs Wayland Manager"
+    },
+    {
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "summary": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://melb.now/",
+      "published_at": "2026-12-29T05:12:17+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "47",
+      "item_id": "hn:51099219",
+      "summary_type": "extractive",
+      "title_zh": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "summary_zh": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live"
+    },
+    {
+      "title": "Scientists turned fish cells into lasers",
+      "summary": "Scientists turned fish cells into lasers",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "published_at": "2026-12-29T04:10:38+00:00",
       "tags": [
         "ai"
       ],
       "score": "8",
-      "item_id": "hn:51102087",
+      "item_id": "hn:51098743",
       "summary_type": "extractive",
-      "title_zh": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science",
-      "summary_zh": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science"
+      "title_zh": "Scientists turned fish cells into lasers",
+      "summary_zh": "Scientists turned fish cells into lasers"
     },
     {
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "summary": "Those times the US military tried to shoot down the planet Venus",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "summary": "A £6 radar motion sensor that detects people through a closed door",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "published_at": "2026-12-29T10:54:19+00:00",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "published_at": "2026-12-29T03:36:59+00:00",
       "tags": [
         "ai"
       ],
-      "score": "149",
-      "item_id": "hn:51101836",
+      "score": "34",
+      "item_id": "hn:51098506",
       "summary_type": "extractive",
-      "title_zh": "Those times the US military tried to shoot down the planet Venus",
-      "summary_zh": "Those times the US military tried to shoot down the planet Venus"
+      "title_zh": "A £6 radar motion sensor that detects people through a closed door",
+      "summary_zh": "A £6 radar motion sensor that detects people through a closed door"
     },
     {
-      "title": "rm -rf /usr (2011)",
-      "summary": "rm -rf /usr (2011)",
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "summary": "A rare look inside the shuttered San Francisco Centre mall",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "published_at": "2026-12-29T05:28:12+00:00",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "published_at": "2026-12-29T03:28:32+00:00",
       "tags": [
         "ai"
       ],
-      "score": "133",
-      "item_id": "hn:51099356",
+      "score": "86",
+      "item_id": "hn:51098444",
       "summary_type": "extractive",
-      "title_zh": "rm -rf /usr (2011)",
-      "summary_zh": "rm -rf /usr (2011)"
+      "title_zh": "A rare look inside the shuttered San Francisco Centre mall",
+      "summary_zh": "A rare look inside the shuttered San Francisco Centre mall"
     },
     {
-      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-      "summary": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "summary": "Using Merkle trees as a final line of defense and a challenge",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://github.com/JacksonDam/32Silicon",
-      "published_at": "2026-12-29T05:21:30+00:00",
+      "url": "https://blog.magnolia-ca.eu/signer/",
+      "published_at": "2026-12-29T03:01:36+00:00",
       "tags": [
         "ai"
       ],
-      "score": "55",
-      "item_id": "hn:51099304",
+      "score": "37",
+      "item_id": "hn:51098273",
       "summary_type": "extractive",
-      "title_zh": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
-      "summary_zh": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta"
+      "title_zh": "Using Merkle trees as a final line of defense and a challenge",
+      "summary_zh": "Using Merkle trees as a final line of defense and a challenge"
     },
     {
-      "title": "Gratitude in the Time of Private Equity",
-      "summary": "Gratitude in the Time of Private Equity",
+      "title": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+      "summary": "REMspace founder Michael Raduga's experiments with lucid dreaming",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-      "published_at": "2026-12-29T03:48:08+00:00",
+      "url": "https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/",
+      "published_at": "2026-12-28T22:40:34+00:00",
       "tags": [
         "ai"
       ],
-      "score": "134",
-      "item_id": "hn:51098599",
+      "score": "15",
+      "item_id": "hn:51095675",
       "summary_type": "extractive",
-      "title_zh": "Gratitude in the Time of Private Equity",
-      "summary_zh": "Gratitude in the Time of Private Equity"
+      "title_zh": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+      "summary_zh": "REMspace founder Michael Raduga's experiments with lucid dreaming"
     },
     {
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "title": "NTP Pool: Overserved and underserved countries",
+      "summary": "NTP Pool: Overserved and underserved countries",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://facebookresearch.github.io/DeFormer/",
-      "published_at": "2026-12-29T02:34:20+00:00",
+      "url": "https://news.ntppool.org/2026/12/country-capacity/",
+      "published_at": "2026-12-28T21:47:36+00:00",
       "tags": [
         "ai"
       ],
-      "score": "71",
-      "item_id": "hn:51098063",
+      "score": "30",
+      "item_id": "hn:51094921",
       "summary_type": "extractive",
-      "title_zh": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary_zh": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
-    },
-    {
-      "title": "OpenRouter for Uncensored Models",
-      "summary": "OpenRouter for Uncensored Models",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://openuncensored.com",
-      "published_at": "2026-12-29T01:30:04+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "523",
-      "item_id": "hn:51097527",
-      "summary_type": "extractive",
-      "title_zh": "OpenRouter for Uncensored Models",
-      "summary_zh": "OpenRouter for Uncensored Models"
-    },
-    {
-      "title": "Humane",
-      "summary": "Humane",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.yanirnulman.com/humane",
-      "published_at": "2026-12-29T01:13:50+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "290",
-      "item_id": "hn:51097400",
-      "summary_type": "extractive",
-      "title_zh": "Humane",
-      "summary_zh": "Humane"
-    },
-    {
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "summary": "The recovery of the Morris Worm's original source code, after 38 years",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "published_at": "2026-12-28T22:13:22+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "300",
-      "item_id": "hn:51095312",
-      "summary_type": "extractive",
-      "title_zh": "The recovery of the Morris Worm's original source code, after 38 years",
-      "summary_zh": "The recovery of the Morris Worm's original source code, after 38 years"
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "Linux man-pages are no longer maintained due to lack of funding",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "published_at": "2026-12-28T20:16:25+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "927",
-      "item_id": "hn:51093501",
-      "summary_type": "extractive",
-      "title_zh": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary_zh": "Linux man-pages are no longer maintained due to lack of funding"
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "summary": "The Mind of a DeepSeek Engineer",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "published_at": "2026-12-28T19:51:59+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "776",
-      "item_id": "hn:51093131",
-      "summary_type": "extractive",
-      "title_zh": "The Mind of a DeepSeek Engineer",
-      "summary_zh": "The Mind of a DeepSeek Engineer"
-    },
-    {
-      "title": "What will enter the public domain in 2027?",
-      "summary": "What will enter the public domain in 2027?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "published_at": "2026-12-28T19:39:32+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "539",
-      "item_id": "hn:51092981",
-      "summary_type": "extractive",
-      "title_zh": "What will enter the public domain in 2027?",
-      "summary_zh": "What will enter the public domain in 2027?"
-    },
-    {
-      "title": "Mosquito biting preferences at a large music festival",
-      "summary": "Mosquito biting preferences at a large music festival",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "published_at": "2026-12-28T19:36:56+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "228",
-      "item_id": "hn:51092939",
-      "summary_type": "extractive",
-      "title_zh": "Mosquito biting preferences at a large music festival",
-      "summary_zh": "Mosquito biting preferences at a large music festival"
+      "title_zh": "NTP Pool: Overserved and underserved countries",
+      "summary_zh": "NTP Pool: Overserved and underserved countries"
     },
     {
       "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
@@ -268,8 +493,8 @@
       "tags": [
         "paper",
         "llm",
-        "vision",
-        "agent"
+        "agent",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45391v1",
@@ -286,8 +511,8 @@
       "published_at": "2026-12-28T18:59:05Z",
       "tags": [
         "paper",
-        "tool",
-        "llm"
+        "llm",
+        "tool"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45385v1",
@@ -304,8 +529,8 @@
       "published_at": "2026-12-28T18:56:11Z",
       "tags": [
         "paper",
-        "tool",
-        "llm"
+        "llm",
+        "tool"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45373v1",
@@ -322,8 +547,8 @@
       "published_at": "2026-12-28T18:49:10Z",
       "tags": [
         "paper",
-        "tool",
-        "llm"
+        "llm",
+        "tool"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45357v1",
@@ -375,9 +600,9 @@
       "published_at": "2026-12-28T18:35:53Z",
       "tags": [
         "paper",
-        "vision",
+        "llm",
         "tool",
-        "llm"
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45335v1",
@@ -450,8 +675,8 @@
       "tags": [
         "paper",
         "llm",
-        "vision",
-        "agent"
+        "agent",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45269v1",
@@ -484,10 +709,10 @@
       "url": "http://arxiv.org/abs/2612.45266v1",
       "published_at": "2026-12-28T17:59:54Z",
       "tags": [
-        "llm",
+        "agent",
         "paper",
         "tool",
-        "agent"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45266v1",
@@ -504,8 +729,8 @@
       "published_at": "2026-12-28T17:57:00Z",
       "tags": [
         "paper",
-        "vision",
-        "agent"
+        "agent",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45258v1",
@@ -538,11 +763,11 @@
       "url": "http://arxiv.org/abs/2612.45239v1",
       "published_at": "2026-12-28T17:47:35Z",
       "tags": [
-        "tool",
         "llm",
+        "agent",
+        "tool",
         "paper",
-        "vision",
-        "agent"
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45239v1",
@@ -559,8 +784,8 @@
       "published_at": "2026-12-28T17:47:34Z",
       "tags": [
         "paper",
-        "vision",
-        "llm"
+        "llm",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45238v1",
@@ -577,8 +802,8 @@
       "published_at": "2026-12-28T17:46:59Z",
       "tags": [
         "paper",
-        "tool",
-        "llm"
+        "llm",
+        "tool"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45237v1",
@@ -595,8 +820,8 @@
       "published_at": "2026-12-28T17:41:40Z",
       "tags": [
         "paper",
-        "vision",
-        "tool"
+        "tool",
+        "vision"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.45225v1",
@@ -620,230 +845,6 @@
       "summary_type": "extractive",
       "title_zh": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
       "summary_zh": "Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear. Through 10 months of embedded observation and co-design with eight stem cell researchers, we identified challenges in experimental work and stakeholder expectations for agentic support. These findings informed SteMy, an agent ecosystem distributing support across five roles spanning planning, executi"
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "summary": "Major breach of Ansible's official registry",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "published_at": "2026-12-28T17:00:54+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "629",
-      "item_id": "hn:51090466",
-      "summary_type": "extractive",
-      "title_zh": "Major breach of Ansible's official registry",
-      "summary_zh": "Major breach of Ansible's official registry"
-    },
-    {
-      "title": "Claymation with Three.js",
-      "summary": "Claymation with Three.js",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/fournarin/claymation",
-      "published_at": "2026-12-28T16:52:49+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "920",
-      "item_id": "hn:51090336",
-      "summary_type": "extractive",
-      "title_zh": "Claymation with Three.js",
-      "summary_zh": "Claymation with Three.js"
-    },
-    {
-      "title": "QBasically",
-      "summary": "QBasically",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.qbasically.com/",
-      "published_at": "2026-12-28T15:40:59+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "285",
-      "item_id": "hn:51089265",
-      "summary_type": "extractive",
-      "title_zh": "QBasically",
-      "summary_zh": "QBasically"
-    },
-    {
-      "title": "ESPC386: An ESP32-Powered PC Emulator",
-      "summary": "ESPC386: An ESP32-Powered PC Emulator",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
-      "published_at": "2026-12-28T13:47:54+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "54",
-      "item_id": "hn:51087520",
-      "summary_type": "extractive",
-      "title_zh": "ESPC386: An ESP32-Powered PC Emulator",
-      "summary_zh": "ESPC386: An ESP32-Powered PC Emulator"
-    },
-    {
-      "title": "Sinclair's Mysterious Japanese Laptop",
-      "summary": "Sinclair's Mysterious Japanese Laptop",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
-      "published_at": "2026-12-28T12:41:24+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "48",
-      "item_id": "hn:51086682",
-      "summary_type": "extractive",
-      "title_zh": "Sinclair's Mysterious Japanese Laptop",
-      "summary_zh": "Sinclair's Mysterious Japanese Laptop"
-    },
-    {
-      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-      "summary": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://iamtechartist.com/medical-imaging/",
-      "published_at": "2026-12-28T10:18:12+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "68",
-      "item_id": "hn:51085018",
-      "summary_type": "extractive",
-      "title_zh": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-      "summary_zh": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work"
-    },
-    {
-      "title": "Milk and Cookies: An Abstract Algebra",
-      "summary": "Milk and Cookies: An Abstract Algebra",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://xorvoid.com/milk_and_cookies.html",
-      "published_at": "2026-12-28T09:13:51+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "58",
-      "item_id": "hn:51084377",
-      "summary_type": "extractive",
-      "title_zh": "Milk and Cookies: An Abstract Algebra",
-      "summary_zh": "Milk and Cookies: An Abstract Algebra"
-    },
-    {
-      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-      "summary": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/kklemon/gpucc",
-      "published_at": "2026-12-27T22:56:12+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "91",
-      "item_id": "hn:51079151",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-      "summary_zh": "Show HN: gpucc – An experimental fully GPU-based C compiler"
-    },
-    {
-      "title": "DOS64SMP – x86-64 DOS Extender",
-      "summary": "DOS64SMP – x86-64 DOS Extender",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/TheWhiteAmbit/dos64smp",
-      "published_at": "2026-12-27T21:19:58+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "81",
-      "item_id": "hn:51078317",
-      "summary_type": "extractive",
-      "title_zh": "DOS64SMP – x86-64 DOS Extender",
-      "summary_zh": "DOS64SMP – x86-64 DOS Extender"
-    },
-    {
-      "title": "NetBSD: The operating system that refuses to retire",
-      "summary": "NetBSD: The operating system that refuses to retire",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://yespress.io/netbsd",
-      "published_at": "2026-12-27T08:02:30+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "134",
-      "item_id": "hn:51071582",
-      "summary_type": "extractive",
-      "title_zh": "NetBSD: The operating system that refuses to retire",
-      "summary_zh": "NetBSD: The operating system that refuses to retire"
-    },
-    {
-      "title": "Lockfree Programming: A Mental Model",
-      "summary": "Lockfree Programming: A Mental Model",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "published_at": "2026-12-27T02:22:32+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "188",
-      "item_id": "hn:51069475",
-      "summary_type": "extractive",
-      "title_zh": "Lockfree Programming: A Mental Model",
-      "summary_zh": "Lockfree Programming: A Mental Model"
-    },
-    {
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "summary": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-      "published_at": "2026-12-26T17:03:18+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "71",
-      "item_id": "hn:51063549",
-      "summary_type": "extractive",
-      "title_zh": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "summary_zh": "Taming Reward Seeking in Inkling 2 Small and Mini"
-    },
-    {
-      "title": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
-      "summary": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of",
-      "published_at": "2026-12-26T16:52:27+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "5",
-      "item_id": "hn:51063393",
-      "summary_type": "extractive",
-      "title_zh": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
-      "summary_zh": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals"
-    },
-    {
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "summary": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "published_at": "2026-12-25T06:22:06+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "54",
-      "item_id": "hn:51046697",
-      "summary_type": "extractive",
-      "title_zh": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "summary_zh": "ReBIOS: Get legacy BIOS back on UEFI-only systems"
     }
   ]
 }

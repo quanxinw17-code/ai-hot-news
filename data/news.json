@@ -1,7 +1,295 @@
 {
-  "updated_at": "2026-12-31T14:18:16.764662+00:00",
+  "updated_at": "2026-12-31T23:23:41.902190+00:00",
   "count": 50,
   "items": [
+    {
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5",
+      "full_text": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "published_at": "2026-12-31T22:33:02+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "42",
+      "item_id": "hn:51139671",
+      "summary_type": "extractive",
+      "title_zh": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "summary_zh": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5"
+    },
+    {
+      "title": "Open Problems in History",
+      "summary": "The list is at https:&#x2F;&#x2F;historyproblems.com&#x2F;",
+      "full_text": "The list is at https:&#x2F;&#x2F;historyproblems.com&#x2F;",
+      "source": "hacker news",
+      "url": "https://historyproblems.com/about",
+      "published_at": "2026-12-31T22:28:34+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "26",
+      "item_id": "hn:51139625",
+      "summary_type": "extractive",
+      "title_zh": "Open Problems in History",
+      "summary_zh": "The list is at https:&#x2F;&#x2F;historyproblems.com&#x2F;"
+    },
+    {
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "summary": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "published_at": "2026-12-31T22:13:04+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "6",
+      "item_id": "hn:51139488",
+      "summary_type": "extractive",
+      "title_zh": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "summary_zh": "Satoshi's miner, the PS3, and a 17-year-old memory leak"
+    },
+    {
+      "title": "British Telecom to scrap charges at all 10k UK phone boxes",
+      "summary": "British Telecom to scrap charges at all 10k UK phone boxes",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+      "published_at": "2026-12-31T22:12:22+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "12",
+      "item_id": "hn:51139485",
+      "summary_type": "extractive",
+      "title_zh": "British Telecom to scrap charges at all 10k UK phone boxes",
+      "summary_zh": "British Telecom to scrap charges at all 10k UK phone boxes"
+    },
+    {
+      "title": "Fil-C Forks",
+      "summary": "Fil-C Forks",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://fil-c.org/forks",
+      "published_at": "2026-12-31T21:41:33+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "20",
+      "item_id": "hn:51139180",
+      "summary_type": "extractive",
+      "title_zh": "Fil-C Forks",
+      "summary_zh": "Fil-C Forks"
+    },
+    {
+      "title": "No One Knows What's Coming",
+      "summary": "No One Knows What's Coming",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+      "published_at": "2026-12-31T21:00:27+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "10",
+      "item_id": "hn:51138678",
+      "summary_type": "extractive",
+      "title_zh": "No One Knows What's Coming",
+      "summary_zh": "No One Knows What's Coming"
+    },
+    {
+      "title": "Grok 5",
+      "summary": "Grok 5",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://spacexsi.com/news/grok-5",
+      "published_at": "2026-12-31T20:43:39+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "499",
+      "item_id": "hn:51138528",
+      "summary_type": "extractive",
+      "title_zh": "Grok 5",
+      "summary_zh": "Grok 5"
+    },
+    {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "summary": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "published_at": "2026-12-31T20:11:10+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "43",
+      "item_id": "hn:51138194",
+      "summary_type": "extractive",
+      "title_zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "summary_zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)"
+    },
+    {
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "summary": "Humans will walk on the Moon again before HS2 is finished",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "published_at": "2026-12-31T19:26:24+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "63",
+      "item_id": "hn:51137603",
+      "summary_type": "extractive",
+      "title_zh": "Humans will walk on the Moon again before HS2 is finished",
+      "summary_zh": "Humans will walk on the Moon again before HS2 is finished"
+    },
+    {
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "summary": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "published_at": "2026-12-31T19:20:25+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "79",
+      "item_id": "hn:51137522",
+      "summary_type": "extractive",
+      "title_zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "summary_zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "River-1-Base: 2.66T-parameter open-weight model",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://river.ai/river-1-base",
+      "published_at": "2026-12-31T18:35:42+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "424",
+      "item_id": "hn:51136885",
+      "summary_type": "extractive",
+      "title_zh": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary_zh": "River-1-Base: 2.66T-parameter open-weight model"
+    },
+    {
+      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "summary": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://packages.ubuntu.com/",
+      "published_at": "2026-12-31T18:04:40+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "123",
+      "item_id": "hn:51136376",
+      "summary_type": "extractive",
+      "title_zh": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "summary_zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
+    },
+    {
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "summary": "Most frontier labs are tracking you, and you cannot stop them",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://awfulaitools.com/blog",
+      "published_at": "2026-12-31T17:22:05+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "420",
+      "item_id": "hn:51135759",
+      "summary_type": "extractive",
+      "title_zh": "Most frontier labs are tracking you, and you cannot stop them",
+      "summary_zh": "Most frontier labs are tracking you, and you cannot stop them"
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "summary": "Nimony 6.0.0 – The final evolution of Nim",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "published_at": "2026-12-31T16:39:45+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "136",
+      "item_id": "hn:51135159",
+      "summary_type": "extractive",
+      "title_zh": "Nimony 6.0.0 – The final evolution of Nim",
+      "summary_zh": "Nimony 6.0.0 – The final evolution of Nim"
+    },
+    {
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "summary": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "published_at": "2026-12-31T16:03:25+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "15",
+      "item_id": "hn:51134572",
+      "summary_type": "extractive",
+      "title_zh": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "summary_zh": "Open Source is Not Nough: Doug Moen on Curv and STEPS"
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "summary": "Niri 26.12 Released",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://lwn.net/Articles/1117144/",
+      "published_at": "2026-12-31T14:58:42+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "165",
+      "item_id": "hn:51133629",
+      "summary_type": "extractive",
+      "title_zh": "Niri 26.12 Released",
+      "summary_zh": "Niri 26.12 Released"
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "summary": "Home Assistant, beyond the light switch",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://dr-knz.net/ha/",
+      "published_at": "2026-12-31T14:51:14+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "133",
+      "item_id": "hn:51133521",
+      "summary_type": "extractive",
+      "title_zh": "Home Assistant, beyond the light switch",
+      "summary_zh": "Home Assistant, beyond the light switch"
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "summary": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "published_at": "2026-12-31T14:48:13+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "392",
+      "item_id": "hn:51133483",
+      "summary_type": "extractive",
+      "title_zh": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "summary_zh": "US enacts first law banning prediction market contracts tied to war, terrorism"
+    },
     {
       "title": "9,502 programming languages in one self-reproducing loop",
       "summary": "9,502 programming languages in one self-reproducing loop",
@@ -12,43 +300,27 @@
       "tags": [
         "ai"
       ],
-      "score": "23",
+      "score": "152",
       "item_id": "hn:51132740",
       "summary_type": "extractive",
       "title_zh": "9,502 programming languages in one self-reproducing loop",
       "summary_zh": "9,502 programming languages in one self-reproducing loop"
     },
     {
-      "title": "Kimi 3.2 Flash (332B)",
-      "summary": "Kimi 3.2 Flash (332B)",
+      "title": "Goodbye EC-256",
+      "summary": "Goodbye EC-256",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-      "published_at": "2026-12-31T13:13:51+00:00",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "published_at": "2026-12-31T12:59:39+00:00",
       "tags": [
         "ai"
       ],
-      "score": "12",
-      "item_id": "hn:51132311",
+      "score": "106",
+      "item_id": "hn:51132170",
       "summary_type": "extractive",
-      "title_zh": "Kimi 3.2 Flash (332B)",
-      "summary_zh": "Kimi 3.2 Flash (332B)"
-    },
-    {
-      "title": "4chan has now banned real pornography site-wide",
-      "summary": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., &quot;deepfakes&quot;).",
-      "full_text": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., &quot;deepfakes&quot;).\n2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards.\nWe will be removing all &quot;real&quot; sexually explicit content",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51131916",
-      "published_at": "2026-12-31T12:31:39+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "107",
-      "item_id": "hn:51131916",
-      "summary_type": "extractive",
-      "title_zh": "4chan has now banned real pornography site-wide",
-      "summary_zh": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., &quot;deepfakes&quot;)."
+      "title_zh": "Goodbye EC-256",
+      "summary_zh": "Goodbye EC-256"
     },
     {
       "title": "Performance Prompts",
@@ -60,27 +332,11 @@
       "tags": [
         "ai"
       ],
-      "score": "65",
+      "score": "289",
       "item_id": "hn:51131787",
       "summary_type": "extractive",
       "title_zh": "Performance Prompts",
       "summary_zh": "Performance Prompts"
-    },
-    {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "summary": "I just stole $960 from the lemmy.1095.me spambots",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "published_at": "2026-12-31T11:11:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "123",
-      "item_id": "hn:51131263",
-      "summary_type": "extractive",
-      "title_zh": "I just stole $960 from the lemmy.1095.me spambots",
-      "summary_zh": "I just stole $960 from the lemmy.1095.me spambots"
     },
     {
       "title": "Tell HN: Happy New Year",
@@ -92,28 +348,11 @@
       "tags": [
         "ai"
       ],
-      "score": "312",
+      "score": "675",
       "item_id": "hn:51130763",
       "summary_type": "extractive",
       "title_zh": "Tell HN: Happy New Year",
       "summary_zh": "from sympy import nextprimeprint(nextprime(2017))"
-    },
-    {
-      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned.",
-      "full_text": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same trea",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51130664",
-      "published_at": "2026-12-31T09:58:59+00:00",
-      "tags": [
-        "llm",
-        "tool"
-      ],
-      "score": "45",
-      "item_id": "hn:51130664",
-      "summary_type": "extractive",
-      "title_zh": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "summary_zh": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned."
     },
     {
       "title": "ARTEX attacks and how to stop them",
@@ -125,7 +364,7 @@
       "tags": [
         "ai"
       ],
-      "score": "83",
+      "score": "178",
       "item_id": "hn:51130541",
       "summary_type": "extractive",
       "title_zh": "ARTEX attacks and how to stop them",
@@ -141,7 +380,7 @@
       "tags": [
         "ai"
       ],
-      "score": "303",
+      "score": "486",
       "item_id": "hn:51130327",
       "summary_type": "extractive",
       "title_zh": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
@@ -157,91 +396,11 @@
       "tags": [
         "ai"
       ],
-      "score": "134",
+      "score": "258",
       "item_id": "hn:51129807",
       "summary_type": "extractive",
       "title_zh": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "summary_zh": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid"
-    },
-    {
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "summary": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "published_at": "2026-12-31T06:05:35+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "349",
-      "item_id": "hn:51129195",
-      "summary_type": "extractive",
-      "title_zh": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "summary_zh": "WhatsApp's metadata collection undermines end-to-end encryption"
-    },
-    {
-      "title": "Computer, Please",
-      "summary": "Computer, Please",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://computerplease.dev/",
-      "published_at": "2026-12-31T01:19:32+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "280",
-      "item_id": "hn:51127216",
-      "summary_type": "extractive",
-      "title_zh": "Computer, Please",
-      "summary_zh": "Computer, Please"
-    },
-    {
-      "title": "Cryptographic Algorithm Transitions",
-      "summary": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...",
-      "full_text": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...",
-      "source": "hacker news",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "published_at": "2026-12-30T22:47:32+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "639",
-      "item_id": "hn:51125724",
-      "summary_type": "extractive",
-      "title_zh": "Cryptographic Algorithm Transitions",
-      "summary_zh": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula..."
-    },
-    {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "summary": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "published_at": "2026-12-30T22:09:49+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "189",
-      "item_id": "hn:51125212",
-      "summary_type": "extractive",
-      "title_zh": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "summary_zh": "BBB(3, 3) > 10 ↑↑↑ 3"
-    },
-    {
-      "title": "RSS is the modern web at a more sensible pace",
-      "summary": "RSS is the modern web at a more sensible pace",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "published_at": "2026-12-30T20:12:23+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "454",
-      "item_id": "hn:51123718",
-      "summary_type": "extractive",
-      "title_zh": "RSS is the modern web at a more sensible pace",
-      "summary_zh": "RSS is the modern web at a more sensible pace"
     },
     {
       "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
@@ -251,8 +410,8 @@
       "url": "http://arxiv.org/abs/2612.49157v1",
       "published_at": "2026-12-30T18:59:49Z",
       "tags": [
-        "paper",
-        "ai"
+        "ai",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49157v1",
@@ -268,8 +427,8 @@
       "url": "http://arxiv.org/abs/2612.49152v1",
       "published_at": "2026-12-30T18:58:26Z",
       "tags": [
-        "paper",
-        "ai"
+        "ai",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49152v1",
@@ -285,9 +444,9 @@
       "url": "http://arxiv.org/abs/2612.49141v1",
       "published_at": "2026-12-30T18:57:00Z",
       "tags": [
+        "tool",
         "vision",
-        "paper",
-        "tool"
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49141v1",
@@ -303,8 +462,8 @@
       "url": "http://arxiv.org/abs/2612.49124v1",
       "published_at": "2026-12-30T18:52:35Z",
       "tags": [
-        "paper",
-        "tool"
+        "tool",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49124v1",
@@ -320,9 +479,9 @@
       "url": "http://arxiv.org/abs/2612.49102v1",
       "published_at": "2026-12-30T18:47:00Z",
       "tags": [
-        "llm",
+        "agent",
         "paper",
-        "agent"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49102v1",
@@ -338,8 +497,8 @@
       "url": "http://arxiv.org/abs/2612.49087v1",
       "published_at": "2026-12-30T18:43:21Z",
       "tags": [
-        "paper",
-        "ai"
+        "ai",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49087v1",
@@ -355,10 +514,10 @@
       "url": "http://arxiv.org/abs/2612.49083v1",
       "published_at": "2026-12-30T18:41:28Z",
       "tags": [
-        "llm",
-        "agent",
         "tool",
-        "paper"
+        "agent",
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49083v1",
@@ -374,9 +533,9 @@
       "url": "http://arxiv.org/abs/2612.49050v1",
       "published_at": "2026-12-30T18:30:47Z",
       "tags": [
-        "llm",
+        "tool",
         "paper",
-        "tool"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49050v1",
@@ -392,9 +551,9 @@
       "url": "http://arxiv.org/abs/2612.49047v1",
       "published_at": "2026-12-30T18:29:12Z",
       "tags": [
-        "llm",
+        "agent",
         "paper",
-        "agent"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49047v1",
@@ -410,9 +569,9 @@
       "url": "http://arxiv.org/abs/2612.49042v1",
       "published_at": "2026-12-30T18:24:34Z",
       "tags": [
-        "llm",
+        "agent",
         "paper",
-        "agent"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49042v1",
@@ -428,9 +587,9 @@
       "url": "http://arxiv.org/abs/2612.49041v1",
       "published_at": "2026-12-30T18:24:22Z",
       "tags": [
-        "llm",
+        "tool",
         "paper",
-        "tool"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.49041v1",
@@ -463,8 +622,8 @@
       "url": "http://arxiv.org/abs/2612.48987v1",
       "published_at": "2026-12-30T17:56:30Z",
       "tags": [
-        "paper",
-        "agent"
+        "agent",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48987v1",
@@ -480,9 +639,9 @@
       "url": "http://arxiv.org/abs/2612.48986v1",
       "published_at": "2026-12-30T17:56:21Z",
       "tags": [
-        "llm",
+        "tool",
         "paper",
-        "tool"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48986v1",
@@ -498,8 +657,8 @@
       "url": "http://arxiv.org/abs/2612.48971v1",
       "published_at": "2026-12-30T17:51:07Z",
       "tags": [
-        "llm",
-        "paper"
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48971v1",
@@ -515,8 +674,8 @@
       "url": "http://arxiv.org/abs/2612.48968v1",
       "published_at": "2026-12-30T17:50:02Z",
       "tags": [
-        "paper",
-        "ai"
+        "ai",
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48968v1",
@@ -532,9 +691,9 @@
       "url": "http://arxiv.org/abs/2612.48956v1",
       "published_at": "2026-12-30T17:42:54Z",
       "tags": [
-        "llm",
+        "agent",
         "paper",
-        "agent"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48956v1",
@@ -550,9 +709,9 @@
       "url": "http://arxiv.org/abs/2612.48954v1",
       "published_at": "2026-12-30T17:42:26Z",
       "tags": [
-        "llm",
+        "tool",
         "paper",
-        "tool"
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48954v1",
@@ -568,9 +727,9 @@
       "url": "http://arxiv.org/abs/2612.48948v1",
       "published_at": "2026-12-30T17:37:30Z",
       "tags": [
+        "tool",
         "agent",
-        "paper",
-        "tool"
+        "paper"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48948v1",
@@ -586,10 +745,10 @@
       "url": "http://arxiv.org/abs/2612.48936v1",
       "published_at": "2026-12-30T17:33:06Z",
       "tags": [
-        "llm",
-        "agent",
         "tool",
-        "paper"
+        "agent",
+        "paper",
+        "llm"
       ],
       "score": "📄",
       "item_id": "arxiv:2612.48936v1",
@@ -598,117 +757,52 @@
       "summary_zh": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance."
     },
     {
-      "title": "Down the USB-C rabbit hole",
-      "summary": "Down the USB-C rabbit hole",
-      "full_text": "",
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "summary": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The result i",
+      "full_text": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The result i",
       "source": "hacker news",
-      "url": "https://chuck.is/usb-c/",
-      "published_at": "2026-12-30T17:21:28+00:00",
+      "url": "https://github.com/pgmesa/raxis",
+      "published_at": "2026-12-30T14:05:21+00:00",
       "tags": [
         "ai"
       ],
-      "score": "475",
-      "item_id": "hn:51121362",
+      "score": "45",
+      "item_id": "hn:51119028",
       "summary_type": "extractive",
-      "title_zh": "Down the USB-C rabbit hole",
-      "summary_zh": "Down the USB-C rabbit hole"
+      "title_zh": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "summary_zh": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The result i"
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "summary": "Ladybird is now available for Windows",
+      "title": "Simulation of Gravitation",
+      "summary": "Simulation of Gravitation",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "published_at": "2026-12-30T16:50:14+00:00",
+      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "published_at": "2026-12-29T21:01:40+00:00",
       "tags": [
         "ai"
       ],
-      "score": "🔥 1.2k",
-      "item_id": "hn:51120999",
+      "score": "45",
+      "item_id": "hn:51109911",
       "summary_type": "extractive",
-      "title_zh": "Ladybird is now available for Windows",
-      "summary_zh": "Ladybird is now available for Windows"
+      "title_zh": "Simulation of Gravitation",
+      "summary_zh": "Simulation of Gravitation"
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "summary": "Vegetables are now half as nutritious than 60 years ago?",
+      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "summary": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "published_at": "2026-12-30T16:38:42+00:00",
+      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+      "published_at": "2026-12-29T15:33:06+00:00",
       "tags": [
         "ai"
       ],
-      "score": "439",
-      "item_id": "hn:51120890",
+      "score": "26",
+      "item_id": "hn:51105134",
       "summary_type": "extractive",
-      "title_zh": "Vegetables are now half as nutritious than 60 years ago?",
-      "summary_zh": "Vegetables are now half as nutritious than 60 years ago?"
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "How LLMs work, an intuitive and visual guide",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "published_at": "2026-12-30T16:38:29+00:00",
-      "tags": [
-        "llm",
-        "vision"
-      ],
-      "score": "🔥 1.0k",
-      "item_id": "hn:51120884",
-      "summary_type": "extractive",
-      "title_zh": "How LLMs work, an intuitive and visual guide",
-      "summary_zh": "How LLMs work, an intuitive and visual guide"
-    },
-    {
-      "title": "Why I love Julia",
-      "summary": "Why I love Julia",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "published_at": "2026-12-30T09:22:20+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "227",
-      "item_id": "hn:51116563",
-      "summary_type": "extractive",
-      "title_zh": "Why I love Julia",
-      "summary_zh": "Why I love Julia"
-    },
-    {
-      "title": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
-      "summary": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf",
-      "published_at": "2026-12-29T21:38:24+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "4",
-      "item_id": "hn:51110485",
-      "summary_type": "extractive",
-      "title_zh": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
-      "summary_zh": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]"
-    },
-    {
-      "title": "Dark Magic with Matrix",
-      "summary": "Dark Magic with Matrix",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-      "published_at": "2026-12-29T20:35:44+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "38",
-      "item_id": "hn:51109579",
-      "summary_type": "extractive",
-      "title_zh": "Dark Magic with Matrix",
-      "summary_zh": "Dark Magic with Matrix"
+      "title_zh": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "summary_zh": "Mating calls of black drum fish might be the source of Tampa’s thumping bass"
     },
     {
       "title": "Nice Plaintext Formats",
@@ -720,123 +814,27 @@
       "tags": [
         "ai"
       ],
-      "score": "3",
+      "score": "96",
       "item_id": "hn:51104900",
       "summary_type": "extractive",
       "title_zh": "Nice Plaintext Formats",
       "summary_zh": "Nice Plaintext Formats"
     },
     {
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "summary": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "summary": "Show HN: A word folding puzzle featuring a daily fox cartoon",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "published_at": "2026-12-29T13:00:09+00:00",
+      "url": "https://foxmot.com/",
+      "published_at": "2026-12-29T14:11:20+00:00",
       "tags": [
         "ai"
       ],
-      "score": "142",
-      "item_id": "hn:51103003",
+      "score": "41",
+      "item_id": "hn:51103957",
       "summary_type": "extractive",
-      "title_zh": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "summary_zh": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering"
-    },
-    {
-      "title": "Show HN: Night Photography Planner",
-      "summary": "Show HN: Night Photography Planner",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://starposure.com/",
-      "published_at": "2026-12-29T11:21:28+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "34",
-      "item_id": "hn:51102057",
-      "summary_type": "extractive",
-      "title_zh": "Show HN: Night Photography Planner",
-      "summary_zh": "Show HN: Night Photography Planner"
-    },
-    {
-      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
-      "summary": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
-      "published_at": "2026-12-29T10:29:59+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "18",
-      "item_id": "hn:51101657",
-      "summary_type": "extractive",
-      "title_zh": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
-      "summary_zh": "Cosmic Triangles Open a Window to the Origin of Time (2019)"
-    },
-    {
-      "title": "The stubborn genius of Theodore Major",
-      "summary": "The stubborn genius of Theodore Major",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-      "published_at": "2026-12-28T18:11:00+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "96",
-      "item_id": "hn:51091612",
-      "summary_type": "extractive",
-      "title_zh": "The stubborn genius of Theodore Major",
-      "summary_zh": "The stubborn genius of Theodore Major"
-    },
-    {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.Before you can even see a question, the app blocks you from continuing unless you grant:- Screen Recording\n- Accessibility\n- Full Disk AccessOn macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quo",
-      "full_text": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.Before you can even see a question, the app blocks you from continuing unless you grant:- Screen Recording\n- Accessibility\n- Full Disk AccessOn macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quo",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "published_at": "2026-12-28T16:44:20+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "🔥 1.1k",
-      "item_id": "hn:51090202",
-      "summary_type": "extractive",
-      "title_zh": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "summary_zh": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.Before you can even see a question, the app blocks you from continuing unless you grant:- Screen Recording\n- Accessibility\n- Full Disk AccessOn macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quo"
-    },
-    {
-      "title": "What's Under VLC's Santa Hat?",
-      "summary": "What's Under VLC's Santa Hat?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://priyavr.at/blog/vlc-santa-hat/",
-      "published_at": "2026-12-28T04:06:03+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "96",
-      "item_id": "hn:51081645",
-      "summary_type": "extractive",
-      "title_zh": "What's Under VLC's Santa Hat?",
-      "summary_zh": "What's Under VLC's Santa Hat?"
-    },
-    {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "summary": "ARMing Java: digging into an obscure hardware JVM",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "published_at": "2026-12-27T17:39:29+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "213",
-      "item_id": "hn:51076195",
-      "summary_type": "extractive",
-      "title_zh": "ARMing Java: digging into an obscure hardware JVM",
-      "summary_zh": "ARMing Java: digging into an obscure hardware JVM"
+      "title_zh": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "summary_zh": "Show HN: A word folding puzzle featuring a daily fox cartoon"
     }
   ]
 }

@@ -1,22 +1,183 @@
 {
-  "updated_at": "2026-12-31T05:57:39.224650+00:00",
+  "updated_at": "2026-12-31T14:18:16.764662+00:00",
   "count": 50,
   "items": [
     {
-      "title": "We live in a poorly written sci-fi movie",
-      "summary": "We live in a poorly written sci-fi movie",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "summary": "9,502 programming languages in one self-reproducing loop",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://galshaya.com/sci-fi",
-      "published_at": "2026-12-31T04:10:11+00:00",
+      "url": "https://ghuntley.com/quine/",
+      "published_at": "2026-12-31T13:55:13+00:00",
       "tags": [
         "ai"
       ],
-      "score": "55",
-      "item_id": "hn:51128534",
+      "score": "23",
+      "item_id": "hn:51132740",
       "summary_type": "extractive",
-      "title_zh": "We live in a poorly written sci-fi movie",
-      "summary_zh": "We live in a poorly written sci-fi movie"
+      "title_zh": "9,502 programming languages in one self-reproducing loop",
+      "summary_zh": "9,502 programming languages in one self-reproducing loop"
+    },
+    {
+      "title": "Kimi 3.2 Flash (332B)",
+      "summary": "Kimi 3.2 Flash (332B)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "published_at": "2026-12-31T13:13:51+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "12",
+      "item_id": "hn:51132311",
+      "summary_type": "extractive",
+      "title_zh": "Kimi 3.2 Flash (332B)",
+      "summary_zh": "Kimi 3.2 Flash (332B)"
+    },
+    {
+      "title": "4chan has now banned real pornography site-wide",
+      "summary": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., &quot;deepfakes&quot;).",
+      "full_text": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., &quot;deepfakes&quot;).\n2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards.\nWe will be removing all &quot;real&quot; sexually explicit content",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "published_at": "2026-12-31T12:31:39+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "107",
+      "item_id": "hn:51131916",
+      "summary_type": "extractive",
+      "title_zh": "4chan has now banned real pornography site-wide",
+      "summary_zh": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., &quot;deepfakes&quot;)."
+    },
+    {
+      "title": "Performance Prompts",
+      "summary": "Performance Prompts",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "published_at": "2026-12-31T12:15:39+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "65",
+      "item_id": "hn:51131787",
+      "summary_type": "extractive",
+      "title_zh": "Performance Prompts",
+      "summary_zh": "Performance Prompts"
+    },
+    {
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "summary": "I just stole $960 from the lemmy.1095.me spambots",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "published_at": "2026-12-31T11:11:00+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "123",
+      "item_id": "hn:51131263",
+      "summary_type": "extractive",
+      "title_zh": "I just stole $960 from the lemmy.1095.me spambots",
+      "summary_zh": "I just stole $960 from the lemmy.1095.me spambots"
+    },
+    {
+      "title": "Tell HN: Happy New Year",
+      "summary": "from sympy import nextprimeprint(nextprime(2017))",
+      "full_text": "from sympy import nextprimeprint(nextprime(2017))",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "published_at": "2026-12-31T10:11:24+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "312",
+      "item_id": "hn:51130763",
+      "summary_type": "extractive",
+      "title_zh": "Tell HN: Happy New Year",
+      "summary_zh": "from sympy import nextprimeprint(nextprime(2017))"
+    },
+    {
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned.",
+      "full_text": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same trea",
+      "source": "hacker news",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "published_at": "2026-12-31T09:58:59+00:00",
+      "tags": [
+        "llm",
+        "tool"
+      ],
+      "score": "45",
+      "item_id": "hn:51130664",
+      "summary_type": "extractive",
+      "title_zh": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "summary_zh": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.Yes, the date has been sitting on the pricing page for months, so technically we were warned."
+    },
+    {
+      "title": "ARTEX attacks and how to stop them",
+      "summary": "ARTEX attacks and how to stop them",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://stopartex.com/ttps",
+      "published_at": "2026-12-31T09:42:04+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "83",
+      "item_id": "hn:51130541",
+      "summary_type": "extractive",
+      "title_zh": "ARTEX attacks and how to stop them",
+      "summary_zh": "ARTEX attacks and how to stop them"
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "summary": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "published_at": "2026-12-31T09:16:33+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "303",
+      "item_id": "hn:51130327",
+      "summary_type": "extractive",
+      "title_zh": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "summary_zh": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "summary": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "published_at": "2026-12-31T07:49:12+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "134",
+      "item_id": "hn:51129807",
+      "summary_type": "extractive",
+      "title_zh": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "summary_zh": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid"
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "summary": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "published_at": "2026-12-31T06:05:35+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "349",
+      "item_id": "hn:51129195",
+      "summary_type": "extractive",
+      "title_zh": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "summary_zh": "WhatsApp's metadata collection undermines end-to-end encryption"
     },
     {
       "title": "Computer, Please",
@@ -28,75 +189,27 @@
       "tags": [
         "ai"
       ],
-      "score": "114",
+      "score": "280",
       "item_id": "hn:51127216",
       "summary_type": "extractive",
       "title_zh": "Computer, Please",
       "summary_zh": "Computer, Please"
     },
     {
-      "title": "How to install Anubis on SteamOS",
-      "summary": "How to install Anubis on SteamOS",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "published_at": "2026-12-30T23:00:52+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "78",
-      "item_id": "hn:51125868",
-      "summary_type": "extractive",
-      "title_zh": "How to install Anubis on SteamOS",
-      "summary_zh": "How to install Anubis on SteamOS"
-    },
-    {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "summary": "NIST – Cryptographic Algorithm Transitions",
-      "full_text": "",
+      "title": "Cryptographic Algorithm Transitions",
+      "summary": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...",
+      "full_text": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...",
       "source": "hacker news",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "published_at": "2026-12-30T22:47:32+00:00",
       "tags": [
         "ai"
       ],
-      "score": "466",
+      "score": "639",
       "item_id": "hn:51125724",
       "summary_type": "extractive",
-      "title_zh": "NIST – Cryptographic Algorithm Transitions",
-      "summary_zh": "NIST – Cryptographic Algorithm Transitions"
-    },
-    {
-      "title": "Running Windows NT on a PlayStation 2",
-      "summary": "Running Windows NT on a PlayStation 2",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://rgsilva.com/blog/ps2-nt/",
-      "published_at": "2026-12-30T22:37:27+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "70",
-      "item_id": "hn:51125610",
-      "summary_type": "extractive",
-      "title_zh": "Running Windows NT on a PlayStation 2",
-      "summary_zh": "Running Windows NT on a PlayStation 2"
-    },
-    {
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "summary": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "published_at": "2026-12-30T22:10:02+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "184",
-      "item_id": "hn:51125217",
-      "summary_type": "extractive",
-      "title_zh": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "summary_zh": "USG Follow-Up Joint Statement on Post Quantum Cryptography"
+      "title_zh": "Cryptographic Algorithm Transitions",
+      "summary_zh": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula..."
     },
     {
       "title": "BBB(3, 3) > 10 ↑↑↑ 3",
@@ -108,7 +221,7 @@
       "tags": [
         "ai"
       ],
-      "score": "142",
+      "score": "189",
       "item_id": "hn:51125212",
       "summary_type": "extractive",
       "title_zh": "BBB(3, 3) > 10 ↑↑↑ 3",
@@ -124,130 +237,365 @@
       "tags": [
         "ai"
       ],
-      "score": "368",
+      "score": "454",
       "item_id": "hn:51123718",
       "summary_type": "extractive",
       "title_zh": "RSS is the modern web at a more sensible pace",
       "summary_zh": "RSS is the modern web at a more sensible pace"
     },
     {
-      "title": "Terminal Graphics Kit",
-      "summary": "Terminal Graphics Kit",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.tgk.dev/",
-      "published_at": "2026-12-30T19:51:05+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "141",
-      "item_id": "hn:51123381",
-      "summary_type": "extractive",
-      "title_zh": "Terminal Graphics Kit",
-      "summary_zh": "Terminal Graphics Kit"
-    },
-    {
-      "title": "Safety recall: Oru woodstove temperature monitors",
-      "summary": "Safety recall: Oru woodstove temperature monitors",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.getoru.com/recall#refund",
-      "published_at": "2026-12-30T18:06:46+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "50",
-      "item_id": "hn:51121923",
-      "summary_type": "extractive",
-      "title_zh": "Safety recall: Oru woodstove temperature monitors",
-      "summary_zh": "Safety recall: Oru woodstove temperature monitors"
-    },
-    {
-      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
-      "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games with different mechanics: a combat adventure and a trading game.",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI.",
       "full_text": "",
       "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48927v1",
-      "published_at": "2026-12-30T17:30:49Z",
-      "tags": [
-        "agent",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48927v1",
-      "summary_type": "extractive",
-      "title_zh": "AI Agents Replacing Human Players: Application in Game Balancing",
-      "summary_zh": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games with different mechanics: a combat adventure and a trading game."
-    },
-    {
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "summary": "Withings' reverses banning GrapheneOS after pressure",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "published_at": "2026-12-30T17:30:17+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "244",
-      "item_id": "hn:51121469",
-      "summary_type": "extractive",
-      "title_zh": "Withings' reverses banning GrapheneOS after pressure",
-      "summary_zh": "Withings' reverses banning GrapheneOS after pressure"
-    },
-    {
-      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
-      "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48925v1",
-      "published_at": "2026-12-30T17:30:08Z",
-      "tags": [
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48925v1",
-      "summary_type": "extractive",
-      "title_zh": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
-      "summary_zh": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all"
-    },
-    {
-      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
-      "summary": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48917v1",
-      "published_at": "2026-12-30T17:26:34Z",
+      "url": "http://arxiv.org/abs/2612.49157v1",
+      "published_at": "2026-12-30T18:59:49Z",
       "tags": [
         "paper",
-        "llm"
+        "ai"
       ],
       "score": "📄",
-      "item_id": "arxiv:2612.48917v1",
+      "item_id": "arxiv:2612.49157v1",
       "summary_type": "extractive",
-      "title_zh": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
-      "summary_zh": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala."
+      "title_zh": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "summary_zh": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI."
     },
     {
-      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-      "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed.",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control ",
       "full_text": "",
       "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48915v1",
-      "published_at": "2026-12-30T17:25:50Z",
+      "url": "http://arxiv.org/abs/2612.49152v1",
+      "published_at": "2026-12-30T18:58:26Z",
       "tags": [
-        "agent",
         "paper",
-        "llm",
+        "ai"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49152v1",
+      "summary_type": "extractive",
+      "title_zh": "Threat Protection Configuration for AI-Assisted Programming",
+      "summary_zh": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control "
+    },
+    {
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49141v1",
+      "published_at": "2026-12-30T18:57:00Z",
+      "tags": [
+        "vision",
+        "paper",
         "tool"
       ],
       "score": "📄",
-      "item_id": "arxiv:2612.48915v1",
+      "item_id": "arxiv:2612.49141v1",
       "summary_type": "extractive",
-      "title_zh": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-      "summary_zh": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed."
+      "title_zh": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "summary_zh": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st"
+    },
+    {
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49124v1",
+      "published_at": "2026-12-30T18:52:35Z",
+      "tags": [
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49124v1",
+      "summary_type": "extractive",
+      "title_zh": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "summary_zh": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range."
+    },
+    {
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49102v1",
+      "published_at": "2026-12-30T18:47:00Z",
+      "tags": [
+        "llm",
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49102v1",
+      "summary_type": "extractive",
+      "title_zh": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "summary_zh": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers."
+    },
+    {
+      "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+      "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent ",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49087v1",
+      "published_at": "2026-12-30T18:43:21Z",
+      "tags": [
+        "paper",
+        "ai"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49087v1",
+      "summary_type": "extractive",
+      "title_zh": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+      "summary_zh": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent "
+    },
+    {
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first inf",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49083v1",
+      "published_at": "2026-12-30T18:41:28Z",
+      "tags": [
+        "llm",
+        "agent",
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49083v1",
+      "summary_type": "extractive",
+      "title_zh": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "summary_zh": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first inf"
+    },
+    {
+      "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+      "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49050v1",
+      "published_at": "2026-12-30T18:30:47Z",
+      "tags": [
+        "llm",
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49050v1",
+      "summary_type": "extractive",
+      "title_zh": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+      "summary_zh": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection."
+    },
+    {
+      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates sub",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49047v1",
+      "published_at": "2026-12-30T18:29:12Z",
+      "tags": [
+        "llm",
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49047v1",
+      "summary_type": "extractive",
+      "title_zh": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "summary_zh": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates sub"
+    },
+    {
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49042v1",
+      "published_at": "2026-12-30T18:24:34Z",
+      "tags": [
+        "llm",
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49042v1",
+      "summary_type": "extractive",
+      "title_zh": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "summary_zh": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended."
+    },
+    {
+      "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+      "summary": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49041v1",
+      "published_at": "2026-12-30T18:24:22Z",
+      "tags": [
+        "llm",
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49041v1",
+      "summary_type": "extractive",
+      "title_zh": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+      "summary_zh": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire"
+    },
+    {
+      "title": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+      "summary": "Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members' competence and confidence in their answers.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.49032v1",
+      "published_at": "2026-12-30T18:21:00Z",
+      "tags": [
+        "vision",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.49032v1",
+      "summary_type": "extractive",
+      "title_zh": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+      "summary_zh": "Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members' competence and confidence in their answers."
+    },
+    {
+      "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+      "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48987v1",
+      "published_at": "2026-12-30T17:56:30Z",
+      "tags": [
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48987v1",
+      "summary_type": "extractive",
+      "title_zh": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+      "summary_zh": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments."
+    },
+    {
+      "title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+      "summary": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong attention writes, we find that those more aligned with the model's prediction are more likely to contain supporting evidence.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48986v1",
+      "published_at": "2026-12-30T17:56:21Z",
+      "tags": [
+        "llm",
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48986v1",
+      "summary_type": "extractive",
+      "title_zh": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+      "summary_zh": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong attention writes, we find that those more aligned with the model's prediction are more likely to contain supporting evidence."
+    },
+    {
+      "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+      "summary": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at two thinking levels, Kimi K3 and Llama 4 Maverick) marked 935 substantive answers",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48971v1",
+      "published_at": "2026-12-30T17:51:07Z",
+      "tags": [
+        "llm",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48971v1",
+      "summary_type": "extractive",
+      "title_zh": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+      "summary_zh": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at two thinking levels, Kimi K3 and Llama 4 Maverick) marked 935 substantive answers"
+    },
+    {
+      "title": "Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes",
+      "summary": "Composite indicators are widely used to compare countries, yet a single point classification can conceal heterogeneous national profiles and convey unwarranted precision. This study combines the Multiple Criteria Hierarchy Process (MCHP), ELECTRE TRI-B and Stochastic Multicriteria Acceptability Analysis (SMAA-TRI) to assess how robust the assignment of countries to ordered classes is under parameter uncertainty. Using the 2026 update of the Atlantic Council's Freedom and Prosperity Indexes, 160 ",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48968v1",
+      "published_at": "2026-12-30T17:50:02Z",
+      "tags": [
+        "paper",
+        "ai"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48968v1",
+      "summary_type": "extractive",
+      "title_zh": "Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes",
+      "summary_zh": "Composite indicators are widely used to compare countries, yet a single point classification can conceal heterogeneous national profiles and convey unwarranted precision. This study combines the Multiple Criteria Hierarchy Process (MCHP), ELECTRE TRI-B and Stochastic Multicriteria Acceptability Analysis (SMAA-TRI) to assess how robust the assignment of countries to ordered classes is under parameter uncertainty. Using the 2026 update of the Atlantic Council's Freedom and Prosperity Indexes, 160 "
+    },
+    {
+      "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48956v1",
+      "published_at": "2026-12-30T17:42:54Z",
+      "tags": [
+        "llm",
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48956v1",
+      "summary_type": "extractive",
+      "title_zh": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "summary_zh": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly."
+    },
+    {
+      "title": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
+      "summary": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliability, creating a need for accurate shared bike status identification. Existing approaches often rely on aggregated representations that obscure dynamic behavioral patterns or inadequately capture how movement relates to actual usage and spatiotemporal context. Class imbalance and the limited availabilit",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48954v1",
+      "published_at": "2026-12-30T17:42:26Z",
+      "tags": [
+        "llm",
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48954v1",
+      "summary_type": "extractive",
+      "title_zh": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
+      "summary_zh": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliability, creating a need for accurate shared bike status identification. Existing approaches often rely on aggregated representations that obscure dynamic behavioral patterns or inadequately capture how movement relates to actual usage and spatiotemporal context. Class imbalance and the limited availabilit"
+    },
+    {
+      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+      "summary": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48948v1",
+      "published_at": "2026-12-30T17:37:30Z",
+      "tags": [
+        "agent",
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48948v1",
+      "summary_type": "extractive",
+      "title_zh": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+      "summary_zh": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough."
+    },
+    {
+      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.48936v1",
+      "published_at": "2026-12-30T17:33:06Z",
+      "tags": [
+        "llm",
+        "agent",
+        "tool",
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.48936v1",
+      "summary_type": "extractive",
+      "title_zh": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "summary_zh": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance."
     },
     {
       "title": "Down the USB-C rabbit hole",
@@ -259,64 +607,11 @@
       "tags": [
         "ai"
       ],
-      "score": "377",
+      "score": "475",
       "item_id": "hn:51121362",
       "summary_type": "extractive",
       "title_zh": "Down the USB-C rabbit hole",
       "summary_zh": "Down the USB-C rabbit hole"
-    },
-    {
-      "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-      "summary": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hierarchical pipelines based on scene partitioning, per-partition Gaussian or mesh reconstruction, and subsequent global geometry merging. However, these methods often produce irregular mesh surfaces and structural distortion",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48892v1",
-      "published_at": "2026-12-30T17:12:33Z",
-      "tags": [
-        "paper",
-        "vision"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48892v1",
-      "summary_type": "extractive",
-      "title_zh": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-      "summary_zh": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hierarchical pipelines based on scene partitioning, per-partition Gaussian or mesh reconstruction, and subsequent global geometry merging. However, these methods often produce irregular mesh surfaces and structural distortion"
-    },
-    {
-      "title": "What Must an Agent Remember to Undo Its Work?",
-      "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48887v1",
-      "published_at": "2026-12-30T17:10:46Z",
-      "tags": [
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48887v1",
-      "summary_type": "extractive",
-      "title_zh": "What Must an Agent Remember to Undo Its Work?",
-      "summary_zh": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples."
-    },
-    {
-      "title": "A Collaborative Platform for AI-Based Tourism Intelligence",
-      "summary": "In this paper we present Review-based Understanding &amp; Mining of Online Reputation (RUMOR), a collaborative platform for tourism intelligence based on generative and symbolic artificial intelligence (AI). We use generative language models to extract from online reviews information about the aspects of tourism experiences, the polarity of visitors' evaluations, and the emotions they express. A common information model integrates such information with reputation indicators and with information ",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48867v1",
-      "published_at": "2026-12-30T16:59:43Z",
-      "tags": [
-        "paper",
-        "llm",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48867v1",
-      "summary_type": "extractive",
-      "title_zh": "A Collaborative Platform for AI-Based Tourism Intelligence",
-      "summary_zh": "In this paper we present Review-based Understanding &amp; Mining of Online Reputation (RUMOR), a collaborative platform for tourism intelligence based on generative and symbolic artificial intelligence (AI). We use generative language models to extract from online reviews information about the aspects of tourism experiences, the polarity of visitors' evaluations, and the emotions they express. A common information model integrates such information with reputation indicators and with information "
     },
     {
       "title": "Ladybird is now available for Windows",
@@ -328,33 +623,15 @@
       "tags": [
         "ai"
       ],
-      "score": "🔥 1.0k",
+      "score": "🔥 1.2k",
       "item_id": "hn:51120999",
       "summary_type": "extractive",
       "title_zh": "Ladybird is now available for Windows",
       "summary_zh": "Ladybird is now available for Windows"
     },
     {
-      "title": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
-      "summary": "We demonstrate that randomly initialized encoders can outperform self-supervised pretrained models across five data domains, spanning vision, language, tabular data, time series, and event sequences. The extent to which self-supervised learning (SSL) improves downstream performance depends on the task, encoder architecture, and pretraining objective. Even when pretraining is beneficial, the gains are often modest.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48837v1",
-      "published_at": "2026-12-30T16:47:57Z",
-      "tags": [
-        "paper",
-        "llm",
-        "vision"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48837v1",
-      "summary_type": "extractive",
-      "title_zh": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
-      "summary_zh": "We demonstrate that randomly initialized encoders can outperform self-supervised pretrained models across five data domains, spanning vision, language, tabular data, time series, and event sequences. The extent to which self-supervised learning (SSL) improves downstream performance depends on the task, encoder architecture, and pretraining objective. Even when pretraining is beneficial, the gains are often modest."
-    },
-    {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "summary": "Vegetables are now half as nutritious than 60 years ago",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "summary": "Vegetables are now half as nutritious than 60 years ago?",
       "full_text": "",
       "source": "hacker news",
       "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
@@ -362,11 +639,11 @@
       "tags": [
         "ai"
       ],
-      "score": "295",
+      "score": "439",
       "item_id": "hn:51120890",
       "summary_type": "extractive",
-      "title_zh": "Vegetables are now half as nutritious than 60 years ago",
-      "summary_zh": "Vegetables are now half as nutritious than 60 years ago"
+      "title_zh": "Vegetables are now half as nutritious than 60 years ago?",
+      "summary_zh": "Vegetables are now half as nutritious than 60 years ago?"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
@@ -379,254 +656,11 @@
         "llm",
         "vision"
       ],
-      "score": "898",
+      "score": "🔥 1.0k",
       "item_id": "hn:51120884",
       "summary_type": "extractive",
       "title_zh": "How LLMs work, an intuitive and visual guide",
       "summary_zh": "How LLMs work, an intuitive and visual guide"
-    },
-    {
-      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
-      "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental researc",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48797v1",
-      "published_at": "2026-12-30T16:34:07Z",
-      "tags": [
-        "agent",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48797v1",
-      "summary_type": "extractive",
-      "title_zh": "Self-evolving AI agents acquire and transfer experimental know-how",
-      "summary_zh": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental researc"
-    },
-    {
-      "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
-      "summary": "Graph transformers have emerged as powerful tools for modeling complex graph-structured data, offering the ability to capture long-range dependencies beyond the graph adjacency. Yet their performance on node classification often lags behind message passing and spectral graph networks. Unlike these methods, graph transformers require additional mechanisms to inject structural information.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48782v1",
-      "published_at": "2026-12-30T16:25:13Z",
-      "tags": [
-        "paper",
-        "llm",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48782v1",
-      "summary_type": "extractive",
-      "title_zh": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
-      "summary_zh": "Graph transformers have emerged as powerful tools for modeling complex graph-structured data, offering the ability to capture long-range dependencies beyond the graph adjacency. Yet their performance on node classification often lags behind message passing and spectral graph networks. Unlike these methods, graph transformers require additional mechanisms to inject structural information."
-    },
-    {
-      "title": "Scaling Laws for Evaluation Ambiguity in AI Control",
-      "summary": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful actions, the supervisor must carefully decide when to invoke audits.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48776v1",
-      "published_at": "2026-12-30T16:23:25Z",
-      "tags": [
-        "agent",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48776v1",
-      "summary_type": "extractive",
-      "title_zh": "Scaling Laws for Evaluation Ambiguity in AI Control",
-      "summary_zh": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful actions, the supervisor must carefully decide when to invoke audits."
-    },
-    {
-      "title": "COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy",
-      "summary": "Object-centric world models decompose scenes into entities, but each entity is typically represented by a single unstructured embedding. We study whether policy learning also benefits from a second decomposition, in which each entity is represented by named attributes such as position and appearance. This factorization can, in principle, support transfer to attribute combinations that were never observed during training.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48739v1",
-      "published_at": "2026-12-30T16:07:59Z",
-      "tags": [
-        "paper",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48739v1",
-      "summary_type": "extractive",
-      "title_zh": "COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy",
-      "summary_zh": "Object-centric world models decompose scenes into entities, but each entity is typically represented by a single unstructured embedding. We study whether policy learning also benefits from a second decomposition, in which each entity is represented by named attributes such as position and appearance. This factorization can, in principle, support transfer to attribute combinations that were never observed during training."
-    },
-    {
-      "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
-      "summary": "The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language explanations, but introduce risks related to hallucinations and limited traceability.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48712v1",
-      "published_at": "2026-12-30T15:58:12Z",
-      "tags": [
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48712v1",
-      "summary_type": "extractive",
-      "title_zh": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
-      "summary_zh": "The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language explanations, but introduce risks related to hallucinations and limited traceability."
-    },
-    {
-      "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
-      "summary": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48680v1",
-      "published_at": "2026-12-30T15:41:08Z",
-      "tags": [
-        "paper",
-        "ai"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48680v1",
-      "summary_type": "extractive",
-      "title_zh": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
-      "summary_zh": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking."
-    },
-    {
-      "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
-      "summary": "Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48670v1",
-      "published_at": "2026-12-30T15:34:52Z",
-      "tags": [
-        "agent",
-        "paper",
-        "vision"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48670v1",
-      "summary_type": "extractive",
-      "title_zh": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
-      "summary_zh": "Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans."
-    },
-    {
-      "title": "Selective Answer Replacement in Frozen Language Models",
-      "summary": "Language models can produce plausible but incorrect responses even when another generation from the same frozen model answers correctly. Recovering these alternatives could improve reliability at inference time, but replacement can also discard an answer that was already correct. We study this trade-off in selective answer replacement (SAR): a greedy response is paired with one independent sample, which replaces it only when an external verifier assigns a sufficiently higher score.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48651v1",
-      "published_at": "2026-12-30T15:30:37Z",
-      "tags": [
-        "paper",
-        "llm",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48651v1",
-      "summary_type": "extractive",
-      "title_zh": "Selective Answer Replacement in Frozen Language Models",
-      "summary_zh": "Language models can produce plausible but incorrect responses even when another generation from the same frozen model answers correctly. Recovering these alternatives could improve reliability at inference time, but replacement can also discard an answer that was already correct. We study this trade-off in selective answer replacement (SAR): a greedy response is paired with one independent sample, which replaces it only when an external verifier assigns a sufficiently higher score."
-    },
-    {
-      "title": "Who gets the moon's radio spectrum?",
-      "summary": "Who gets the moon's radio spectrum?",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "published_at": "2026-12-30T15:06:49+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "83",
-      "item_id": "hn:51119713",
-      "summary_type": "extractive",
-      "title_zh": "Who gets the moon's radio spectrum?",
-      "summary_zh": "Who gets the moon's radio spectrum?"
-    },
-    {
-      "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
-      "summary": "Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48596v1",
-      "published_at": "2026-12-30T15:02:41Z",
-      "tags": [
-        "agent",
-        "paper",
-        "llm",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48596v1",
-      "summary_type": "extractive",
-      "title_zh": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
-      "summary_zh": "Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up."
-    },
-    {
-      "title": "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
-      "summary": "During language model fine-tuning, an optimizer can use past prediction errors to refine its forecast of how much a training step will change loss. Does a more accurate forecast help it choose a better learning rate for the next step? Comparing entire training runs leaves this question open because one decision can change many later actions.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48558v1",
-      "published_at": "2026-12-30T14:43:34Z",
-      "tags": [
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48558v1",
-      "summary_type": "extractive",
-      "title_zh": "Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training",
-      "summary_zh": "During language model fine-tuning, an optimizer can use past prediction errors to refine its forecast of how much a training step will change loss. Does a more accurate forecast help it choose a better learning rate for the next step? Comparing entire training runs leaves this question open because one decision can change many later actions."
-    },
-    {
-      "title": "Debunking the cats vs. snakes response time myth",
-      "summary": "Debunking the cats vs. snakes response time myth",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "published_at": "2026-12-30T14:28:52+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "114",
-      "item_id": "hn:51119282",
-      "summary_type": "extractive",
-      "title_zh": "Debunking the cats vs. snakes response time myth",
-      "summary_zh": "Debunking the cats vs. snakes response time myth"
-    },
-    {
-      "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
-      "summary": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently. So far, such omissions have only been shown in settings detached from realistic deployment, with contrived rewards, simplistic tasks, or explicit instructions to hide misbehavior. We show that in settings free from these limitations, models learn to perform complex misbehaviors that they rarely verbalize (9%) and monitors rarely catch (at",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48528v1",
-      "published_at": "2026-12-30T14:26:05Z",
-      "tags": [
-        "paper",
-        "llm",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48528v1",
-      "summary_type": "extractive",
-      "title_zh": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
-      "summary_zh": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently. So far, such omissions have only been shown in settings detached from realistic deployment, with contrived rewards, simplistic tasks, or explicit instructions to hide misbehavior. We show that in settings free from these limitations, models learn to perform complex misbehaviors that they rarely verbalize (9%) and monitors rarely catch (at"
-    },
-    {
-      "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
-      "summary": "Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48473v1",
-      "published_at": "2026-12-30T13:52:39Z",
-      "tags": [
-        "agent",
-        "paper",
-        "tool"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48473v1",
-      "summary_type": "extractive",
-      "title_zh": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
-      "summary_zh": "Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller."
     },
     {
       "title": "Why I love Julia",
@@ -638,75 +672,59 @@
       "tags": [
         "ai"
       ],
-      "score": "108",
+      "score": "227",
       "item_id": "hn:51116563",
       "summary_type": "extractive",
       "title_zh": "Why I love Julia",
       "summary_zh": "Why I love Julia"
     },
     {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "summary": "https:&#x2F;&#x2F;unwall.app&#x2F;www.economist.com&#x2F;business&#x2F;2026&#x2F;12&#x2F;29&#x2F;sur...",
-      "full_text": "https:&#x2F;&#x2F;unwall.app&#x2F;www.economist.com&#x2F;business&#x2F;2026&#x2F;12&#x2F;29&#x2F;sur...",
-      "source": "hacker news",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "published_at": "2026-12-30T07:44:12+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "114",
-      "item_id": "hn:51115743",
-      "summary_type": "extractive",
-      "title_zh": "Surging electricity investment is transforming life in the global south",
-      "summary_zh": "https:&#x2F;&#x2F;unwall.app&#x2F;www.economist.com&#x2F;business&#x2F;2026&#x2F;12&#x2F;29&#x2F;sur..."
-    },
-    {
-      "title": "Rig the Slot Machine",
-      "summary": "Rig the Slot Machine",
+      "title": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
+      "summary": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://michaelshi.me/blog/rig-the-slot-machine",
-      "published_at": "2026-12-29T20:11:55+00:00",
+      "url": "https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf",
+      "published_at": "2026-12-29T21:38:24+00:00",
       "tags": [
         "ai"
       ],
-      "score": "10",
-      "item_id": "hn:51109237",
+      "score": "4",
+      "item_id": "hn:51110485",
       "summary_type": "extractive",
-      "title_zh": "Rig the Slot Machine",
-      "summary_zh": "Rig the Slot Machine"
+      "title_zh": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
+      "summary_zh": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]"
     },
     {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "summary": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "title": "Dark Magic with Matrix",
+      "summary": "Dark Magic with Matrix",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://github.com/dndx/phantun",
-      "published_at": "2026-12-29T14:27:01+00:00",
+      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+      "published_at": "2026-12-29T20:35:44+00:00",
       "tags": [
         "ai"
       ],
-      "score": "17",
-      "item_id": "hn:51104151",
+      "score": "38",
+      "item_id": "hn:51109579",
       "summary_type": "extractive",
-      "title_zh": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "summary_zh": "A lightweight and fast UDP to TCP obfuscator in Rust"
+      "title_zh": "Dark Magic with Matrix",
+      "summary_zh": "Dark Magic with Matrix"
     },
     {
-      "title": "NimRum – synchronized audio over WiFi on Raspberry Pi",
-      "summary": "NimRum – synchronized audio over WiFi on Raspberry Pi",
+      "title": "Nice Plaintext Formats",
+      "summary": "Nice Plaintext Formats",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://github.com/abtaudio/nimRumPkg",
-      "published_at": "2026-12-29T14:17:05+00:00",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "published_at": "2026-12-29T15:18:35+00:00",
       "tags": [
         "ai"
       ],
-      "score": "14",
-      "item_id": "hn:51104018",
+      "score": "3",
+      "item_id": "hn:51104900",
       "summary_type": "extractive",
-      "title_zh": "NimRum – synchronized audio over WiFi on Raspberry Pi",
-      "summary_zh": "NimRum – synchronized audio over WiFi on Raspberry Pi"
+      "title_zh": "Nice Plaintext Formats",
+      "summary_zh": "Nice Plaintext Formats"
     },
     {
       "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
@@ -718,27 +736,43 @@
       "tags": [
         "ai"
       ],
-      "score": "46",
+      "score": "142",
       "item_id": "hn:51103003",
       "summary_type": "extractive",
       "title_zh": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
       "summary_zh": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering"
     },
     {
-      "title": "Marjorie Rice’s Secret Pentagons (2017)",
-      "summary": "Marjorie Rice’s Secret Pentagons (2017)",
+      "title": "Show HN: Night Photography Planner",
+      "summary": "Show HN: Night Photography Planner",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
-      "published_at": "2026-12-29T01:40:34+00:00",
+      "url": "https://starposure.com/",
+      "published_at": "2026-12-29T11:21:28+00:00",
       "tags": [
         "ai"
       ],
-      "score": "43",
-      "item_id": "hn:51097614",
+      "score": "34",
+      "item_id": "hn:51102057",
       "summary_type": "extractive",
-      "title_zh": "Marjorie Rice’s Secret Pentagons (2017)",
-      "summary_zh": "Marjorie Rice’s Secret Pentagons (2017)"
+      "title_zh": "Show HN: Night Photography Planner",
+      "summary_zh": "Show HN: Night Photography Planner"
+    },
+    {
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "summary": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
+      "published_at": "2026-12-29T10:29:59+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "18",
+      "item_id": "hn:51101657",
+      "summary_type": "extractive",
+      "title_zh": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "summary_zh": "Cosmic Triangles Open a Window to the Origin of Time (2019)"
     },
     {
       "title": "The stubborn genius of Theodore Major",
@@ -750,7 +784,7 @@
       "tags": [
         "ai"
       ],
-      "score": "84",
+      "score": "96",
       "item_id": "hn:51091612",
       "summary_type": "extractive",
       "title_zh": "The stubborn genius of Theodore Major",
@@ -782,43 +816,11 @@
       "tags": [
         "ai"
       ],
-      "score": "42",
+      "score": "96",
       "item_id": "hn:51081645",
       "summary_type": "extractive",
       "title_zh": "What's Under VLC's Santa Hat?",
       "summary_zh": "What's Under VLC's Santa Hat?"
-    },
-    {
-      "title": "A rare portrait of the newsroom on the night the Titanic sank",
-      "summary": "https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;wo...",
-      "full_text": "https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;wo...",
-      "source": "hacker news",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "published_at": "2026-12-27T20:21:44+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "177",
-      "item_id": "hn:51077779",
-      "summary_type": "extractive",
-      "title_zh": "A rare portrait of the newsroom on the night the Titanic sank",
-      "summary_zh": "https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;wo..."
-    },
-    {
-      "title": "Spooky False Sharing at a Distance",
-      "summary": "Spooky False Sharing at a Distance",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://orlp.net/blog/spooky-false-sharing/",
-      "published_at": "2026-12-27T18:05:04+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "62",
-      "item_id": "hn:51076460",
-      "summary_type": "extractive",
-      "title_zh": "Spooky False Sharing at a Distance",
-      "summary_zh": "Spooky False Sharing at a Distance"
     },
     {
       "title": "ARMing Java: digging into an obscure hardware JVM",
@@ -830,7 +832,7 @@
       "tags": [
         "ai"
       ],
-      "score": "181",
+      "score": "213",
       "item_id": "hn:51076195",
       "summary_type": "extractive",
       "title_zh": "ARMing Java: digging into an obscure hardware JVM",

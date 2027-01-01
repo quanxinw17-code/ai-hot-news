@@ -1,9 +1,89 @@
 {
-  "updated_at": "2026-12-31T23:23:41.902190+00:00",
+  "updated_at": "2027-01-01T06:26:00.184405+00:00",
   "count": 50,
   "items": [
     {
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title": "The Joy of Kintsugi",
+      "summary": "The Joy of Kintsugi",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "published_at": "2027-01-01T04:28:53+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "31",
+      "item_id": "hn:51142878",
+      "summary_type": "extractive",
+      "title_zh": "The Joy of Kintsugi",
+      "summary_zh": "The Joy of Kintsugi"
+    },
+    {
+      "title": "The Rest Is Noise",
+      "summary": "The Rest Is Noise",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "published_at": "2027-01-01T01:23:40+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "21",
+      "item_id": "hn:51141353",
+      "summary_type": "extractive",
+      "title_zh": "The Rest Is Noise",
+      "summary_zh": "The Rest Is Noise"
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "summary": "Keeping SSH keys off my laptop",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "published_at": "2027-01-01T01:13:03+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "61",
+      "item_id": "hn:51141224",
+      "summary_type": "extractive",
+      "title_zh": "Keeping SSH keys off my laptop",
+      "summary_zh": "Keeping SSH keys off my laptop"
+    },
+    {
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "summary": "The $25B Eigenvector (2006) [pdf]",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "published_at": "2027-01-01T00:33:49+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "85",
+      "item_id": "hn:51140829",
+      "summary_type": "extractive",
+      "title_zh": "The $25B Eigenvector (2006) [pdf]",
+      "summary_zh": "The $25B Eigenvector (2006) [pdf]"
+    },
+    {
+      "title": "We made a singular update to our math repo",
+      "summary": "We made a singular update to our math repo",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://twitter.com/danintheory/status/2138766014485864878",
+      "published_at": "2026-12-31T23:49:51+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "24",
+      "item_id": "hn:51140416",
+      "summary_type": "extractive",
+      "title_zh": "We made a singular update to our math repo",
+      "summary_zh": "We made a singular update to our math repo"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5",
       "full_text": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5",
       "source": "hacker news",
@@ -12,10 +92,10 @@
       "tags": [
         "ai"
       ],
-      "score": "42",
+      "score": "451",
       "item_id": "hn:51139671",
       "summary_type": "extractive",
-      "title_zh": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title_zh": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "summary_zh": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5"
     },
     {
@@ -28,43 +108,11 @@
       "tags": [
         "ai"
       ],
-      "score": "26",
+      "score": "143",
       "item_id": "hn:51139625",
       "summary_type": "extractive",
       "title_zh": "Open Problems in History",
       "summary_zh": "The list is at https:&#x2F;&#x2F;historyproblems.com&#x2F;"
-    },
-    {
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "summary": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "published_at": "2026-12-31T22:13:04+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "6",
-      "item_id": "hn:51139488",
-      "summary_type": "extractive",
-      "title_zh": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "summary_zh": "Satoshi's miner, the PS3, and a 17-year-old memory leak"
-    },
-    {
-      "title": "British Telecom to scrap charges at all 10k UK phone boxes",
-      "summary": "British Telecom to scrap charges at all 10k UK phone boxes",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "published_at": "2026-12-31T22:12:22+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "12",
-      "item_id": "hn:51139485",
-      "summary_type": "extractive",
-      "title_zh": "British Telecom to scrap charges at all 10k UK phone boxes",
-      "summary_zh": "British Telecom to scrap charges at all 10k UK phone boxes"
     },
     {
       "title": "Fil-C Forks",
@@ -76,27 +124,27 @@
       "tags": [
         "ai"
       ],
-      "score": "20",
+      "score": "120",
       "item_id": "hn:51139180",
       "summary_type": "extractive",
       "title_zh": "Fil-C Forks",
       "summary_zh": "Fil-C Forks"
     },
     {
-      "title": "No One Knows What's Coming",
-      "summary": "No One Knows What's Coming",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "summary": "Squid reveal a different evolutionary route to complex nervous systems",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-      "published_at": "2026-12-31T21:00:27+00:00",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "published_at": "2026-12-31T21:37:17+00:00",
       "tags": [
         "ai"
       ],
-      "score": "10",
-      "item_id": "hn:51138678",
+      "score": "45",
+      "item_id": "hn:51139122",
       "summary_type": "extractive",
-      "title_zh": "No One Knows What's Coming",
-      "summary_zh": "No One Knows What's Coming"
+      "title_zh": "Squid reveal a different evolutionary route to complex nervous systems",
+      "summary_zh": "Squid reveal a different evolutionary route to complex nervous systems"
     },
     {
       "title": "Grok 5",
@@ -108,31 +156,15 @@
       "tags": [
         "ai"
       ],
-      "score": "499",
+      "score": "884",
       "item_id": "hn:51138528",
       "summary_type": "extractive",
       "title_zh": "Grok 5",
       "summary_zh": "Grok 5"
     },
     {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "summary": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "published_at": "2026-12-31T20:11:10+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "43",
-      "item_id": "hn:51138194",
-      "summary_type": "extractive",
-      "title_zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "summary_zh": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)"
-    },
-    {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "summary": "Humans will walk on the Moon again before HS2 is finished",
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "summary": "Humans will walk on the moon again before HS2 is finished",
       "full_text": "",
       "source": "hacker news",
       "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
@@ -140,123 +172,431 @@
       "tags": [
         "ai"
       ],
-      "score": "63",
+      "score": "76",
       "item_id": "hn:51137603",
       "summary_type": "extractive",
-      "title_zh": "Humans will walk on the Moon again before HS2 is finished",
-      "summary_zh": "Humans will walk on the Moon again before HS2 is finished"
+      "title_zh": "Humans will walk on the moon again before HS2 is finished",
+      "summary_zh": "Humans will walk on the moon again before HS2 is finished"
     },
     {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "summary": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "summary": "The Last Shelf – A Project to Decentralize Anna's Archive",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "published_at": "2026-12-31T19:20:25+00:00",
+      "url": "https://thelastshelf.org/",
+      "published_at": "2026-12-31T19:19:02+00:00",
       "tags": [
         "ai"
       ],
-      "score": "79",
-      "item_id": "hn:51137522",
+      "score": "193",
+      "item_id": "hn:51137492",
       "summary_type": "extractive",
-      "title_zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "summary_zh": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
+      "title_zh": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "summary_zh": "The Last Shelf – A Project to Decentralize Anna's Archive"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "published_at": "2026-12-31T18:57:20Z",
+      "tags": [
+        "paper",
+        "agent",
+        "llm",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51184v1",
+      "summary_type": "extractive",
+      "title_zh": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary_zh": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters."
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update materia",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "published_at": "2026-12-31T18:45:25Z",
+      "tags": [
+        "paper",
+        "llm",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51130v1",
+      "summary_type": "extractive",
+      "title_zh": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary_zh": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update materia"
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "published_at": "2026-12-31T18:42:34Z",
+      "tags": [
+        "paper",
+        "vision",
+        "agent",
+        "llm"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51122v1",
+      "summary_type": "extractive",
+      "title_zh": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary_zh": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent."
+    },
+    {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51117v1",
+      "published_at": "2026-12-31T18:41:19Z",
+      "tags": [
+        "paper",
+        "llm"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51117v1",
+      "summary_type": "extractive",
+      "title_zh": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "summary_zh": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone."
+    },
+    {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51114v1",
+      "published_at": "2026-12-31T18:39:54Z",
+      "tags": [
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51114v1",
+      "summary_type": "extractive",
+      "title_zh": "Modeling Longitudinal Patient States with an EHR World Model",
+      "summary_zh": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences."
+    },
+    {
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional ",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51113v1",
+      "published_at": "2026-12-31T18:39:34Z",
+      "tags": [
+        "paper",
+        "ai"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51113v1",
+      "summary_type": "extractive",
+      "title_zh": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "summary_zh": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional "
+    },
+    {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most tractable requirement.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51103v1",
+      "published_at": "2026-12-31T18:36:50Z",
+      "tags": [
+        "paper",
+        "llm",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51103v1",
+      "summary_type": "extractive",
+      "title_zh": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "summary_zh": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most tractable requirement."
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "summary": "Bliss lies on the other side of boredom",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "published_at": "2026-12-31T18:36:08+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "48",
+      "item_id": "hn:51136895",
+      "summary_type": "extractive",
+      "title_zh": "Bliss lies on the other side of boredom",
+      "summary_zh": "Bliss lies on the other side of boredom"
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "River-1-Base: 2.66T-parameter open-weight model",
-      "full_text": "",
+      "summary": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254",
+      "full_text": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254",
       "source": "hacker news",
       "url": "https://river.ai/river-1-base",
       "published_at": "2026-12-31T18:35:42+00:00",
       "tags": [
         "ai"
       ],
-      "score": "424",
+      "score": "754",
       "item_id": "hn:51136885",
       "summary_type": "extractive",
       "title_zh": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary_zh": "River-1-Base: 2.66T-parameter open-weight model"
+      "summary_zh": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254"
     },
     {
-      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "summary": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51092v1",
+      "published_at": "2026-12-31T18:31:18Z",
+      "tags": [
+        "paper",
+        "vision",
+        "agent",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51092v1",
+      "summary_type": "extractive",
+      "title_zh": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "summary_zh": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights."
+    },
+    {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51084v1",
+      "published_at": "2026-12-31T18:28:11Z",
+      "tags": [
+        "paper",
+        "llm",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51084v1",
+      "summary_type": "extractive",
+      "title_zh": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "summary_zh": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems."
+    },
+    {
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "summary": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing the design unit requires evaluation to change in step: rather than relying mainly on question-answeri",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51072v1",
+      "published_at": "2026-12-31T18:23:02Z",
+      "tags": [
+        "paper",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51072v1",
+      "summary_type": "extractive",
+      "title_zh": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "summary_zh": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing the design unit requires evaluation to change in step: rather than relying mainly on question-answeri"
+    },
+    {
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well?",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51061v1",
+      "published_at": "2026-12-31T18:17:47Z",
+      "tags": [
+        "paper",
+        "vision",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51061v1",
+      "summary_type": "extractive",
+      "title_zh": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "summary_zh": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well?"
+    },
+    {
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmar",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51058v1",
+      "published_at": "2026-12-31T18:16:51Z",
+      "tags": [
+        "paper"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51058v1",
+      "summary_type": "extractive",
+      "title_zh": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "summary_zh": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmar"
+    },
+    {
+      "title": "Peacodec: Automatic Compressor Discovery with AI",
+      "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peacodec guides an agent to discover an expert-level compressor.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51042v1",
+      "published_at": "2026-12-31T18:08:57Z",
+      "tags": [
+        "paper",
+        "agent",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51042v1",
+      "summary_type": "extractive",
+      "title_zh": "Peacodec: Automatic Compressor Discovery with AI",
+      "summary_zh": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peacodec guides an agent to discover an expert-level compressor."
+    },
+    {
+      "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+      "summary": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51004v1",
+      "published_at": "2026-12-31T17:53:49Z",
+      "tags": [
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51004v1",
+      "summary_type": "extractive",
+      "title_zh": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+      "summary_zh": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain."
+    },
+    {
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.51000v1",
+      "published_at": "2026-12-31T17:52:14Z",
+      "tags": [
+        "agent",
+        "paper",
+        "vision",
+        "llm",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.51000v1",
+      "summary_type": "extractive",
+      "title_zh": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "summary_zh": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update."
+    },
+    {
+      "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+      "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we prop",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.50992v1",
+      "published_at": "2026-12-31T17:49:27Z",
+      "tags": [
+        "paper",
+        "vision",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.50992v1",
+      "summary_type": "extractive",
+      "title_zh": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+      "summary_zh": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we prop"
+    },
+    {
+      "title": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+      "summary": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.50987v1",
+      "published_at": "2026-12-31T17:46:29Z",
+      "tags": [
+        "paper",
+        "vision",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.50987v1",
+      "summary_type": "extractive",
+      "title_zh": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+      "summary_zh": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability."
+    },
+    {
+      "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+      "summary": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% ",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.50984v1",
+      "published_at": "2026-12-31T17:42:53Z",
+      "tags": [
+        "paper",
+        "llm"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.50984v1",
+      "summary_type": "extractive",
+      "title_zh": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+      "summary_zh": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% "
+    },
+    {
+      "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+      "summary": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit?",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.50976v1",
+      "published_at": "2026-12-31T17:40:15Z",
+      "tags": [
+        "paper",
+        "agent"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.50976v1",
+      "summary_type": "extractive",
+      "title_zh": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+      "summary_zh": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit?"
+    },
+    {
+      "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+      "summary": "Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations primarily focus on task performance, overlooking how agents improve and whether prior experience facilitates further improvement.",
+      "full_text": "",
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.50975v1",
+      "published_at": "2026-12-31T17:39:32Z",
+      "tags": [
+        "paper",
+        "agent",
+        "tool"
+      ],
+      "score": "📄",
+      "item_id": "arxiv:2612.50975v1",
+      "summary_type": "extractive",
+      "title_zh": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+      "summary_zh": "Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations primarily focus on task performance, overlooking how agents improve and whether prior experience facilitates further improvement."
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "summary": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://packages.ubuntu.com/",
-      "published_at": "2026-12-31T18:04:40+00:00",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "published_at": "2026-12-31T15:09:57+00:00",
       "tags": [
         "ai"
       ],
-      "score": "123",
-      "item_id": "hn:51136376",
+      "score": "35",
+      "item_id": "hn:51133798",
       "summary_type": "extractive",
-      "title_zh": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "summary_zh": "Packages.ubuntu.com certificate expired on 12/30/2026"
-    },
-    {
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "summary": "Most frontier labs are tracking you, and you cannot stop them",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://awfulaitools.com/blog",
-      "published_at": "2026-12-31T17:22:05+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "420",
-      "item_id": "hn:51135759",
-      "summary_type": "extractive",
-      "title_zh": "Most frontier labs are tracking you, and you cannot stop them",
-      "summary_zh": "Most frontier labs are tracking you, and you cannot stop them"
-    },
-    {
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "summary": "Nimony 6.0.0 – The final evolution of Nim",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "published_at": "2026-12-31T16:39:45+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "136",
-      "item_id": "hn:51135159",
-      "summary_type": "extractive",
-      "title_zh": "Nimony 6.0.0 – The final evolution of Nim",
-      "summary_zh": "Nimony 6.0.0 – The final evolution of Nim"
-    },
-    {
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "summary": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "published_at": "2026-12-31T16:03:25+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "15",
-      "item_id": "hn:51134572",
-      "summary_type": "extractive",
-      "title_zh": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "summary_zh": "Open Source is Not Nough: Doug Moen on Curv and STEPS"
-    },
-    {
-      "title": "Niri 26.12 Released",
-      "summary": "Niri 26.12 Released",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://lwn.net/Articles/1117144/",
-      "published_at": "2026-12-31T14:58:42+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "165",
-      "item_id": "hn:51133629",
-      "summary_type": "extractive",
-      "title_zh": "Niri 26.12 Released",
-      "summary_zh": "Niri 26.12 Released"
+      "title_zh": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "summary_zh": "Changing one word flips AI detector Pangram's verdict from 100% AI to human"
     },
     {
       "title": "Home Assistant, beyond the light switch",
@@ -268,127 +608,95 @@
       "tags": [
         "ai"
       ],
-      "score": "133",
+      "score": "148",
       "item_id": "hn:51133521",
       "summary_type": "extractive",
       "title_zh": "Home Assistant, beyond the light switch",
       "summary_zh": "Home Assistant, beyond the light switch"
     },
     {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "summary": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "summary": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "published_at": "2026-12-31T14:48:13+00:00",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "published_at": "2026-12-31T14:36:05+00:00",
       "tags": [
         "ai"
       ],
-      "score": "392",
-      "item_id": "hn:51133483",
+      "score": "51",
+      "item_id": "hn:51133319",
       "summary_type": "extractive",
-      "title_zh": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "summary_zh": "US enacts first law banning prediction market contracts tied to war, terrorism"
+      "title_zh": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "summary_zh": "Brain scans show children with ADHD fall into 2 opposite neurological profiles"
     },
     {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "summary": "9,502 programming languages in one self-reproducing loop",
+      "title": "FreeBSD Is Ready for 2038",
+      "summary": "FreeBSD Is Ready for 2038",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://ghuntley.com/quine/",
-      "published_at": "2026-12-31T13:55:13+00:00",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "published_at": "2026-12-31T14:10:22+00:00",
       "tags": [
         "ai"
       ],
-      "score": "152",
-      "item_id": "hn:51132740",
+      "score": "28",
+      "item_id": "hn:51132961",
       "summary_type": "extractive",
-      "title_zh": "9,502 programming languages in one self-reproducing loop",
-      "summary_zh": "9,502 programming languages in one self-reproducing loop"
+      "title_zh": "FreeBSD Is Ready for 2038",
+      "summary_zh": "FreeBSD Is Ready for 2038"
     },
     {
-      "title": "Goodbye EC-256",
-      "summary": "Goodbye EC-256",
+      "title": "Decline of beavers might be responsible for the link between Uralic languages",
+      "summary": "Decline of beavers might be responsible for the link between Uralic languages",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-      "published_at": "2026-12-31T12:59:39+00:00",
+      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+      "published_at": "2026-12-31T11:20:51+00:00",
       "tags": [
         "ai"
       ],
-      "score": "106",
-      "item_id": "hn:51132170",
+      "score": "25",
+      "item_id": "hn:51131345",
       "summary_type": "extractive",
-      "title_zh": "Goodbye EC-256",
-      "summary_zh": "Goodbye EC-256"
+      "title_zh": "Decline of beavers might be responsible for the link between Uralic languages",
+      "summary_zh": "Decline of beavers might be responsible for the link between Uralic languages"
     },
     {
-      "title": "Performance Prompts",
-      "summary": "Performance Prompts",
+      "title": "The Art of Spying",
+      "summary": "The Art of Spying",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "published_at": "2026-12-31T12:15:39+00:00",
+      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "published_at": "2026-12-31T10:40:51+00:00",
       "tags": [
         "ai"
       ],
-      "score": "289",
-      "item_id": "hn:51131787",
+      "score": "19",
+      "item_id": "hn:51130998",
       "summary_type": "extractive",
-      "title_zh": "Performance Prompts",
-      "summary_zh": "Performance Prompts"
+      "title_zh": "The Art of Spying",
+      "summary_zh": "The Art of Spying"
     },
     {
-      "title": "Tell HN: Happy New Year",
-      "summary": "from sympy import nextprimeprint(nextprime(2017))",
-      "full_text": "from sympy import nextprimeprint(nextprime(2017))",
-      "source": "hacker news",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "published_at": "2026-12-31T10:11:24+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "675",
-      "item_id": "hn:51130763",
-      "summary_type": "extractive",
-      "title_zh": "Tell HN: Happy New Year",
-      "summary_zh": "from sympy import nextprimeprint(nextprime(2017))"
-    },
-    {
-      "title": "ARTEX attacks and how to stop them",
-      "summary": "ARTEX attacks and how to stop them",
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "summary": "When Dennis Hopper learned his father faked his death to spy in WWII",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://stopartex.com/ttps",
-      "published_at": "2026-12-31T09:42:04+00:00",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "published_at": "2026-12-31T08:51:18+00:00",
       "tags": [
         "ai"
       ],
-      "score": "178",
-      "item_id": "hn:51130541",
+      "score": "24",
+      "item_id": "hn:51130173",
       "summary_type": "extractive",
-      "title_zh": "ARTEX attacks and how to stop them",
-      "summary_zh": "ARTEX attacks and how to stop them"
+      "title_zh": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "summary_zh": "When Dennis Hopper learned his father faked his death to spy in WWII"
     },
     {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "summary": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "full_text": "",
-      "source": "hacker news",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "published_at": "2026-12-31T09:16:33+00:00",
-      "tags": [
-        "ai"
-      ],
-      "score": "486",
-      "item_id": "hn:51130327",
-      "summary_type": "extractive",
-      "title_zh": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "summary_zh": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
-    },
-    {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "summary": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "title": "Chromium is in F-Droid",
+      "summary": "Chromium is in F-Droid",
       "full_text": "",
       "source": "hacker news",
       "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
@@ -396,413 +704,91 @@
       "tags": [
         "ai"
       ],
-      "score": "258",
+      "score": "289",
       "item_id": "hn:51129807",
       "summary_type": "extractive",
-      "title_zh": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "summary_zh": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid"
+      "title_zh": "Chromium is in F-Droid",
+      "summary_zh": "Chromium is in F-Droid"
     },
     {
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI.",
+      "title": "A new generation of futexes",
+      "summary": "A new generation of futexes",
       "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49157v1",
-      "published_at": "2026-12-30T18:59:49Z",
-      "tags": [
-        "ai",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49157v1",
-      "summary_type": "extractive",
-      "title_zh": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "summary_zh": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI."
-    },
-    {
-      "title": "Threat Protection Configuration for AI-Assisted Programming",
-      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control ",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49152v1",
-      "published_at": "2026-12-30T18:58:26Z",
-      "tags": [
-        "ai",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49152v1",
-      "summary_type": "extractive",
-      "title_zh": "Threat Protection Configuration for AI-Assisted Programming",
-      "summary_zh": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control "
-    },
-    {
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49141v1",
-      "published_at": "2026-12-30T18:57:00Z",
-      "tags": [
-        "tool",
-        "vision",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49141v1",
-      "summary_type": "extractive",
-      "title_zh": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "summary_zh": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st"
-    },
-    {
-      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49124v1",
-      "published_at": "2026-12-30T18:52:35Z",
-      "tags": [
-        "tool",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49124v1",
-      "summary_type": "extractive",
-      "title_zh": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-      "summary_zh": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range."
-    },
-    {
-      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49102v1",
-      "published_at": "2026-12-30T18:47:00Z",
-      "tags": [
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49102v1",
-      "summary_type": "extractive",
-      "title_zh": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-      "summary_zh": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers."
-    },
-    {
-      "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
-      "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent ",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49087v1",
-      "published_at": "2026-12-30T18:43:21Z",
-      "tags": [
-        "ai",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49087v1",
-      "summary_type": "extractive",
-      "title_zh": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
-      "summary_zh": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent "
-    },
-    {
-      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first inf",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49083v1",
-      "published_at": "2026-12-30T18:41:28Z",
-      "tags": [
-        "tool",
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49083v1",
-      "summary_type": "extractive",
-      "title_zh": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "summary_zh": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first inf"
-    },
-    {
-      "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
-      "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49050v1",
-      "published_at": "2026-12-30T18:30:47Z",
-      "tags": [
-        "tool",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49050v1",
-      "summary_type": "extractive",
-      "title_zh": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
-      "summary_zh": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each setting can fail after selection."
-    },
-    {
-      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-      "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates sub",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49047v1",
-      "published_at": "2026-12-30T18:29:12Z",
-      "tags": [
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49047v1",
-      "summary_type": "extractive",
-      "title_zh": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-      "summary_zh": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates sub"
-    },
-    {
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49042v1",
-      "published_at": "2026-12-30T18:24:34Z",
-      "tags": [
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49042v1",
-      "summary_type": "extractive",
-      "title_zh": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "summary_zh": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended."
-    },
-    {
-      "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
-      "summary": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49041v1",
-      "published_at": "2026-12-30T18:24:22Z",
-      "tags": [
-        "tool",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49041v1",
-      "summary_type": "extractive",
-      "title_zh": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
-      "summary_zh": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that dire"
-    },
-    {
-      "title": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
-      "summary": "Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members' competence and confidence in their answers.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.49032v1",
-      "published_at": "2026-12-30T18:21:00Z",
-      "tags": [
-        "vision",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.49032v1",
-      "summary_type": "extractive",
-      "title_zh": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
-      "summary_zh": "Organizations often make their consequential decisions collectively. However, groups often fail to realize the potential of their members' knowledge. One reason is the misalignment between members' competence and confidence in their answers."
-    },
-    {
-      "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
-      "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48987v1",
-      "published_at": "2026-12-30T17:56:30Z",
-      "tags": [
-        "agent",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48987v1",
-      "summary_type": "extractive",
-      "title_zh": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
-      "summary_zh": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments."
-    },
-    {
-      "title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
-      "summary": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong attention writes, we find that those more aligned with the model's prediction are more likely to contain supporting evidence.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48986v1",
-      "published_at": "2026-12-30T17:56:21Z",
-      "tags": [
-        "tool",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48986v1",
-      "summary_type": "extractive",
-      "title_zh": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
-      "summary_zh": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong attention writes, we find that those more aligned with the model's prediction are more likely to contain supporting evidence."
-    },
-    {
-      "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
-      "summary": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at two thinking levels, Kimi K3 and Llama 4 Maverick) marked 935 substantive answers",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48971v1",
-      "published_at": "2026-12-30T17:51:07Z",
-      "tags": [
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48971v1",
-      "summary_type": "extractive",
-      "title_zh": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
-      "summary_zh": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at two thinking levels, Kimi K3 and Llama 4 Maverick) marked 935 substantive answers"
-    },
-    {
-      "title": "Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes",
-      "summary": "Composite indicators are widely used to compare countries, yet a single point classification can conceal heterogeneous national profiles and convey unwarranted precision. This study combines the Multiple Criteria Hierarchy Process (MCHP), ELECTRE TRI-B and Stochastic Multicriteria Acceptability Analysis (SMAA-TRI) to assess how robust the assignment of countries to ordered classes is under parameter uncertainty. Using the 2026 update of the Atlantic Council's Freedom and Prosperity Indexes, 160 ",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48968v1",
-      "published_at": "2026-12-30T17:50:02Z",
-      "tags": [
-        "ai",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48968v1",
-      "summary_type": "extractive",
-      "title_zh": "Hierarchical Sorting under Parameter Uncertainty: An ELECTRE TRI-B and Stochastic Acceptability Analysis of the Freedom and Prosperity Indexes",
-      "summary_zh": "Composite indicators are widely used to compare countries, yet a single point classification can conceal heterogeneous national profiles and convey unwarranted precision. This study combines the Multiple Criteria Hierarchy Process (MCHP), ELECTRE TRI-B and Stochastic Multicriteria Acceptability Analysis (SMAA-TRI) to assess how robust the assignment of countries to ordered classes is under parameter uncertainty. Using the 2026 update of the Atlantic Council's Freedom and Prosperity Indexes, 160 "
-    },
-    {
-      "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-      "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48956v1",
-      "published_at": "2026-12-30T17:42:54Z",
-      "tags": [
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48956v1",
-      "summary_type": "extractive",
-      "title_zh": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-      "summary_zh": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly."
-    },
-    {
-      "title": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
-      "summary": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliability, creating a need for accurate shared bike status identification. Existing approaches often rely on aggregated representations that obscure dynamic behavioral patterns or inadequately capture how movement relates to actual usage and spatiotemporal context. Class imbalance and the limited availabilit",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48954v1",
-      "published_at": "2026-12-30T17:42:26Z",
-      "tags": [
-        "tool",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48954v1",
-      "summary_type": "extractive",
-      "title_zh": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
-      "summary_zh": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliability, creating a need for accurate shared bike status identification. Existing approaches often rely on aggregated representations that obscure dynamic behavioral patterns or inadequately capture how movement relates to actual usage and spatiotemporal context. Class imbalance and the limited availabilit"
-    },
-    {
-      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
-      "summary": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48948v1",
-      "published_at": "2026-12-30T17:37:30Z",
-      "tags": [
-        "tool",
-        "agent",
-        "paper"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48948v1",
-      "summary_type": "extractive",
-      "title_zh": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
-      "summary_zh": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough."
-    },
-    {
-      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-      "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance.",
-      "full_text": "",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2612.48936v1",
-      "published_at": "2026-12-30T17:33:06Z",
-      "tags": [
-        "tool",
-        "agent",
-        "paper",
-        "llm"
-      ],
-      "score": "📄",
-      "item_id": "arxiv:2612.48936v1",
-      "summary_type": "extractive",
-      "title_zh": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-      "summary_zh": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance."
-    },
-    {
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "summary": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The result i",
-      "full_text": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The result i",
       "source": "hacker news",
-      "url": "https://github.com/pgmesa/raxis",
-      "published_at": "2026-12-30T14:05:21+00:00",
+      "url": "https://lwn.net/Articles/1102988/",
+      "published_at": "2026-12-31T05:56:41+00:00",
       "tags": [
         "ai"
       ],
-      "score": "45",
-      "item_id": "hn:51119028",
+      "score": "21",
+      "item_id": "hn:51129161",
       "summary_type": "extractive",
-      "title_zh": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "summary_zh": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The result i"
+      "title_zh": "A new generation of futexes",
+      "summary_zh": "A new generation of futexes"
     },
     {
-      "title": "Simulation of Gravitation",
-      "summary": "Simulation of Gravitation",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "summary": "Espix: A small Unix-like operating system for the ESP32",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-      "published_at": "2026-12-29T21:01:40+00:00",
+      "url": "https://github.com/RoanBrand/espix",
+      "published_at": "2026-12-31T05:17:39+00:00",
       "tags": [
         "ai"
       ],
-      "score": "45",
-      "item_id": "hn:51109911",
+      "score": "22",
+      "item_id": "hn:51128948",
       "summary_type": "extractive",
-      "title_zh": "Simulation of Gravitation",
-      "summary_zh": "Simulation of Gravitation"
+      "title_zh": "Espix: A small Unix-like operating system for the ESP32",
+      "summary_zh": "Espix: A small Unix-like operating system for the ESP32"
     },
     {
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "summary": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "title": "TinyGo on a Macintosh Plus",
+      "summary": "TinyGo on a Macintosh Plus",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "published_at": "2026-12-29T15:33:06+00:00",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "published_at": "2026-12-30T20:44:14+00:00",
       "tags": [
         "ai"
       ],
-      "score": "26",
-      "item_id": "hn:51105134",
+      "score": "19",
+      "item_id": "hn:51124141",
       "summary_type": "extractive",
-      "title_zh": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "summary_zh": "Mating calls of black drum fish might be the source of Tampa’s thumping bass"
+      "title_zh": "TinyGo on a Macintosh Plus",
+      "summary_zh": "TinyGo on a Macintosh Plus"
+    },
+    {
+      "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
+      "summary": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
+      "published_at": "2026-12-30T13:40:59+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "11",
+      "item_id": "hn:51118775",
+      "summary_type": "extractive",
+      "title_zh": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
+      "summary_zh": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions"
+    },
+    {
+      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "summary": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+      "published_at": "2026-12-29T21:27:10+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "86",
+      "item_id": "hn:51110311",
+      "summary_type": "extractive",
+      "title_zh": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "summary_zh": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria"
     },
     {
       "title": "Nice Plaintext Formats",
@@ -814,27 +800,43 @@
       "tags": [
         "ai"
       ],
-      "score": "96",
+      "score": "111",
       "item_id": "hn:51104900",
       "summary_type": "extractive",
       "title_zh": "Nice Plaintext Formats",
       "summary_zh": "Nice Plaintext Formats"
     },
     {
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "summary": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "title": "BeanDeck: A Z80 Cyberdeck",
+      "summary": "BeanDeck: A Z80 Cyberdeck",
       "full_text": "",
       "source": "hacker news",
-      "url": "https://foxmot.com/",
-      "published_at": "2026-12-29T14:11:20+00:00",
+      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+      "published_at": "2026-12-29T04:15:32+00:00",
       "tags": [
         "ai"
       ],
-      "score": "41",
-      "item_id": "hn:51103957",
+      "score": "22",
+      "item_id": "hn:51098782",
       "summary_type": "extractive",
-      "title_zh": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "summary_zh": "Show HN: A word folding puzzle featuring a daily fox cartoon"
+      "title_zh": "BeanDeck: A Z80 Cyberdeck",
+      "summary_zh": "BeanDeck: A Z80 Cyberdeck"
+    },
+    {
+      "title": "Why you can't get into big marathons anymore",
+      "summary": "Why you can't get into big marathons anymore",
+      "full_text": "",
+      "source": "hacker news",
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "published_at": "2026-12-28T15:13:28+00:00",
+      "tags": [
+        "ai"
+      ],
+      "score": "39",
+      "item_id": "hn:51088841",
+      "summary_type": "extractive",
+      "title_zh": "Why you can't get into big marathons anymore",
+      "summary_zh": "Why you can't get into big marathons anymore"
     }
   ]
 }
